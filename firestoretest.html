@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Firestore Test</title>
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js";
+    import { getFirestore, collection, addDoc } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyAZ4Tfqt7G1wtnG-g2OvIfRvDQS-e8-zB4",
+      authDomain: "fresh-alert-290f4.firebaseapp.com",
+      projectId: "fresh-alert-290f4",
+      storageBucket: "fresh-alert-290f4.appspot.com",
+      messagingSenderId: "363988929303",
+      appId: "1:363988929303:web:637a9889d3383d60854552",
+      measurementId: "G-7QXBRRFNYB"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    async function testWrite() {
+      try {
+        const ref = await addDoc(collection(db, "items"), {
+          name: "Test connection",
+          addedAt: new Date().toISOString(),
+        });
+        document.body.innerHTML = `<h2 style="color:green;">✅ Connected! Document ID: ${ref.id}</h2>`;
+      } catch (e) {
+        document.body.innerHTML = `<h2 style="color:red;">❌ Error: ${e.message}</h2>`;
+        console.error(e);
+      }
+    }
+
+    testWrite();
+  </script>
+</head>
+<body>
+  <h3>Testing Firestore Connection...</h3>
+</body>
+</html>

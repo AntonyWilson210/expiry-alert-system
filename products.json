@@ -1,0 +1,8802 @@
+[
+  {
+    "barcode": "890000100001",
+    "name": "Ponni Ponni 5kg",
+    "expiryDays": 593,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 100.93
+  },
+  {
+    "barcode": "890000100002",
+    "name": "Ponni Boiled Rice Rice 1kg",
+    "expiryDays": 397,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 37.28
+  },
+  {
+    "barcode": "890000100003",
+    "name": "Sundari Sona Masoori 1kg",
+    "expiryDays": 1030,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 426.77
+  },
+  {
+    "barcode": "890000100004",
+    "name": "Ashirvaad Sona Masoori Rice 10kg",
+    "expiryDays": 371,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 460.11
+  },
+  {
+    "barcode": "890000100005",
+    "name": "Sundari Idly Rice Rice 5kg",
+    "expiryDays": 524,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 144.88
+  },
+  {
+    "barcode": "890000100006",
+    "name": "Double Horse Ponni Rice 1kg",
+    "expiryDays": 464,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 228.21
+  },
+  {
+    "barcode": "890000100007",
+    "name": "Double Horse Boiled Rice 5kg",
+    "expiryDays": 835,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 331.01
+  },
+  {
+    "barcode": "890000100008",
+    "name": "Ashirvaad Ponni Rice 5kg",
+    "expiryDays": 956,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 131.53
+  },
+  {
+    "barcode": "890000100009",
+    "name": "Ponni Ponni Rice 2kg",
+    "expiryDays": 446,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 516.08
+  },
+  {
+    "barcode": "890000100010",
+    "name": "Ponni Idly Rice Rice 5kg",
+    "expiryDays": 1015,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 503.78
+  },
+  {
+    "barcode": "890000100011",
+    "name": "Sundari Basmati 5kg",
+    "expiryDays": 1051,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 174.85
+  },
+  {
+    "barcode": "890000100012",
+    "name": "Ponni Boiled Rice 2kg",
+    "expiryDays": 532,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 288.11
+  },
+  {
+    "barcode": "890000100013",
+    "name": "Double Horse Boiled Rice Rice 2kg",
+    "expiryDays": 422,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 152.85
+  },
+  {
+    "barcode": "890000100014",
+    "name": "Ponni Basmati Rice 10kg",
+    "expiryDays": 432,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 142.37
+  },
+  {
+    "barcode": "890000100015",
+    "name": "Double Horse Sona Masoori Rice 10kg",
+    "expiryDays": 1023,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 286.13
+  },
+  {
+    "barcode": "890000100016",
+    "name": "Double Horse Sona Masoori Rice 2kg",
+    "expiryDays": 963,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 268.49
+  },
+  {
+    "barcode": "890000100017",
+    "name": "Ashirvaad Basmati 2kg",
+    "expiryDays": 886,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 306.24
+  },
+  {
+    "barcode": "890000100018",
+    "name": "Ponni Ponni 2kg",
+    "expiryDays": 1061,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 264.85
+  },
+  {
+    "barcode": "890000100019",
+    "name": "Ponni Idly Rice Rice 10kg",
+    "expiryDays": 906,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 165.82
+  },
+  {
+    "barcode": "890000100020",
+    "name": "Ponni Ponni Rice 5kg",
+    "expiryDays": 479,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 190.23
+  },
+  {
+    "barcode": "890000100021",
+    "name": "Sundari Idly Rice Rice 1kg",
+    "expiryDays": 877,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 461.94
+  },
+  {
+    "barcode": "890000100022",
+    "name": "Ponni Basmati 2kg",
+    "expiryDays": 747,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 462.26
+  },
+  {
+    "barcode": "890000100023",
+    "name": "Ponni Boiled Rice Rice 5kg",
+    "expiryDays": 384,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 84.88
+  },
+  {
+    "barcode": "890000100024",
+    "name": "Double Horse Basmati 2kg",
+    "expiryDays": 611,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 529.25
+  },
+  {
+    "barcode": "890000100025",
+    "name": "Ponni Ponni 10kg",
+    "expiryDays": 910,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 464.18
+  },
+  {
+    "barcode": "890000100026",
+    "name": "Sundari Idly Rice Rice 2kg",
+    "expiryDays": 905,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 526.01
+  },
+  {
+    "barcode": "890000100027",
+    "name": "Ashirvaad Sona Masoori Rice 2kg",
+    "expiryDays": 773,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 597.19
+  },
+  {
+    "barcode": "890000100028",
+    "name": "Double Horse Idly Rice 10kg",
+    "expiryDays": 618,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 150.32
+  },
+  {
+    "barcode": "890000100029",
+    "name": "Double Horse Ponni 2kg",
+    "expiryDays": 372,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 61.18
+  },
+  {
+    "barcode": "890000100030",
+    "name": "Ponni Sona Masoori 1kg",
+    "expiryDays": 703,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 61.1
+  },
+  {
+    "barcode": "890000100031",
+    "name": "Sundari Basmati 10kg",
+    "expiryDays": 917,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 96.74
+  },
+  {
+    "barcode": "890000100032",
+    "name": "Ashirvaad Sona Masoori Rice 10kg",
+    "expiryDays": 559,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 74.71
+  },
+  {
+    "barcode": "890000100033",
+    "name": "Ashirvaad Basmati Rice 10kg",
+    "expiryDays": 843,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 521.03
+  },
+  {
+    "barcode": "890000100034",
+    "name": "Ponni Ponni Rice 1kg",
+    "expiryDays": 712,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 484.34
+  },
+  {
+    "barcode": "890000100035",
+    "name": "Ponni Sona Masoori 2kg",
+    "expiryDays": 914,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 280.2
+  },
+  {
+    "barcode": "890000100036",
+    "name": "Ashirvaad Sona Masoori Rice 5kg",
+    "expiryDays": 620,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 527.2
+  },
+  {
+    "barcode": "890000100037",
+    "name": "Ponni Idly Rice 1kg",
+    "expiryDays": 1032,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 599.58
+  },
+  {
+    "barcode": "890000100038",
+    "name": "Ponni Ponni 2kg",
+    "expiryDays": 781,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 301.67
+  },
+  {
+    "barcode": "890000100039",
+    "name": "Sundari Idly Rice 1kg",
+    "expiryDays": 753,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 21.25
+  },
+  {
+    "barcode": "890000100040",
+    "name": "Ashirvaad Basmati Rice 10kg",
+    "expiryDays": 798,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 424.02
+  },
+  {
+    "barcode": "890000100041",
+    "name": "Ashirvaad Sona Masoori Rice 2kg",
+    "expiryDays": 587,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 581.85
+  },
+  {
+    "barcode": "890000100042",
+    "name": "Ponni Basmati 1kg",
+    "expiryDays": 963,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 296.54
+  },
+  {
+    "barcode": "890000100043",
+    "name": "Sundari Ponni 1kg",
+    "expiryDays": 435,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 365.12
+  },
+  {
+    "barcode": "890000100044",
+    "name": "Sundari Idly Rice 1kg",
+    "expiryDays": 957,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 364.82
+  },
+  {
+    "barcode": "890000100045",
+    "name": "Ponni Idly Rice Rice 5kg",
+    "expiryDays": 574,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 408.44
+  },
+  {
+    "barcode": "890000100046",
+    "name": "Double Horse Sona Masoori Rice 5kg",
+    "expiryDays": 499,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 409.58
+  },
+  {
+    "barcode": "890000100047",
+    "name": "Double Horse Idly Rice 5kg",
+    "expiryDays": 374,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 285.81
+  },
+  {
+    "barcode": "890000100048",
+    "name": "Ponni Ponni Rice 2kg",
+    "expiryDays": 500,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 561.29
+  },
+  {
+    "barcode": "890000100049",
+    "name": "Ponni Sona Masoori Rice 5kg",
+    "expiryDays": 526,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 274.15
+  },
+  {
+    "barcode": "890000100050",
+    "name": "Double Horse Boiled Rice Rice 1kg",
+    "expiryDays": 1044,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 80.08
+  },
+  {
+    "barcode": "890000100051",
+    "name": "Sundari Basmati 1kg",
+    "expiryDays": 931,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 110.16
+  },
+  {
+    "barcode": "890000100052",
+    "name": "Double Horse Boiled Rice Rice 2kg",
+    "expiryDays": 573,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 418.75
+  },
+  {
+    "barcode": "890000100053",
+    "name": "Double Horse Boiled Rice Rice 10kg",
+    "expiryDays": 417,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 73.53
+  },
+  {
+    "barcode": "890000100054",
+    "name": "Ashirvaad Basmati 1kg",
+    "expiryDays": 706,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 467.25
+  },
+  {
+    "barcode": "890000100055",
+    "name": "Double Horse Sona Masoori Rice 10kg",
+    "expiryDays": 939,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 25.61
+  },
+  {
+    "barcode": "890000100056",
+    "name": "Ponni Sona Masoori Rice 1kg",
+    "expiryDays": 961,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 340.46
+  },
+  {
+    "barcode": "890000100057",
+    "name": "Ashirvaad Sona Masoori Rice 1kg",
+    "expiryDays": 738,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 541.41
+  },
+  {
+    "barcode": "890000100058",
+    "name": "Ponni Basmati 2kg",
+    "expiryDays": 1047,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 79.62
+  },
+  {
+    "barcode": "890000100059",
+    "name": "Ashirvaad Boiled Rice 2kg",
+    "expiryDays": 531,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 586.2
+  },
+  {
+    "barcode": "890000100060",
+    "name": "Sundari Idly Rice 1kg",
+    "expiryDays": 705,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 473.78
+  },
+  {
+    "barcode": "890000100061",
+    "name": "Ashirvaad Sona Masoori 5kg",
+    "expiryDays": 1083,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 82.7
+  },
+  {
+    "barcode": "890000100062",
+    "name": "Ponni Idly Rice 2kg",
+    "expiryDays": 836,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 222.8
+  },
+  {
+    "barcode": "890000100063",
+    "name": "Sundari Sona Masoori 1kg",
+    "expiryDays": 773,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 210.39
+  },
+  {
+    "barcode": "890000100064",
+    "name": "Ponni Basmati Rice 5kg",
+    "expiryDays": 1060,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 589.07
+  },
+  {
+    "barcode": "890000100065",
+    "name": "Double Horse Ponni Rice 1kg",
+    "expiryDays": 547,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 356.74
+  },
+  {
+    "barcode": "890000100066",
+    "name": "Double Horse Ponni Rice 1kg",
+    "expiryDays": 718,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 442.56
+  },
+  {
+    "barcode": "890000100067",
+    "name": "Double Horse Idly Rice Rice 1kg",
+    "expiryDays": 955,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 130.25
+  },
+  {
+    "barcode": "890000100068",
+    "name": "Ponni Idly Rice 1kg",
+    "expiryDays": 737,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 270.15
+  },
+  {
+    "barcode": "890000100069",
+    "name": "Double Horse Boiled Rice 5kg",
+    "expiryDays": 672,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 314.13
+  },
+  {
+    "barcode": "890000100070",
+    "name": "Ashirvaad Basmati Rice 10kg",
+    "expiryDays": 932,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 93.83
+  },
+  {
+    "barcode": "890000100071",
+    "name": "Ashirvaad Idly Rice Rice 2kg",
+    "expiryDays": 780,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 337.8
+  },
+  {
+    "barcode": "890000100072",
+    "name": "Ponni Basmati 5kg",
+    "expiryDays": 805,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 475.74
+  },
+  {
+    "barcode": "890000100073",
+    "name": "Double Horse Idly Rice Rice 10kg",
+    "expiryDays": 1056,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 143.95
+  },
+  {
+    "barcode": "890000100074",
+    "name": "Ashirvaad Sona Masoori Rice 1kg",
+    "expiryDays": 892,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 405.04
+  },
+  {
+    "barcode": "890000100075",
+    "name": "Double Horse Ponni Rice 2kg",
+    "expiryDays": 595,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 487.81
+  },
+  {
+    "barcode": "890000100076",
+    "name": "Sundari Ponni 1kg",
+    "expiryDays": 851,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 374.54
+  },
+  {
+    "barcode": "890000100077",
+    "name": "Ponni Idly Rice 10kg",
+    "expiryDays": 1078,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 242.71
+  },
+  {
+    "barcode": "890000100078",
+    "name": "Ashirvaad Sona Masoori 2kg",
+    "expiryDays": 474,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 471.48
+  },
+  {
+    "barcode": "890000100079",
+    "name": "Sundari Sona Masoori 10kg",
+    "expiryDays": 935,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 164.54
+  },
+  {
+    "barcode": "890000100080",
+    "name": "Ponni Idly Rice Rice 2kg",
+    "expiryDays": 1048,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 328.06
+  },
+  {
+    "barcode": "890000100081",
+    "name": "Double Horse Idly Rice Rice 10kg",
+    "expiryDays": 527,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 451.32
+  },
+  {
+    "barcode": "890000100082",
+    "name": "Ashirvaad Idly Rice 5kg",
+    "expiryDays": 1017,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 180.84
+  },
+  {
+    "barcode": "890000100083",
+    "name": "Ashirvaad Sona Masoori Rice 5kg",
+    "expiryDays": 444,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 433.86
+  },
+  {
+    "barcode": "890000100084",
+    "name": "Sundari Basmati Rice 5kg",
+    "expiryDays": 918,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 66.74
+  },
+  {
+    "barcode": "890000100085",
+    "name": "Sundari Sona Masoori 10kg",
+    "expiryDays": 1088,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 144.09
+  },
+  {
+    "barcode": "890000100086",
+    "name": "Ashirvaad Idly Rice Rice 5kg",
+    "expiryDays": 790,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 56.11
+  },
+  {
+    "barcode": "890000100087",
+    "name": "Ashirvaad Idly Rice Rice 1kg",
+    "expiryDays": 853,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 23.42
+  },
+  {
+    "barcode": "890000100088",
+    "name": "Double Horse Basmati Rice 10kg",
+    "expiryDays": 916,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 453.56
+  },
+  {
+    "barcode": "890000100089",
+    "name": "Sundari Idly Rice Rice 2kg",
+    "expiryDays": 811,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 301.67
+  },
+  {
+    "barcode": "890000100090",
+    "name": "Ashirvaad Basmati 10kg",
+    "expiryDays": 843,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 553.33
+  },
+  {
+    "barcode": "890000100091",
+    "name": "Ponni Idly Rice 1kg",
+    "expiryDays": 1023,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 268.6
+  },
+  {
+    "barcode": "890000100092",
+    "name": "Ashirvaad Sona Masoori Rice 1kg",
+    "expiryDays": 753,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 209.86
+  },
+  {
+    "barcode": "890000100093",
+    "name": "Ashirvaad Basmati Rice 5kg",
+    "expiryDays": 649,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 456.17
+  },
+  {
+    "barcode": "890000100094",
+    "name": "Ashirvaad Basmati Rice 1kg",
+    "expiryDays": 384,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 454.43
+  },
+  {
+    "barcode": "890000100095",
+    "name": "Ponni Basmati 2kg",
+    "expiryDays": 1032,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 43.35
+  },
+  {
+    "barcode": "890000100096",
+    "name": "Ponni Sona Masoori 2kg",
+    "expiryDays": 1001,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 108.38
+  },
+  {
+    "barcode": "890000100097",
+    "name": "Sundari Idly Rice 1kg",
+    "expiryDays": 841,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 425.69
+  },
+  {
+    "barcode": "890000100098",
+    "name": "Double Horse Sona Masoori 1kg",
+    "expiryDays": 683,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 82.7
+  },
+  {
+    "barcode": "890000100099",
+    "name": "Ponni Basmati Rice 10kg",
+    "expiryDays": 568,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 64.08
+  },
+  {
+    "barcode": "890000100100",
+    "name": "Sundari Ponni 5kg",
+    "expiryDays": 944,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 473.93
+  },
+  {
+    "barcode": "890000100101",
+    "name": "Double Horse Boiled Rice Rice 10kg",
+    "expiryDays": 435,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 313.46
+  },
+  {
+    "barcode": "890000100102",
+    "name": "Double Horse Ponni Rice 10kg",
+    "expiryDays": 473,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 271.44
+  },
+  {
+    "barcode": "890000100103",
+    "name": "Double Horse Idly Rice Rice 2kg",
+    "expiryDays": 545,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 445.6
+  },
+  {
+    "barcode": "890000100104",
+    "name": "Double Horse Boiled Rice Rice 10kg",
+    "expiryDays": 811,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 498.93
+  },
+  {
+    "barcode": "890000100105",
+    "name": "Double Horse Basmati 2kg",
+    "expiryDays": 650,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 531.35
+  },
+  {
+    "barcode": "890000100106",
+    "name": "Sundari Idly Rice Rice 10kg",
+    "expiryDays": 394,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 306.7
+  },
+  {
+    "barcode": "890000100107",
+    "name": "Double Horse Sona Masoori 10kg",
+    "expiryDays": 728,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 482.74
+  },
+  {
+    "barcode": "890000100108",
+    "name": "Double Horse Basmati 5kg",
+    "expiryDays": 894,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 569.88
+  },
+  {
+    "barcode": "890000100109",
+    "name": "Ponni Sona Masoori Rice 10kg",
+    "expiryDays": 933,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 459.74
+  },
+  {
+    "barcode": "890000100110",
+    "name": "Ashirvaad Idly Rice 10kg",
+    "expiryDays": 460,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 190.66
+  },
+  {
+    "barcode": "890000100111",
+    "name": "Ashirvaad Sona Masoori Rice 5kg",
+    "expiryDays": 849,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 341.01
+  },
+  {
+    "barcode": "890000100112",
+    "name": "Double Horse Idly Rice Rice 5kg",
+    "expiryDays": 1084,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 283.17
+  },
+  {
+    "barcode": "890000100113",
+    "name": "Double Horse Basmati 2kg",
+    "expiryDays": 562,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 203.02
+  },
+  {
+    "barcode": "890000100114",
+    "name": "Sundari Sona Masoori Rice 2kg",
+    "expiryDays": 648,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 440.26
+  },
+  {
+    "barcode": "890000100115",
+    "name": "Double Horse Ponni Rice 2kg",
+    "expiryDays": 597,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 229.31
+  },
+  {
+    "barcode": "890000100116",
+    "name": "Double Horse Ponni Rice 2kg",
+    "expiryDays": 411,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 585.09
+  },
+  {
+    "barcode": "890000100117",
+    "name": "Double Horse Sona Masoori 10kg",
+    "expiryDays": 377,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 352.96
+  },
+  {
+    "barcode": "890000100118",
+    "name": "Ashirvaad Idly Rice Rice 10kg",
+    "expiryDays": 553,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 579.99
+  },
+  {
+    "barcode": "890000100119",
+    "name": "Double Horse Idly Rice 1kg",
+    "expiryDays": 775,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 305.21
+  },
+  {
+    "barcode": "890000100120",
+    "name": "Ponni Sona Masoori Rice 2kg",
+    "expiryDays": 452,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 596.47
+  },
+  {
+    "barcode": "890000100121",
+    "name": "Ponni Boiled Rice 10kg",
+    "expiryDays": 900,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 240.62
+  },
+  {
+    "barcode": "890000100122",
+    "name": "Ashirvaad Basmati Rice 10kg",
+    "expiryDays": 947,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 380.2
+  },
+  {
+    "barcode": "890000100123",
+    "name": "Ponni Sona Masoori Rice 2kg",
+    "expiryDays": 1041,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 67.09
+  },
+  {
+    "barcode": "890000100124",
+    "name": "Sundari Sona Masoori 1kg",
+    "expiryDays": 367,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 256.94
+  },
+  {
+    "barcode": "890000100125",
+    "name": "Ashirvaad Basmati 1kg",
+    "expiryDays": 660,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 430.03
+  },
+  {
+    "barcode": "890000100126",
+    "name": "Ashirvaad Ponni Rice 2kg",
+    "expiryDays": 1005,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 362.08
+  },
+  {
+    "barcode": "890000100127",
+    "name": "Sundari Idly Rice 1kg",
+    "expiryDays": 1028,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 106.41
+  },
+  {
+    "barcode": "890000100128",
+    "name": "Double Horse Sona Masoori 1kg",
+    "expiryDays": 534,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 479.72
+  },
+  {
+    "barcode": "890000100129",
+    "name": "Double Horse Idly Rice Rice 1kg",
+    "expiryDays": 1070,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 196.37
+  },
+  {
+    "barcode": "890000100130",
+    "name": "Ashirvaad Basmati Rice 10kg",
+    "expiryDays": 447,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 366.86
+  },
+  {
+    "barcode": "890000100131",
+    "name": "Ashirvaad Basmati 5kg",
+    "expiryDays": 458,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 152.78
+  },
+  {
+    "barcode": "890000100132",
+    "name": "Ponni Basmati 1kg",
+    "expiryDays": 846,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 321.0
+  },
+  {
+    "barcode": "890000100133",
+    "name": "Ashirvaad Basmati Rice 2kg",
+    "expiryDays": 1015,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 492.26
+  },
+  {
+    "barcode": "890000100134",
+    "name": "Ponni Idly Rice Rice 5kg",
+    "expiryDays": 706,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 206.21
+  },
+  {
+    "barcode": "890000100135",
+    "name": "Ponni Sona Masoori Rice 5kg",
+    "expiryDays": 1075,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 307.37
+  },
+  {
+    "barcode": "890000100136",
+    "name": "Ashirvaad Boiled Rice Rice 1kg",
+    "expiryDays": 455,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 202.42
+  },
+  {
+    "barcode": "890000100137",
+    "name": "Double Horse Ponni 10kg",
+    "expiryDays": 1038,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 524.23
+  },
+  {
+    "barcode": "890000100138",
+    "name": "Ashirvaad Idly Rice 1kg",
+    "expiryDays": 895,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 229.83
+  },
+  {
+    "barcode": "890000100139",
+    "name": "Ashirvaad Idly Rice 1kg",
+    "expiryDays": 638,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 338.55
+  },
+  {
+    "barcode": "890000100140",
+    "name": "Double Horse Idly Rice 10kg",
+    "expiryDays": 394,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 584.43
+  },
+  {
+    "barcode": "890000100141",
+    "name": "Sundari Sona Masoori 5kg",
+    "expiryDays": 930,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 256.63
+  },
+  {
+    "barcode": "890000100142",
+    "name": "Sundari Ponni 10kg",
+    "expiryDays": 1028,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 502.64
+  },
+  {
+    "barcode": "890000100143",
+    "name": "Ashirvaad Basmati Rice 5kg",
+    "expiryDays": 859,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 588.54
+  },
+  {
+    "barcode": "890000100144",
+    "name": "Sundari Idly Rice Rice 2kg",
+    "expiryDays": 560,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 554.68
+  },
+  {
+    "barcode": "890000100145",
+    "name": "Sundari Ponni Rice 5kg",
+    "expiryDays": 713,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 561.86
+  },
+  {
+    "barcode": "890000100146",
+    "name": "Double Horse Ponni Rice 5kg",
+    "expiryDays": 966,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 356.36
+  },
+  {
+    "barcode": "890000100147",
+    "name": "Ashirvaad Sona Masoori Rice 10kg",
+    "expiryDays": 718,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 212.82
+  },
+  {
+    "barcode": "890000100148",
+    "name": "Ashirvaad Idly Rice 5kg",
+    "expiryDays": 1079,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 158.51
+  },
+  {
+    "barcode": "890000100149",
+    "name": "Ashirvaad Sona Masoori 10kg",
+    "expiryDays": 690,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 451.93
+  },
+  {
+    "barcode": "890000100150",
+    "name": "Ashirvaad Idly Rice Rice 2kg",
+    "expiryDays": 402,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 93.22
+  },
+  {
+    "barcode": "890000100151",
+    "name": "Double Horse Ponni 10kg",
+    "expiryDays": 903,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 548.06
+  },
+  {
+    "barcode": "890000100152",
+    "name": "Ponni Sona Masoori 10kg",
+    "expiryDays": 441,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 292.3
+  },
+  {
+    "barcode": "890000100153",
+    "name": "Double Horse Basmati 10kg",
+    "expiryDays": 701,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 514.36
+  },
+  {
+    "barcode": "890000100154",
+    "name": "Ashirvaad Basmati 10kg",
+    "expiryDays": 997,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 59.68
+  },
+  {
+    "barcode": "890000100155",
+    "name": "Double Horse Sona Masoori Rice 1kg",
+    "expiryDays": 465,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 461.01
+  },
+  {
+    "barcode": "890000100156",
+    "name": "Ponni Idly Rice Rice 2kg",
+    "expiryDays": 394,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 46.67
+  },
+  {
+    "barcode": "890000100157",
+    "name": "Ponni Basmati Rice 5kg",
+    "expiryDays": 806,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 104.43
+  },
+  {
+    "barcode": "890000100158",
+    "name": "Ashirvaad Boiled Rice 2kg",
+    "expiryDays": 544,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 65.8
+  },
+  {
+    "barcode": "890000100159",
+    "name": "Ashirvaad Boiled Rice Rice 2kg",
+    "expiryDays": 962,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 103.01
+  },
+  {
+    "barcode": "890000100160",
+    "name": "Ashirvaad Basmati Rice 10kg",
+    "expiryDays": 1047,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 25.45
+  },
+  {
+    "barcode": "890000100161",
+    "name": "Ashirvaad Basmati 2kg",
+    "expiryDays": 817,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 568.24
+  },
+  {
+    "barcode": "890000100162",
+    "name": "Double Horse Idly Rice Rice 5kg",
+    "expiryDays": 674,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 135.55
+  },
+  {
+    "barcode": "890000100163",
+    "name": "Ashirvaad Idly Rice 1kg",
+    "expiryDays": 755,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 351.72
+  },
+  {
+    "barcode": "890000100164",
+    "name": "Double Horse Basmati Rice 1kg",
+    "expiryDays": 646,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 24.7
+  },
+  {
+    "barcode": "890000100165",
+    "name": "Ponni Boiled Rice Rice 10kg",
+    "expiryDays": 600,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 372.1
+  },
+  {
+    "barcode": "890000100166",
+    "name": "Double Horse Sona Masoori Rice 2kg",
+    "expiryDays": 1059,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 458.23
+  },
+  {
+    "barcode": "890000100167",
+    "name": "Sundari Ponni Rice 1kg",
+    "expiryDays": 816,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 39.35
+  },
+  {
+    "barcode": "890000100168",
+    "name": "Double Horse Sona Masoori Rice 1kg",
+    "expiryDays": 699,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 453.54
+  },
+  {
+    "barcode": "890000100169",
+    "name": "Sundari Sona Masoori Rice 2kg",
+    "expiryDays": 908,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 311.04
+  },
+  {
+    "barcode": "890000100170",
+    "name": "Double Horse Sona Masoori Rice 5kg",
+    "expiryDays": 667,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 453.0
+  },
+  {
+    "barcode": "890000100171",
+    "name": "Double Horse Ponni 10kg",
+    "expiryDays": 509,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 457.41
+  },
+  {
+    "barcode": "890000100172",
+    "name": "Sundari Idly Rice 5kg",
+    "expiryDays": 769,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 28.07
+  },
+  {
+    "barcode": "890000100173",
+    "name": "Ponni Idly Rice Rice 5kg",
+    "expiryDays": 963,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 240.99
+  },
+  {
+    "barcode": "890000100174",
+    "name": "Double Horse Ponni Rice 2kg",
+    "expiryDays": 390,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 379.34
+  },
+  {
+    "barcode": "890000100175",
+    "name": "Double Horse Boiled Rice 2kg",
+    "expiryDays": 1015,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 497.84
+  },
+  {
+    "barcode": "890000100176",
+    "name": "Double Horse Idly Rice 1kg",
+    "expiryDays": 411,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 568.83
+  },
+  {
+    "barcode": "890000100177",
+    "name": "Double Horse Idly Rice 1kg",
+    "expiryDays": 605,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 534.61
+  },
+  {
+    "barcode": "890000100178",
+    "name": "Sundari Idly Rice Rice 10kg",
+    "expiryDays": 1051,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 570.64
+  },
+  {
+    "barcode": "890000100179",
+    "name": "Ashirvaad Boiled Rice Rice 2kg",
+    "expiryDays": 1035,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 77.43
+  },
+  {
+    "barcode": "890000100180",
+    "name": "Ashirvaad Boiled Rice Rice 10kg",
+    "expiryDays": 398,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 420.36
+  },
+  {
+    "barcode": "890000100181",
+    "name": "Sundari Idly Rice 10kg",
+    "expiryDays": 736,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 77.63
+  },
+  {
+    "barcode": "890000100182",
+    "name": "Double Horse Boiled Rice 5kg",
+    "expiryDays": 772,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 180.01
+  },
+  {
+    "barcode": "890000100183",
+    "name": "Ponni Idly Rice 1kg",
+    "expiryDays": 1022,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 390.91
+  },
+  {
+    "barcode": "890000100184",
+    "name": "Ponni Ponni 5kg",
+    "expiryDays": 493,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 476.45
+  },
+  {
+    "barcode": "890000100185",
+    "name": "Sundari Ponni 2kg",
+    "expiryDays": 603,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 210.56
+  },
+  {
+    "barcode": "890000100186",
+    "name": "Sundari Boiled Rice Rice 1kg",
+    "expiryDays": 513,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 592.77
+  },
+  {
+    "barcode": "890000100187",
+    "name": "Double Horse Sona Masoori 1kg",
+    "expiryDays": 499,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 28.62
+  },
+  {
+    "barcode": "890000100188",
+    "name": "Sundari Boiled Rice 5kg",
+    "expiryDays": 543,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 173.91
+  },
+  {
+    "barcode": "890000100189",
+    "name": "Sundari Idly Rice 1kg",
+    "expiryDays": 852,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 280.0
+  },
+  {
+    "barcode": "890000100190",
+    "name": "Double Horse Boiled Rice Rice 1kg",
+    "expiryDays": 880,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 148.5
+  },
+  {
+    "barcode": "890000100191",
+    "name": "Ponni Boiled Rice Rice 5kg",
+    "expiryDays": 1023,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 579.14
+  },
+  {
+    "barcode": "890000100192",
+    "name": "Ponni Idly Rice Rice 10kg",
+    "expiryDays": 1067,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 82.62
+  },
+  {
+    "barcode": "890000100193",
+    "name": "Ashirvaad Ponni Rice 1kg",
+    "expiryDays": 987,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 106.03
+  },
+  {
+    "barcode": "890000100194",
+    "name": "Sundari Basmati Rice 5kg",
+    "expiryDays": 976,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 327.72
+  },
+  {
+    "barcode": "890000100195",
+    "name": "Ashirvaad Boiled Rice 10kg",
+    "expiryDays": 1083,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 86.36
+  },
+  {
+    "barcode": "890000100196",
+    "name": "Sundari Idly Rice 10kg",
+    "expiryDays": 788,
+    "category": "Grains",
+    "brand": "Sundari",
+    "price": 216.58
+  },
+  {
+    "barcode": "890000100197",
+    "name": "Ashirvaad Idly Rice 10kg",
+    "expiryDays": 685,
+    "category": "Grains",
+    "brand": "Ashirvaad",
+    "price": 267.52
+  },
+  {
+    "barcode": "890000100198",
+    "name": "Double Horse Basmati Rice 2kg",
+    "expiryDays": 433,
+    "category": "Grains",
+    "brand": "Double Horse",
+    "price": 72.91
+  },
+  {
+    "barcode": "890000100199",
+    "name": "Ponni Ponni 10kg",
+    "expiryDays": 746,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 490.83
+  },
+  {
+    "barcode": "890000100200",
+    "name": "Ponni Boiled Rice 5kg",
+    "expiryDays": 785,
+    "category": "Grains",
+    "brand": "Ponni",
+    "price": 225.09
+  },
+  {
+    "barcode": "890000100201",
+    "name": "Everest Sambar Powder Powder 200g",
+    "expiryDays": 545,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 80.09
+  },
+  {
+    "barcode": "890000100202",
+    "name": "Sakthi Rasam Powder 250g",
+    "expiryDays": 420,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 223.07
+  },
+  {
+    "barcode": "890000100203",
+    "name": "MDH Sambar Powder 200g",
+    "expiryDays": 584,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 510.19
+  },
+  {
+    "barcode": "890000100204",
+    "name": "Aachi Coriander Powder 200g",
+    "expiryDays": 457,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 178.5
+  },
+  {
+    "barcode": "890000100205",
+    "name": "MDH Turmeric Powder 200g",
+    "expiryDays": 457,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 524.52
+  },
+  {
+    "barcode": "890000100206",
+    "name": "Everest Sambar Powder 100g",
+    "expiryDays": 411,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 452.74
+  },
+  {
+    "barcode": "890000100207",
+    "name": "Sakthi Chilli Powder Powder 250g",
+    "expiryDays": 539,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 111.3
+  },
+  {
+    "barcode": "890000100208",
+    "name": "MDH Turmeric Powder 50g",
+    "expiryDays": 444,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 111.3
+  },
+  {
+    "barcode": "890000100209",
+    "name": "Aachi Sambar Powder Powder 200g",
+    "expiryDays": 703,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 265.93
+  },
+  {
+    "barcode": "890000100210",
+    "name": "Everest Chilli Powder 200g",
+    "expiryDays": 627,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 86.01
+  },
+  {
+    "barcode": "890000100211",
+    "name": "Everest Sambar Powder Powder 200g",
+    "expiryDays": 634,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 406.94
+  },
+  {
+    "barcode": "890000100212",
+    "name": "Aachi Rasam Powder 250g",
+    "expiryDays": 368,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 138.57
+  },
+  {
+    "barcode": "890000100213",
+    "name": "Sakthi Rasam Powder Powder 200g",
+    "expiryDays": 532,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 89.59
+  },
+  {
+    "barcode": "890000100214",
+    "name": "Everest Chilli Powder 100g",
+    "expiryDays": 559,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 328.9
+  },
+  {
+    "barcode": "890000100215",
+    "name": "Sakthi Coriander Powder 200g",
+    "expiryDays": 568,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 519.82
+  },
+  {
+    "barcode": "890000100216",
+    "name": "Aachi Chilli Powder Powder 50g",
+    "expiryDays": 404,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 520.02
+  },
+  {
+    "barcode": "890000100217",
+    "name": "Everest Coriander Powder Powder 250g",
+    "expiryDays": 513,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 86.8
+  },
+  {
+    "barcode": "890000100218",
+    "name": "Aachi Turmeric Powder Powder 100g",
+    "expiryDays": 718,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 553.47
+  },
+  {
+    "barcode": "890000100219",
+    "name": "Aachi Chilli Powder 50g",
+    "expiryDays": 588,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 361.55
+  },
+  {
+    "barcode": "890000100220",
+    "name": "Aachi Chilli Powder Powder 200g",
+    "expiryDays": 478,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 213.18
+  },
+  {
+    "barcode": "890000100221",
+    "name": "Sakthi Sambar Powder 50g",
+    "expiryDays": 543,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 223.64
+  },
+  {
+    "barcode": "890000100222",
+    "name": "Sakthi Rasam Powder 50g",
+    "expiryDays": 496,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 134.42
+  },
+  {
+    "barcode": "890000100223",
+    "name": "Sakthi Sambar Powder Powder 100g",
+    "expiryDays": 602,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 457.58
+  },
+  {
+    "barcode": "890000100224",
+    "name": "Everest Coriander Powder Powder 200g",
+    "expiryDays": 442,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 275.06
+  },
+  {
+    "barcode": "890000100225",
+    "name": "Everest Chilli Powder Powder 200g",
+    "expiryDays": 667,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 52.58
+  },
+  {
+    "barcode": "890000100226",
+    "name": "Aachi Turmeric Powder Powder 250g",
+    "expiryDays": 384,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 53.0
+  },
+  {
+    "barcode": "890000100227",
+    "name": "MDH Sambar Powder Powder 50g",
+    "expiryDays": 601,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 356.59
+  },
+  {
+    "barcode": "890000100228",
+    "name": "Aachi Chilli Powder Powder 100g",
+    "expiryDays": 674,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 295.86
+  },
+  {
+    "barcode": "890000100229",
+    "name": "Sakthi Sambar Powder 250g",
+    "expiryDays": 540,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 589.78
+  },
+  {
+    "barcode": "890000100230",
+    "name": "Aachi Coriander Powder 100g",
+    "expiryDays": 491,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 430.42
+  },
+  {
+    "barcode": "890000100231",
+    "name": "Everest Coriander Powder Powder 100g",
+    "expiryDays": 555,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 552.4
+  },
+  {
+    "barcode": "890000100232",
+    "name": "Everest Chilli Powder 200g",
+    "expiryDays": 688,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 395.44
+  },
+  {
+    "barcode": "890000100233",
+    "name": "Aachi Turmeric Powder Powder 50g",
+    "expiryDays": 510,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 166.16
+  },
+  {
+    "barcode": "890000100234",
+    "name": "Sakthi Turmeric Powder 50g",
+    "expiryDays": 544,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 199.93
+  },
+  {
+    "barcode": "890000100235",
+    "name": "Everest Rasam Powder Powder 50g",
+    "expiryDays": 651,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 238.47
+  },
+  {
+    "barcode": "890000100236",
+    "name": "MDH Rasam Powder Powder 50g",
+    "expiryDays": 625,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 229.86
+  },
+  {
+    "barcode": "890000100237",
+    "name": "MDH Turmeric Powder 100g",
+    "expiryDays": 539,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 569.65
+  },
+  {
+    "barcode": "890000100238",
+    "name": "Everest Rasam Powder 100g",
+    "expiryDays": 444,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 64.76
+  },
+  {
+    "barcode": "890000100239",
+    "name": "Aachi Coriander Powder Powder 50g",
+    "expiryDays": 681,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 96.01
+  },
+  {
+    "barcode": "890000100240",
+    "name": "Everest Rasam Powder 100g",
+    "expiryDays": 719,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 467.24
+  },
+  {
+    "barcode": "890000100241",
+    "name": "Sakthi Chilli Powder Powder 50g",
+    "expiryDays": 551,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 412.29
+  },
+  {
+    "barcode": "890000100242",
+    "name": "Sakthi Chilli Powder Powder 200g",
+    "expiryDays": 484,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 329.73
+  },
+  {
+    "barcode": "890000100243",
+    "name": "MDH Chilli Powder Powder 100g",
+    "expiryDays": 712,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 569.34
+  },
+  {
+    "barcode": "890000100244",
+    "name": "Everest Chilli Powder Powder 200g",
+    "expiryDays": 622,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 325.93
+  },
+  {
+    "barcode": "890000100245",
+    "name": "Sakthi Rasam Powder Powder 100g",
+    "expiryDays": 391,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 391.88
+  },
+  {
+    "barcode": "890000100246",
+    "name": "MDH Coriander Powder 50g",
+    "expiryDays": 510,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 68.65
+  },
+  {
+    "barcode": "890000100247",
+    "name": "Sakthi Turmeric Powder 250g",
+    "expiryDays": 588,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 73.19
+  },
+  {
+    "barcode": "890000100248",
+    "name": "Sakthi Chilli Powder 200g",
+    "expiryDays": 577,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 50.89
+  },
+  {
+    "barcode": "890000100249",
+    "name": "MDH Rasam Powder 250g",
+    "expiryDays": 556,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 150.23
+  },
+  {
+    "barcode": "890000100250",
+    "name": "MDH Sambar Powder 200g",
+    "expiryDays": 435,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 42.22
+  },
+  {
+    "barcode": "890000100251",
+    "name": "Everest Rasam Powder Powder 250g",
+    "expiryDays": 680,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 23.05
+  },
+  {
+    "barcode": "890000100252",
+    "name": "Aachi Sambar Powder 200g",
+    "expiryDays": 441,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 338.31
+  },
+  {
+    "barcode": "890000100253",
+    "name": "Everest Sambar Powder 200g",
+    "expiryDays": 519,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 90.67
+  },
+  {
+    "barcode": "890000100254",
+    "name": "Sakthi Chilli Powder 250g",
+    "expiryDays": 421,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 505.28
+  },
+  {
+    "barcode": "890000100255",
+    "name": "Everest Coriander Powder 50g",
+    "expiryDays": 438,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 188.94
+  },
+  {
+    "barcode": "890000100256",
+    "name": "Aachi Coriander Powder 200g",
+    "expiryDays": 657,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 261.61
+  },
+  {
+    "barcode": "890000100257",
+    "name": "Aachi Coriander Powder 200g",
+    "expiryDays": 634,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 335.57
+  },
+  {
+    "barcode": "890000100258",
+    "name": "Aachi Chilli Powder 250g",
+    "expiryDays": 690,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 244.39
+  },
+  {
+    "barcode": "890000100259",
+    "name": "MDH Turmeric Powder Powder 50g",
+    "expiryDays": 399,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 219.99
+  },
+  {
+    "barcode": "890000100260",
+    "name": "Aachi Coriander Powder 200g",
+    "expiryDays": 387,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 224.33
+  },
+  {
+    "barcode": "890000100261",
+    "name": "MDH Rasam Powder Powder 250g",
+    "expiryDays": 688,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 125.72
+  },
+  {
+    "barcode": "890000100262",
+    "name": "Sakthi Sambar Powder 250g",
+    "expiryDays": 515,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 136.92
+  },
+  {
+    "barcode": "890000100263",
+    "name": "Sakthi Sambar Powder Powder 200g",
+    "expiryDays": 628,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 250.97
+  },
+  {
+    "barcode": "890000100264",
+    "name": "Everest Turmeric Powder 50g",
+    "expiryDays": 511,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 227.05
+  },
+  {
+    "barcode": "890000100265",
+    "name": "Aachi Turmeric Powder 200g",
+    "expiryDays": 553,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 273.43
+  },
+  {
+    "barcode": "890000100266",
+    "name": "Everest Chilli Powder Powder 250g",
+    "expiryDays": 460,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 307.8
+  },
+  {
+    "barcode": "890000100267",
+    "name": "Everest Turmeric Powder 200g",
+    "expiryDays": 582,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 65.78
+  },
+  {
+    "barcode": "890000100268",
+    "name": "Sakthi Coriander Powder Powder 200g",
+    "expiryDays": 417,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 66.44
+  },
+  {
+    "barcode": "890000100269",
+    "name": "MDH Turmeric Powder Powder 250g",
+    "expiryDays": 450,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 420.06
+  },
+  {
+    "barcode": "890000100270",
+    "name": "MDH Chilli Powder Powder 50g",
+    "expiryDays": 679,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 598.93
+  },
+  {
+    "barcode": "890000100271",
+    "name": "MDH Sambar Powder Powder 50g",
+    "expiryDays": 551,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 317.59
+  },
+  {
+    "barcode": "890000100272",
+    "name": "Sakthi Sambar Powder Powder 100g",
+    "expiryDays": 382,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 93.21
+  },
+  {
+    "barcode": "890000100273",
+    "name": "Sakthi Turmeric Powder Powder 200g",
+    "expiryDays": 655,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 38.78
+  },
+  {
+    "barcode": "890000100274",
+    "name": "Sakthi Chilli Powder Powder 200g",
+    "expiryDays": 592,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 462.59
+  },
+  {
+    "barcode": "890000100275",
+    "name": "Sakthi Coriander Powder Powder 200g",
+    "expiryDays": 525,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 396.75
+  },
+  {
+    "barcode": "890000100276",
+    "name": "Sakthi Sambar Powder 50g",
+    "expiryDays": 620,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 320.29
+  },
+  {
+    "barcode": "890000100277",
+    "name": "Aachi Turmeric Powder Powder 200g",
+    "expiryDays": 474,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 597.89
+  },
+  {
+    "barcode": "890000100278",
+    "name": "MDH Chilli Powder 100g",
+    "expiryDays": 434,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 514.64
+  },
+  {
+    "barcode": "890000100279",
+    "name": "Everest Rasam Powder 250g",
+    "expiryDays": 714,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 581.19
+  },
+  {
+    "barcode": "890000100280",
+    "name": "MDH Turmeric Powder Powder 50g",
+    "expiryDays": 518,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 513.79
+  },
+  {
+    "barcode": "890000100281",
+    "name": "Sakthi Turmeric Powder 100g",
+    "expiryDays": 467,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 479.4
+  },
+  {
+    "barcode": "890000100282",
+    "name": "Sakthi Chilli Powder Powder 50g",
+    "expiryDays": 648,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 351.92
+  },
+  {
+    "barcode": "890000100283",
+    "name": "Everest Coriander Powder 100g",
+    "expiryDays": 398,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 199.39
+  },
+  {
+    "barcode": "890000100284",
+    "name": "Everest Coriander Powder Powder 250g",
+    "expiryDays": 659,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 62.78
+  },
+  {
+    "barcode": "890000100285",
+    "name": "MDH Sambar Powder Powder 250g",
+    "expiryDays": 713,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 320.07
+  },
+  {
+    "barcode": "890000100286",
+    "name": "Sakthi Coriander Powder 100g",
+    "expiryDays": 586,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 311.66
+  },
+  {
+    "barcode": "890000100287",
+    "name": "Aachi Sambar Powder Powder 100g",
+    "expiryDays": 449,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 113.94
+  },
+  {
+    "barcode": "890000100288",
+    "name": "Sakthi Turmeric Powder 200g",
+    "expiryDays": 493,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 133.86
+  },
+  {
+    "barcode": "890000100289",
+    "name": "MDH Rasam Powder 200g",
+    "expiryDays": 622,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 391.77
+  },
+  {
+    "barcode": "890000100290",
+    "name": "Sakthi Rasam Powder 200g",
+    "expiryDays": 379,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 67.11
+  },
+  {
+    "barcode": "890000100291",
+    "name": "MDH Rasam Powder 250g",
+    "expiryDays": 619,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 535.62
+  },
+  {
+    "barcode": "890000100292",
+    "name": "MDH Turmeric Powder 250g",
+    "expiryDays": 715,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 255.53
+  },
+  {
+    "barcode": "890000100293",
+    "name": "Everest Sambar Powder 50g",
+    "expiryDays": 590,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 261.06
+  },
+  {
+    "barcode": "890000100294",
+    "name": "Everest Rasam Powder 200g",
+    "expiryDays": 525,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 519.66
+  },
+  {
+    "barcode": "890000100295",
+    "name": "MDH Turmeric Powder 250g",
+    "expiryDays": 554,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 318.69
+  },
+  {
+    "barcode": "890000100296",
+    "name": "Aachi Turmeric Powder Powder 100g",
+    "expiryDays": 427,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 175.13
+  },
+  {
+    "barcode": "890000100297",
+    "name": "Sakthi Rasam Powder 50g",
+    "expiryDays": 513,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 568.32
+  },
+  {
+    "barcode": "890000100298",
+    "name": "Everest Rasam Powder Powder 100g",
+    "expiryDays": 660,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 438.25
+  },
+  {
+    "barcode": "890000100299",
+    "name": "Sakthi Rasam Powder Powder 250g",
+    "expiryDays": 620,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 529.86
+  },
+  {
+    "barcode": "890000100300",
+    "name": "Everest Sambar Powder Powder 50g",
+    "expiryDays": 623,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 285.19
+  },
+  {
+    "barcode": "890000100301",
+    "name": "Sakthi Rasam Powder 200g",
+    "expiryDays": 390,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 183.19
+  },
+  {
+    "barcode": "890000100302",
+    "name": "Everest Turmeric Powder 50g",
+    "expiryDays": 585,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 97.68
+  },
+  {
+    "barcode": "890000100303",
+    "name": "MDH Turmeric Powder Powder 250g",
+    "expiryDays": 388,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 252.34
+  },
+  {
+    "barcode": "890000100304",
+    "name": "Sakthi Turmeric Powder 200g",
+    "expiryDays": 562,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 312.47
+  },
+  {
+    "barcode": "890000100305",
+    "name": "MDH Coriander Powder 50g",
+    "expiryDays": 414,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 248.46
+  },
+  {
+    "barcode": "890000100306",
+    "name": "MDH Coriander Powder 200g",
+    "expiryDays": 466,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 369.43
+  },
+  {
+    "barcode": "890000100307",
+    "name": "Everest Coriander Powder 50g",
+    "expiryDays": 384,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 99.48
+  },
+  {
+    "barcode": "890000100308",
+    "name": "MDH Chilli Powder 250g",
+    "expiryDays": 675,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 538.02
+  },
+  {
+    "barcode": "890000100309",
+    "name": "Sakthi Turmeric Powder 200g",
+    "expiryDays": 566,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 594.56
+  },
+  {
+    "barcode": "890000100310",
+    "name": "MDH Coriander Powder Powder 200g",
+    "expiryDays": 727,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 346.5
+  },
+  {
+    "barcode": "890000100311",
+    "name": "Everest Sambar Powder Powder 200g",
+    "expiryDays": 709,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 83.57
+  },
+  {
+    "barcode": "890000100312",
+    "name": "Everest Coriander Powder 200g",
+    "expiryDays": 670,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 295.26
+  },
+  {
+    "barcode": "890000100313",
+    "name": "Sakthi Sambar Powder 250g",
+    "expiryDays": 633,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 384.83
+  },
+  {
+    "barcode": "890000100314",
+    "name": "Everest Rasam Powder 100g",
+    "expiryDays": 658,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 569.96
+  },
+  {
+    "barcode": "890000100315",
+    "name": "Aachi Rasam Powder Powder 50g",
+    "expiryDays": 525,
+    "category": "Spices",
+    "brand": "Aachi",
+    "price": 262.89
+  },
+  {
+    "barcode": "890000100316",
+    "name": "Everest Rasam Powder Powder 250g",
+    "expiryDays": 396,
+    "category": "Spices",
+    "brand": "Everest",
+    "price": 429.35
+  },
+  {
+    "barcode": "890000100317",
+    "name": "Sakthi Coriander Powder Powder 200g",
+    "expiryDays": 634,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 238.56
+  },
+  {
+    "barcode": "890000100318",
+    "name": "Sakthi Chilli Powder Powder 200g",
+    "expiryDays": 711,
+    "category": "Spices",
+    "brand": "Sakthi",
+    "price": 467.75
+  },
+  {
+    "barcode": "890000100319",
+    "name": "MDH Coriander Powder 250g",
+    "expiryDays": 491,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 181.82
+  },
+  {
+    "barcode": "890000100320",
+    "name": "MDH Rasam Powder Powder 200g",
+    "expiryDays": 725,
+    "category": "Spices",
+    "brand": "MDH",
+    "price": 140.22
+  },
+  {
+    "barcode": "890000100321",
+    "name": "ITC Classic Pack 100g",
+    "expiryDays": 466,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 561.55
+  },
+  {
+    "barcode": "890000100322",
+    "name": "Lays Classic Pack 20g",
+    "expiryDays": 382,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 494.66
+  },
+  {
+    "barcode": "890000100323",
+    "name": "Sunfeast Classic Pack 20g",
+    "expiryDays": 220,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 220.89
+  },
+  {
+    "barcode": "890000100324",
+    "name": "ITC Namkeen Pack 52g",
+    "expiryDays": 289,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 137.2
+  },
+  {
+    "barcode": "890000100325",
+    "name": "Parle Classic Pack 150g",
+    "expiryDays": 250,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 83.35
+  },
+  {
+    "barcode": "890000100326",
+    "name": "Parle Masala 40g",
+    "expiryDays": 522,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 545.01
+  },
+  {
+    "barcode": "890000100327",
+    "name": "Sunfeast Namkeen 40g",
+    "expiryDays": 231,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 259.71
+  },
+  {
+    "barcode": "890000100328",
+    "name": "ITC Chips 200g",
+    "expiryDays": 182,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 579.42
+  },
+  {
+    "barcode": "890000100329",
+    "name": "Sunfeast Cookies Pack 200g",
+    "expiryDays": 424,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 397.31
+  },
+  {
+    "barcode": "890000100330",
+    "name": "Lays Classic 52g",
+    "expiryDays": 225,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 398.33
+  },
+  {
+    "barcode": "890000100331",
+    "name": "Sunfeast Biscuits 200g",
+    "expiryDays": 269,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 262.37
+  },
+  {
+    "barcode": "890000100332",
+    "name": "Sunfeast Chips Pack 100g",
+    "expiryDays": 275,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 563.23
+  },
+  {
+    "barcode": "890000100333",
+    "name": "Lays Chips Pack 20g",
+    "expiryDays": 470,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 369.61
+  },
+  {
+    "barcode": "890000100334",
+    "name": "Lays Classic Pack 100g",
+    "expiryDays": 248,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 513.61
+  },
+  {
+    "barcode": "890000100335",
+    "name": "ITC Classic 40g",
+    "expiryDays": 349,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 114.25
+  },
+  {
+    "barcode": "890000100336",
+    "name": "ITC Namkeen 52g",
+    "expiryDays": 187,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 447.24
+  },
+  {
+    "barcode": "890000100337",
+    "name": "Lays Biscuits 200g",
+    "expiryDays": 269,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 374.35
+  },
+  {
+    "barcode": "890000100338",
+    "name": "ITC Cookies Pack 150g",
+    "expiryDays": 224,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 252.48
+  },
+  {
+    "barcode": "890000100339",
+    "name": "Britannia Masala Pack 40g",
+    "expiryDays": 345,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 562.78
+  },
+  {
+    "barcode": "890000100340",
+    "name": "Britannia Classic 100g",
+    "expiryDays": 408,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 457.18
+  },
+  {
+    "barcode": "890000100341",
+    "name": "Lays Classic 150g",
+    "expiryDays": 313,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 399.14
+  },
+  {
+    "barcode": "890000100342",
+    "name": "Sunfeast Chips 200g",
+    "expiryDays": 418,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 197.95
+  },
+  {
+    "barcode": "890000100343",
+    "name": "ITC Namkeen Pack 150g",
+    "expiryDays": 533,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 88.1
+  },
+  {
+    "barcode": "890000100344",
+    "name": "Lays Classic 150g",
+    "expiryDays": 292,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 575.27
+  },
+  {
+    "barcode": "890000100345",
+    "name": "ITC Masala Pack 100g",
+    "expiryDays": 392,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 427.13
+  },
+  {
+    "barcode": "890000100346",
+    "name": "ITC Biscuits 200g",
+    "expiryDays": 306,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 414.6
+  },
+  {
+    "barcode": "890000100347",
+    "name": "Parle Chips Pack 150g",
+    "expiryDays": 450,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 428.18
+  },
+  {
+    "barcode": "890000100348",
+    "name": "Britannia Biscuits 20g",
+    "expiryDays": 460,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 543.68
+  },
+  {
+    "barcode": "890000100349",
+    "name": "Sunfeast Biscuits 150g",
+    "expiryDays": 264,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 210.31
+  },
+  {
+    "barcode": "890000100350",
+    "name": "Parle Cookies 20g",
+    "expiryDays": 478,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 303.52
+  },
+  {
+    "barcode": "890000100351",
+    "name": "Parle Cookies Pack 20g",
+    "expiryDays": 247,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 317.68
+  },
+  {
+    "barcode": "890000100352",
+    "name": "ITC Biscuits Pack 20g",
+    "expiryDays": 524,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 488.01
+  },
+  {
+    "barcode": "890000100353",
+    "name": "Britannia Cookies 52g",
+    "expiryDays": 291,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 355.42
+  },
+  {
+    "barcode": "890000100354",
+    "name": "Britannia Cookies 52g",
+    "expiryDays": 457,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 596.59
+  },
+  {
+    "barcode": "890000100355",
+    "name": "Britannia Cookies Pack 20g",
+    "expiryDays": 389,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 124.39
+  },
+  {
+    "barcode": "890000100356",
+    "name": "Sunfeast Namkeen Pack 200g",
+    "expiryDays": 371,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 595.86
+  },
+  {
+    "barcode": "890000100357",
+    "name": "ITC Cookies Pack 100g",
+    "expiryDays": 221,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 415.98
+  },
+  {
+    "barcode": "890000100358",
+    "name": "Parle Masala Pack 200g",
+    "expiryDays": 240,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 123.51
+  },
+  {
+    "barcode": "890000100359",
+    "name": "Parle Cookies 150g",
+    "expiryDays": 294,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 504.2
+  },
+  {
+    "barcode": "890000100360",
+    "name": "Britannia Classic Pack 100g",
+    "expiryDays": 452,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 239.98
+  },
+  {
+    "barcode": "890000100361",
+    "name": "Sunfeast Masala Pack 100g",
+    "expiryDays": 259,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 179.88
+  },
+  {
+    "barcode": "890000100362",
+    "name": "Britannia Chips Pack 200g",
+    "expiryDays": 494,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 464.31
+  },
+  {
+    "barcode": "890000100363",
+    "name": "Britannia Masala 40g",
+    "expiryDays": 231,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 364.49
+  },
+  {
+    "barcode": "890000100364",
+    "name": "ITC Biscuits 200g",
+    "expiryDays": 305,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 449.51
+  },
+  {
+    "barcode": "890000100365",
+    "name": "ITC Cookies 40g",
+    "expiryDays": 208,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 101.28
+  },
+  {
+    "barcode": "890000100366",
+    "name": "Lays Masala Pack 200g",
+    "expiryDays": 475,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 366.79
+  },
+  {
+    "barcode": "890000100367",
+    "name": "Lays Masala 52g",
+    "expiryDays": 518,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 322.33
+  },
+  {
+    "barcode": "890000100368",
+    "name": "ITC Classic 52g",
+    "expiryDays": 465,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 570.14
+  },
+  {
+    "barcode": "890000100369",
+    "name": "Sunfeast Namkeen Pack 200g",
+    "expiryDays": 464,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 307.46
+  },
+  {
+    "barcode": "890000100370",
+    "name": "Lays Namkeen Pack 200g",
+    "expiryDays": 448,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 204.87
+  },
+  {
+    "barcode": "890000100371",
+    "name": "ITC Cookies Pack 40g",
+    "expiryDays": 372,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 126.65
+  },
+  {
+    "barcode": "890000100372",
+    "name": "Parle Cookies 40g",
+    "expiryDays": 333,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 517.37
+  },
+  {
+    "barcode": "890000100373",
+    "name": "Sunfeast Cookies Pack 20g",
+    "expiryDays": 393,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 343.23
+  },
+  {
+    "barcode": "890000100374",
+    "name": "Sunfeast Cookies Pack 40g",
+    "expiryDays": 284,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 211.55
+  },
+  {
+    "barcode": "890000100375",
+    "name": "Britannia Cookies 52g",
+    "expiryDays": 454,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 440.26
+  },
+  {
+    "barcode": "890000100376",
+    "name": "Sunfeast Chips Pack 52g",
+    "expiryDays": 524,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 370.88
+  },
+  {
+    "barcode": "890000100377",
+    "name": "Britannia Chips 40g",
+    "expiryDays": 425,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 141.16
+  },
+  {
+    "barcode": "890000100378",
+    "name": "Lays Classic 20g",
+    "expiryDays": 277,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 578.0
+  },
+  {
+    "barcode": "890000100379",
+    "name": "Britannia Namkeen 100g",
+    "expiryDays": 536,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 370.55
+  },
+  {
+    "barcode": "890000100380",
+    "name": "Sunfeast Cookies Pack 40g",
+    "expiryDays": 324,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 240.78
+  },
+  {
+    "barcode": "890000100381",
+    "name": "Parle Namkeen Pack 52g",
+    "expiryDays": 313,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 228.59
+  },
+  {
+    "barcode": "890000100382",
+    "name": "ITC Cookies Pack 20g",
+    "expiryDays": 343,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 550.31
+  },
+  {
+    "barcode": "890000100383",
+    "name": "Lays Classic 100g",
+    "expiryDays": 468,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 521.17
+  },
+  {
+    "barcode": "890000100384",
+    "name": "Sunfeast Chips Pack 52g",
+    "expiryDays": 331,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 108.4
+  },
+  {
+    "barcode": "890000100385",
+    "name": "Lays Masala 100g",
+    "expiryDays": 435,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 339.37
+  },
+  {
+    "barcode": "890000100386",
+    "name": "Lays Classic Pack 100g",
+    "expiryDays": 415,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 117.58
+  },
+  {
+    "barcode": "890000100387",
+    "name": "Lays Masala Pack 40g",
+    "expiryDays": 274,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 551.8
+  },
+  {
+    "barcode": "890000100388",
+    "name": "Parle Namkeen 20g",
+    "expiryDays": 218,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 568.21
+  },
+  {
+    "barcode": "890000100389",
+    "name": "Britannia Chips 100g",
+    "expiryDays": 502,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 154.23
+  },
+  {
+    "barcode": "890000100390",
+    "name": "Sunfeast Chips Pack 40g",
+    "expiryDays": 371,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 55.06
+  },
+  {
+    "barcode": "890000100391",
+    "name": "Parle Cookies Pack 200g",
+    "expiryDays": 188,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 23.84
+  },
+  {
+    "barcode": "890000100392",
+    "name": "Parle Cookies 20g",
+    "expiryDays": 451,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 438.87
+  },
+  {
+    "barcode": "890000100393",
+    "name": "Parle Classic Pack 20g",
+    "expiryDays": 271,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 82.07
+  },
+  {
+    "barcode": "890000100394",
+    "name": "Britannia Biscuits 40g",
+    "expiryDays": 278,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 379.47
+  },
+  {
+    "barcode": "890000100395",
+    "name": "Lays Classic Pack 52g",
+    "expiryDays": 220,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 236.37
+  },
+  {
+    "barcode": "890000100396",
+    "name": "ITC Cookies 150g",
+    "expiryDays": 536,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 151.0
+  },
+  {
+    "barcode": "890000100397",
+    "name": "Britannia Namkeen 200g",
+    "expiryDays": 227,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 255.06
+  },
+  {
+    "barcode": "890000100398",
+    "name": "ITC Biscuits 100g",
+    "expiryDays": 506,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 25.48
+  },
+  {
+    "barcode": "890000100399",
+    "name": "Sunfeast Chips Pack 100g",
+    "expiryDays": 510,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 474.94
+  },
+  {
+    "barcode": "890000100400",
+    "name": "Parle Chips 150g",
+    "expiryDays": 297,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 142.62
+  },
+  {
+    "barcode": "890000100401",
+    "name": "Parle Cookies 52g",
+    "expiryDays": 218,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 416.97
+  },
+  {
+    "barcode": "890000100402",
+    "name": "Lays Biscuits 150g",
+    "expiryDays": 271,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 558.68
+  },
+  {
+    "barcode": "890000100403",
+    "name": "Lays Chips 40g",
+    "expiryDays": 383,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 558.75
+  },
+  {
+    "barcode": "890000100404",
+    "name": "Lays Masala 150g",
+    "expiryDays": 470,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 504.1
+  },
+  {
+    "barcode": "890000100405",
+    "name": "ITC Namkeen Pack 150g",
+    "expiryDays": 376,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 458.25
+  },
+  {
+    "barcode": "890000100406",
+    "name": "Sunfeast Namkeen 200g",
+    "expiryDays": 436,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 452.36
+  },
+  {
+    "barcode": "890000100407",
+    "name": "Lays Chips Pack 20g",
+    "expiryDays": 298,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 506.43
+  },
+  {
+    "barcode": "890000100408",
+    "name": "Lays Biscuits Pack 150g",
+    "expiryDays": 347,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 37.18
+  },
+  {
+    "barcode": "890000100409",
+    "name": "Lays Cookies 100g",
+    "expiryDays": 362,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 340.76
+  },
+  {
+    "barcode": "890000100410",
+    "name": "ITC Cookies Pack 40g",
+    "expiryDays": 223,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 467.86
+  },
+  {
+    "barcode": "890000100411",
+    "name": "Lays Masala 200g",
+    "expiryDays": 222,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 175.42
+  },
+  {
+    "barcode": "890000100412",
+    "name": "ITC Namkeen 200g",
+    "expiryDays": 379,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 203.67
+  },
+  {
+    "barcode": "890000100413",
+    "name": "Britannia Chips Pack 20g",
+    "expiryDays": 407,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 228.75
+  },
+  {
+    "barcode": "890000100414",
+    "name": "Lays Chips 40g",
+    "expiryDays": 275,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 269.97
+  },
+  {
+    "barcode": "890000100415",
+    "name": "Parle Biscuits Pack 150g",
+    "expiryDays": 232,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 35.23
+  },
+  {
+    "barcode": "890000100416",
+    "name": "Lays Biscuits Pack 20g",
+    "expiryDays": 377,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 27.16
+  },
+  {
+    "barcode": "890000100417",
+    "name": "ITC Cookies 20g",
+    "expiryDays": 472,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 322.24
+  },
+  {
+    "barcode": "890000100418",
+    "name": "ITC Masala Pack 40g",
+    "expiryDays": 334,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 175.68
+  },
+  {
+    "barcode": "890000100419",
+    "name": "Sunfeast Chips Pack 40g",
+    "expiryDays": 321,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 264.24
+  },
+  {
+    "barcode": "890000100420",
+    "name": "ITC Chips Pack 52g",
+    "expiryDays": 306,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 438.12
+  },
+  {
+    "barcode": "890000100421",
+    "name": "ITC Biscuits 150g",
+    "expiryDays": 414,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 82.04
+  },
+  {
+    "barcode": "890000100422",
+    "name": "Lays Chips Pack 100g",
+    "expiryDays": 497,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 240.34
+  },
+  {
+    "barcode": "890000100423",
+    "name": "Lays Cookies Pack 52g",
+    "expiryDays": 513,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 585.05
+  },
+  {
+    "barcode": "890000100424",
+    "name": "Sunfeast Classic 52g",
+    "expiryDays": 425,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 202.23
+  },
+  {
+    "barcode": "890000100425",
+    "name": "ITC Classic Pack 52g",
+    "expiryDays": 474,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 473.55
+  },
+  {
+    "barcode": "890000100426",
+    "name": "Lays Cookies Pack 52g",
+    "expiryDays": 366,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 86.05
+  },
+  {
+    "barcode": "890000100427",
+    "name": "Parle Masala 150g",
+    "expiryDays": 529,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 465.22
+  },
+  {
+    "barcode": "890000100428",
+    "name": "Britannia Namkeen 100g",
+    "expiryDays": 404,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 482.66
+  },
+  {
+    "barcode": "890000100429",
+    "name": "Britannia Cookies Pack 200g",
+    "expiryDays": 251,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 387.33
+  },
+  {
+    "barcode": "890000100430",
+    "name": "Sunfeast Classic 200g",
+    "expiryDays": 396,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 477.66
+  },
+  {
+    "barcode": "890000100431",
+    "name": "Britannia Cookies Pack 150g",
+    "expiryDays": 478,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 252.47
+  },
+  {
+    "barcode": "890000100432",
+    "name": "Parle Namkeen 100g",
+    "expiryDays": 364,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 426.95
+  },
+  {
+    "barcode": "890000100433",
+    "name": "Parle Biscuits 200g",
+    "expiryDays": 235,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 465.99
+  },
+  {
+    "barcode": "890000100434",
+    "name": "Lays Masala 200g",
+    "expiryDays": 468,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 590.49
+  },
+  {
+    "barcode": "890000100435",
+    "name": "ITC Classic 100g",
+    "expiryDays": 185,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 77.19
+  },
+  {
+    "barcode": "890000100436",
+    "name": "Sunfeast Biscuits 200g",
+    "expiryDays": 408,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 236.99
+  },
+  {
+    "barcode": "890000100437",
+    "name": "ITC Namkeen 150g",
+    "expiryDays": 356,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 598.67
+  },
+  {
+    "barcode": "890000100438",
+    "name": "ITC Chips Pack 52g",
+    "expiryDays": 223,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 87.32
+  },
+  {
+    "barcode": "890000100439",
+    "name": "Sunfeast Classic Pack 52g",
+    "expiryDays": 413,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 474.88
+  },
+  {
+    "barcode": "890000100440",
+    "name": "Parle Cookies Pack 52g",
+    "expiryDays": 229,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 274.14
+  },
+  {
+    "barcode": "890000100441",
+    "name": "ITC Classic Pack 20g",
+    "expiryDays": 202,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 489.91
+  },
+  {
+    "barcode": "890000100442",
+    "name": "Britannia Chips 52g",
+    "expiryDays": 526,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 484.03
+  },
+  {
+    "barcode": "890000100443",
+    "name": "Sunfeast Biscuits 40g",
+    "expiryDays": 349,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 344.71
+  },
+  {
+    "barcode": "890000100444",
+    "name": "ITC Masala 100g",
+    "expiryDays": 275,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 391.48
+  },
+  {
+    "barcode": "890000100445",
+    "name": "ITC Cookies 20g",
+    "expiryDays": 410,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 363.48
+  },
+  {
+    "barcode": "890000100446",
+    "name": "ITC Chips 200g",
+    "expiryDays": 285,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 181.44
+  },
+  {
+    "barcode": "890000100447",
+    "name": "Britannia Biscuits 20g",
+    "expiryDays": 367,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 209.07
+  },
+  {
+    "barcode": "890000100448",
+    "name": "ITC Chips Pack 52g",
+    "expiryDays": 450,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 580.23
+  },
+  {
+    "barcode": "890000100449",
+    "name": "Lays Biscuits Pack 100g",
+    "expiryDays": 480,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 86.25
+  },
+  {
+    "barcode": "890000100450",
+    "name": "Lays Cookies 150g",
+    "expiryDays": 524,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 429.47
+  },
+  {
+    "barcode": "890000100451",
+    "name": "Lays Biscuits 150g",
+    "expiryDays": 524,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 97.69
+  },
+  {
+    "barcode": "890000100452",
+    "name": "Britannia Masala 52g",
+    "expiryDays": 273,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 236.52
+  },
+  {
+    "barcode": "890000100453",
+    "name": "Sunfeast Biscuits Pack 100g",
+    "expiryDays": 485,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 99.96
+  },
+  {
+    "barcode": "890000100454",
+    "name": "ITC Cookies Pack 40g",
+    "expiryDays": 505,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 331.68
+  },
+  {
+    "barcode": "890000100455",
+    "name": "Sunfeast Biscuits Pack 40g",
+    "expiryDays": 327,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 101.37
+  },
+  {
+    "barcode": "890000100456",
+    "name": "Lays Cookies 150g",
+    "expiryDays": 363,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 572.07
+  },
+  {
+    "barcode": "890000100457",
+    "name": "ITC Masala Pack 40g",
+    "expiryDays": 467,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 313.15
+  },
+  {
+    "barcode": "890000100458",
+    "name": "ITC Cookies Pack 200g",
+    "expiryDays": 392,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 431.88
+  },
+  {
+    "barcode": "890000100459",
+    "name": "ITC Cookies 40g",
+    "expiryDays": 469,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 37.9
+  },
+  {
+    "barcode": "890000100460",
+    "name": "Sunfeast Classic Pack 20g",
+    "expiryDays": 295,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 331.81
+  },
+  {
+    "barcode": "890000100461",
+    "name": "Sunfeast Cookies Pack 150g",
+    "expiryDays": 461,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 316.27
+  },
+  {
+    "barcode": "890000100462",
+    "name": "Parle Chips Pack 52g",
+    "expiryDays": 457,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 497.11
+  },
+  {
+    "barcode": "890000100463",
+    "name": "Britannia Namkeen 100g",
+    "expiryDays": 397,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 79.4
+  },
+  {
+    "barcode": "890000100464",
+    "name": "Sunfeast Classic Pack 20g",
+    "expiryDays": 314,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 222.17
+  },
+  {
+    "barcode": "890000100465",
+    "name": "Britannia Cookies 20g",
+    "expiryDays": 287,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 490.21
+  },
+  {
+    "barcode": "890000100466",
+    "name": "Parle Namkeen Pack 52g",
+    "expiryDays": 264,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 377.37
+  },
+  {
+    "barcode": "890000100467",
+    "name": "Sunfeast Masala Pack 20g",
+    "expiryDays": 452,
+    "category": "Snacks",
+    "brand": "Sunfeast",
+    "price": 183.03
+  },
+  {
+    "barcode": "890000100468",
+    "name": "Parle Masala Pack 52g",
+    "expiryDays": 328,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 352.19
+  },
+  {
+    "barcode": "890000100469",
+    "name": "Parle Namkeen 20g",
+    "expiryDays": 390,
+    "category": "Snacks",
+    "brand": "Parle",
+    "price": 552.89
+  },
+  {
+    "barcode": "890000100470",
+    "name": "Lays Namkeen 40g",
+    "expiryDays": 307,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 104.82
+  },
+  {
+    "barcode": "890000100471",
+    "name": "Lays Masala Pack 200g",
+    "expiryDays": 430,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 102.46
+  },
+  {
+    "barcode": "890000100472",
+    "name": "Lays Namkeen Pack 100g",
+    "expiryDays": 411,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 63.8
+  },
+  {
+    "barcode": "890000100473",
+    "name": "Britannia Cookies Pack 150g",
+    "expiryDays": 535,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 563.07
+  },
+  {
+    "barcode": "890000100474",
+    "name": "Lays Cookies Pack 100g",
+    "expiryDays": 477,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 21.43
+  },
+  {
+    "barcode": "890000100475",
+    "name": "Britannia Namkeen Pack 100g",
+    "expiryDays": 212,
+    "category": "Snacks",
+    "brand": "Britannia",
+    "price": 481.49
+  },
+  {
+    "barcode": "890000100476",
+    "name": "ITC Masala 100g",
+    "expiryDays": 433,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 175.75
+  },
+  {
+    "barcode": "890000100477",
+    "name": "Lays Classic 150g",
+    "expiryDays": 469,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 514.41
+  },
+  {
+    "barcode": "890000100478",
+    "name": "Lays Namkeen 20g",
+    "expiryDays": 230,
+    "category": "Snacks",
+    "brand": "Lays",
+    "price": 383.18
+  },
+  {
+    "barcode": "890000100479",
+    "name": "ITC Chips 20g",
+    "expiryDays": 405,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 284.78
+  },
+  {
+    "barcode": "890000100480",
+    "name": "ITC Masala 200g",
+    "expiryDays": 512,
+    "category": "Snacks",
+    "brand": "ITC",
+    "price": 195.08
+  },
+  {
+    "barcode": "890000100481",
+    "name": "Nilgiris Milk 1000g",
+    "expiryDays": 7,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 67.8
+  },
+  {
+    "barcode": "890000100482",
+    "name": "Amul Milk 500g",
+    "expiryDays": 14,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 425.68
+  },
+  {
+    "barcode": "890000100483",
+    "name": "Amul Paneer 100ml",
+    "expiryDays": 3,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 143.78
+  },
+  {
+    "barcode": "890000100484",
+    "name": "Aavin Butter 200g",
+    "expiryDays": 3,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 24.68
+  },
+  {
+    "barcode": "890000100485",
+    "name": "Nilgiris Milk 500ml",
+    "expiryDays": 10,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 61.08
+  },
+  {
+    "barcode": "890000100486",
+    "name": "Hatsun Milk 1000ml",
+    "expiryDays": 4,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 201.74
+  },
+  {
+    "barcode": "890000100487",
+    "name": "Nilgiris Butter 500ml",
+    "expiryDays": 13,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 595.91
+  },
+  {
+    "barcode": "890000100488",
+    "name": "Amul Milk 1000ml",
+    "expiryDays": 12,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 397.01
+  },
+  {
+    "barcode": "890000100489",
+    "name": "Hatsun Curd 250ml",
+    "expiryDays": 13,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 454.0
+  },
+  {
+    "barcode": "890000100490",
+    "name": "Hatsun Cheese Slices 500ml",
+    "expiryDays": 4,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 540.02
+  },
+  {
+    "barcode": "890000100491",
+    "name": "Amul Milk 1000g",
+    "expiryDays": 8,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 578.68
+  },
+  {
+    "barcode": "890000100492",
+    "name": "Nilgiris Butter 200g",
+    "expiryDays": 13,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 68.86
+  },
+  {
+    "barcode": "890000100493",
+    "name": "Nilgiris Flavoured Milk 200g",
+    "expiryDays": 6,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 320.29
+  },
+  {
+    "barcode": "890000100494",
+    "name": "Amul Flavoured Milk 500g",
+    "expiryDays": 13,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 51.65
+  },
+  {
+    "barcode": "890000100495",
+    "name": "Amul Paneer 500ml",
+    "expiryDays": 6,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 309.76
+  },
+  {
+    "barcode": "890000100496",
+    "name": "Aavin Cheese Slices 100g",
+    "expiryDays": 8,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 96.55
+  },
+  {
+    "barcode": "890000100497",
+    "name": "Hatsun Curd 250ml",
+    "expiryDays": 15,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 293.19
+  },
+  {
+    "barcode": "890000100498",
+    "name": "Aavin Milk 1000ml",
+    "expiryDays": 3,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 172.07
+  },
+  {
+    "barcode": "890000100499",
+    "name": "Aavin Milk 500g",
+    "expiryDays": 13,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 433.32
+  },
+  {
+    "barcode": "890000100500",
+    "name": "Hatsun Paneer 500ml",
+    "expiryDays": 13,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 331.21
+  },
+  {
+    "barcode": "890000100501",
+    "name": "Amul Curd 100g",
+    "expiryDays": 4,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 316.56
+  },
+  {
+    "barcode": "890000100502",
+    "name": "Amul Butter 250g",
+    "expiryDays": 12,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 387.89
+  },
+  {
+    "barcode": "890000100503",
+    "name": "Aavin Curd 250g",
+    "expiryDays": 14,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 572.99
+  },
+  {
+    "barcode": "890000100504",
+    "name": "Amul Milk 200ml",
+    "expiryDays": 9,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 87.27
+  },
+  {
+    "barcode": "890000100505",
+    "name": "Aavin Curd 250ml",
+    "expiryDays": 4,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 27.35
+  },
+  {
+    "barcode": "890000100506",
+    "name": "Amul Flavoured Milk 200ml",
+    "expiryDays": 10,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 572.75
+  },
+  {
+    "barcode": "890000100507",
+    "name": "Nilgiris Butter 250ml",
+    "expiryDays": 14,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 473.05
+  },
+  {
+    "barcode": "890000100508",
+    "name": "Nilgiris Flavoured Milk 200ml",
+    "expiryDays": 8,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 488.12
+  },
+  {
+    "barcode": "890000100509",
+    "name": "Nilgiris Cheese Slices 100g",
+    "expiryDays": 14,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 585.53
+  },
+  {
+    "barcode": "890000100510",
+    "name": "Aavin Paneer 500g",
+    "expiryDays": 3,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 309.77
+  },
+  {
+    "barcode": "890000100511",
+    "name": "Amul Curd 100g",
+    "expiryDays": 15,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 79.68
+  },
+  {
+    "barcode": "890000100512",
+    "name": "Aavin Butter 100ml",
+    "expiryDays": 3,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 161.84
+  },
+  {
+    "barcode": "890000100513",
+    "name": "Hatsun Curd 200ml",
+    "expiryDays": 5,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 560.07
+  },
+  {
+    "barcode": "890000100514",
+    "name": "Aavin Cheese Slices 500ml",
+    "expiryDays": 8,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 163.99
+  },
+  {
+    "barcode": "890000100515",
+    "name": "Nilgiris Curd 100g",
+    "expiryDays": 4,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 311.18
+  },
+  {
+    "barcode": "890000100516",
+    "name": "Aavin Butter 200ml",
+    "expiryDays": 9,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 59.98
+  },
+  {
+    "barcode": "890000100517",
+    "name": "Hatsun Curd 200g",
+    "expiryDays": 4,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 340.79
+  },
+  {
+    "barcode": "890000100518",
+    "name": "Aavin Curd 100g",
+    "expiryDays": 12,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 475.01
+  },
+  {
+    "barcode": "890000100519",
+    "name": "Amul Paneer 250g",
+    "expiryDays": 15,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 470.01
+  },
+  {
+    "barcode": "890000100520",
+    "name": "Amul Butter 100g",
+    "expiryDays": 3,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 155.14
+  },
+  {
+    "barcode": "890000100521",
+    "name": "Nilgiris Flavoured Milk 1000ml",
+    "expiryDays": 8,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 20.85
+  },
+  {
+    "barcode": "890000100522",
+    "name": "Hatsun Flavoured Milk 1000g",
+    "expiryDays": 4,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 139.01
+  },
+  {
+    "barcode": "890000100523",
+    "name": "Amul Paneer 500ml",
+    "expiryDays": 5,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 432.76
+  },
+  {
+    "barcode": "890000100524",
+    "name": "Aavin Milk 200g",
+    "expiryDays": 14,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 539.44
+  },
+  {
+    "barcode": "890000100525",
+    "name": "Hatsun Flavoured Milk 200ml",
+    "expiryDays": 11,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 97.44
+  },
+  {
+    "barcode": "890000100526",
+    "name": "Hatsun Milk 1000ml",
+    "expiryDays": 9,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 404.22
+  },
+  {
+    "barcode": "890000100527",
+    "name": "Amul Butter 250g",
+    "expiryDays": 8,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 557.1
+  },
+  {
+    "barcode": "890000100528",
+    "name": "Hatsun Flavoured Milk 1000g",
+    "expiryDays": 8,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 282.6
+  },
+  {
+    "barcode": "890000100529",
+    "name": "Amul Milk 200ml",
+    "expiryDays": 15,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 466.69
+  },
+  {
+    "barcode": "890000100530",
+    "name": "Aavin Butter 100ml",
+    "expiryDays": 10,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 290.31
+  },
+  {
+    "barcode": "890000100531",
+    "name": "Hatsun Milk 1000g",
+    "expiryDays": 15,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 140.43
+  },
+  {
+    "barcode": "890000100532",
+    "name": "Nilgiris Paneer 250ml",
+    "expiryDays": 4,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 111.42
+  },
+  {
+    "barcode": "890000100533",
+    "name": "Nilgiris Flavoured Milk 1000ml",
+    "expiryDays": 6,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 504.84
+  },
+  {
+    "barcode": "890000100534",
+    "name": "Nilgiris Butter 100ml",
+    "expiryDays": 8,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 249.82
+  },
+  {
+    "barcode": "890000100535",
+    "name": "Aavin Flavoured Milk 500g",
+    "expiryDays": 5,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 38.03
+  },
+  {
+    "barcode": "890000100536",
+    "name": "Hatsun Paneer 200ml",
+    "expiryDays": 10,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 79.11
+  },
+  {
+    "barcode": "890000100537",
+    "name": "Amul Milk 200ml",
+    "expiryDays": 15,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 589.89
+  },
+  {
+    "barcode": "890000100538",
+    "name": "Amul Butter 500g",
+    "expiryDays": 13,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 385.57
+  },
+  {
+    "barcode": "890000100539",
+    "name": "Aavin Cheese Slices 250ml",
+    "expiryDays": 3,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 598.35
+  },
+  {
+    "barcode": "890000100540",
+    "name": "Amul Flavoured Milk 500ml",
+    "expiryDays": 4,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 544.95
+  },
+  {
+    "barcode": "890000100541",
+    "name": "Nilgiris Milk 200g",
+    "expiryDays": 3,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 117.43
+  },
+  {
+    "barcode": "890000100542",
+    "name": "Hatsun Flavoured Milk 500g",
+    "expiryDays": 3,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 241.98
+  },
+  {
+    "barcode": "890000100543",
+    "name": "Hatsun Butter 250ml",
+    "expiryDays": 5,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 179.49
+  },
+  {
+    "barcode": "890000100544",
+    "name": "Hatsun Butter 100ml",
+    "expiryDays": 13,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 191.16
+  },
+  {
+    "barcode": "890000100545",
+    "name": "Hatsun Cheese Slices 500ml",
+    "expiryDays": 4,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 182.27
+  },
+  {
+    "barcode": "890000100546",
+    "name": "Amul Paneer 200ml",
+    "expiryDays": 13,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 596.57
+  },
+  {
+    "barcode": "890000100547",
+    "name": "Aavin Paneer 250g",
+    "expiryDays": 11,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 473.23
+  },
+  {
+    "barcode": "890000100548",
+    "name": "Nilgiris Cheese Slices 250g",
+    "expiryDays": 7,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 124.29
+  },
+  {
+    "barcode": "890000100549",
+    "name": "Nilgiris Cheese Slices 200ml",
+    "expiryDays": 15,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 471.55
+  },
+  {
+    "barcode": "890000100550",
+    "name": "Aavin Paneer 250ml",
+    "expiryDays": 5,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 78.08
+  },
+  {
+    "barcode": "890000100551",
+    "name": "Amul Curd 250ml",
+    "expiryDays": 15,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 597.91
+  },
+  {
+    "barcode": "890000100552",
+    "name": "Amul Cheese Slices 500g",
+    "expiryDays": 5,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 122.14
+  },
+  {
+    "barcode": "890000100553",
+    "name": "Nilgiris Flavoured Milk 1000g",
+    "expiryDays": 12,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 36.36
+  },
+  {
+    "barcode": "890000100554",
+    "name": "Nilgiris Cheese Slices 200ml",
+    "expiryDays": 15,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 531.34
+  },
+  {
+    "barcode": "890000100555",
+    "name": "Hatsun Cheese Slices 250ml",
+    "expiryDays": 10,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 42.02
+  },
+  {
+    "barcode": "890000100556",
+    "name": "Aavin Butter 200ml",
+    "expiryDays": 11,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 297.23
+  },
+  {
+    "barcode": "890000100557",
+    "name": "Nilgiris Cheese Slices 200ml",
+    "expiryDays": 8,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 435.82
+  },
+  {
+    "barcode": "890000100558",
+    "name": "Nilgiris Milk 200ml",
+    "expiryDays": 12,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 428.72
+  },
+  {
+    "barcode": "890000100559",
+    "name": "Amul Milk 1000g",
+    "expiryDays": 4,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 236.68
+  },
+  {
+    "barcode": "890000100560",
+    "name": "Hatsun Cheese Slices 100g",
+    "expiryDays": 7,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 207.11
+  },
+  {
+    "barcode": "890000100561",
+    "name": "Amul Flavoured Milk 500g",
+    "expiryDays": 13,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 204.02
+  },
+  {
+    "barcode": "890000100562",
+    "name": "Nilgiris Butter 200g",
+    "expiryDays": 7,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 445.72
+  },
+  {
+    "barcode": "890000100563",
+    "name": "Nilgiris Butter 200ml",
+    "expiryDays": 14,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 570.24
+  },
+  {
+    "barcode": "890000100564",
+    "name": "Hatsun Cheese Slices 100ml",
+    "expiryDays": 12,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 204.57
+  },
+  {
+    "barcode": "890000100565",
+    "name": "Amul Flavoured Milk 1000ml",
+    "expiryDays": 10,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 101.57
+  },
+  {
+    "barcode": "890000100566",
+    "name": "Aavin Butter 250g",
+    "expiryDays": 5,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 388.99
+  },
+  {
+    "barcode": "890000100567",
+    "name": "Aavin Flavoured Milk 1000g",
+    "expiryDays": 10,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 26.61
+  },
+  {
+    "barcode": "890000100568",
+    "name": "Amul Butter 100g",
+    "expiryDays": 7,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 476.47
+  },
+  {
+    "barcode": "890000100569",
+    "name": "Aavin Milk 500g",
+    "expiryDays": 14,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 263.4
+  },
+  {
+    "barcode": "890000100570",
+    "name": "Amul Paneer 500g",
+    "expiryDays": 8,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 336.69
+  },
+  {
+    "barcode": "890000100571",
+    "name": "Aavin Paneer 200ml",
+    "expiryDays": 10,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 62.75
+  },
+  {
+    "barcode": "890000100572",
+    "name": "Aavin Curd 100g",
+    "expiryDays": 7,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 571.96
+  },
+  {
+    "barcode": "890000100573",
+    "name": "Aavin Curd 100g",
+    "expiryDays": 5,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 444.55
+  },
+  {
+    "barcode": "890000100574",
+    "name": "Aavin Curd 250g",
+    "expiryDays": 14,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 37.98
+  },
+  {
+    "barcode": "890000100575",
+    "name": "Amul Cheese Slices 500ml",
+    "expiryDays": 3,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 78.73
+  },
+  {
+    "barcode": "890000100576",
+    "name": "Amul Butter 500g",
+    "expiryDays": 13,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 183.28
+  },
+  {
+    "barcode": "890000100577",
+    "name": "Amul Milk 200g",
+    "expiryDays": 12,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 338.8
+  },
+  {
+    "barcode": "890000100578",
+    "name": "Hatsun Butter 100g",
+    "expiryDays": 3,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 268.01
+  },
+  {
+    "barcode": "890000100579",
+    "name": "Nilgiris Flavoured Milk 1000g",
+    "expiryDays": 6,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 76.25
+  },
+  {
+    "barcode": "890000100580",
+    "name": "Amul Butter 250ml",
+    "expiryDays": 10,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 509.39
+  },
+  {
+    "barcode": "890000100581",
+    "name": "Nilgiris Paneer 500g",
+    "expiryDays": 13,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 173.7
+  },
+  {
+    "barcode": "890000100582",
+    "name": "Hatsun Butter 250g",
+    "expiryDays": 8,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 128.22
+  },
+  {
+    "barcode": "890000100583",
+    "name": "Aavin Curd 200g",
+    "expiryDays": 7,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 151.22
+  },
+  {
+    "barcode": "890000100584",
+    "name": "Nilgiris Cheese Slices 100ml",
+    "expiryDays": 15,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 423.95
+  },
+  {
+    "barcode": "890000100585",
+    "name": "Aavin Milk 1000g",
+    "expiryDays": 15,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 334.04
+  },
+  {
+    "barcode": "890000100586",
+    "name": "Amul Cheese Slices 100g",
+    "expiryDays": 11,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 262.81
+  },
+  {
+    "barcode": "890000100587",
+    "name": "Hatsun Cheese Slices 200g",
+    "expiryDays": 7,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 65.79
+  },
+  {
+    "barcode": "890000100588",
+    "name": "Aavin Cheese Slices 200ml",
+    "expiryDays": 15,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 280.44
+  },
+  {
+    "barcode": "890000100589",
+    "name": "Amul Butter 200ml",
+    "expiryDays": 3,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 265.56
+  },
+  {
+    "barcode": "890000100590",
+    "name": "Hatsun Butter 200g",
+    "expiryDays": 8,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 548.27
+  },
+  {
+    "barcode": "890000100591",
+    "name": "Aavin Milk 500g",
+    "expiryDays": 11,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 209.15
+  },
+  {
+    "barcode": "890000100592",
+    "name": "Nilgiris Cheese Slices 500ml",
+    "expiryDays": 15,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 426.24
+  },
+  {
+    "barcode": "890000100593",
+    "name": "Hatsun Milk 500ml",
+    "expiryDays": 5,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 348.62
+  },
+  {
+    "barcode": "890000100594",
+    "name": "Aavin Milk 1000ml",
+    "expiryDays": 15,
+    "category": "Dairy",
+    "brand": "Aavin",
+    "price": 185.93
+  },
+  {
+    "barcode": "890000100595",
+    "name": "Nilgiris Paneer 250g",
+    "expiryDays": 13,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 301.64
+  },
+  {
+    "barcode": "890000100596",
+    "name": "Hatsun Milk 200g",
+    "expiryDays": 9,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 103.43
+  },
+  {
+    "barcode": "890000100597",
+    "name": "Hatsun Milk 500g",
+    "expiryDays": 14,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 157.8
+  },
+  {
+    "barcode": "890000100598",
+    "name": "Hatsun Curd 200ml",
+    "expiryDays": 8,
+    "category": "Dairy",
+    "brand": "Hatsun",
+    "price": 494.08
+  },
+  {
+    "barcode": "890000100599",
+    "name": "Nilgiris Curd 200g",
+    "expiryDays": 14,
+    "category": "Dairy",
+    "brand": "Nilgiris",
+    "price": 417.21
+  },
+  {
+    "barcode": "890000100600",
+    "name": "Amul Butter 250g",
+    "expiryDays": 15,
+    "category": "Dairy",
+    "brand": "Amul",
+    "price": 498.98
+  },
+  {
+    "barcode": "890000100601",
+    "name": "Tropicana Tetra Pack 600ml",
+    "expiryDays": 216,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 276.2
+  },
+  {
+    "barcode": "890000100602",
+    "name": "Real Tetra Pack 1000L",
+    "expiryDays": 540,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 52.6
+  },
+  {
+    "barcode": "890000100603",
+    "name": "Coca-Cola Juice 330L",
+    "expiryDays": 189,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 472.7
+  },
+  {
+    "barcode": "890000100604",
+    "name": "PepsiCo Soda 250ml",
+    "expiryDays": 149,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 164.7
+  },
+  {
+    "barcode": "890000100605",
+    "name": "Real Juice 330ml",
+    "expiryDays": 260,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 233.64
+  },
+  {
+    "barcode": "890000100606",
+    "name": "Real Water 500ml",
+    "expiryDays": 468,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 37.73
+  },
+  {
+    "barcode": "890000100607",
+    "name": "Tropicana Tetra Pack 600L",
+    "expiryDays": 210,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 577.1
+  },
+  {
+    "barcode": "890000100608",
+    "name": "Real Water 600L",
+    "expiryDays": 296,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 114.84
+  },
+  {
+    "barcode": "890000100609",
+    "name": "Tropicana Juice 330ml",
+    "expiryDays": 317,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 48.8
+  },
+  {
+    "barcode": "890000100610",
+    "name": "Coca-Cola Soda 750ml",
+    "expiryDays": 466,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 139.9
+  },
+  {
+    "barcode": "890000100611",
+    "name": "Real Water 200ml",
+    "expiryDays": 362,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 548.68
+  },
+  {
+    "barcode": "890000100612",
+    "name": "Coca-Cola Water 1000ml",
+    "expiryDays": 234,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 166.39
+  },
+  {
+    "barcode": "890000100613",
+    "name": "Tropicana Energy Drink 500L",
+    "expiryDays": 298,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 286.22
+  },
+  {
+    "barcode": "890000100614",
+    "name": "Coca-Cola Tetra Pack 330L",
+    "expiryDays": 419,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 79.34
+  },
+  {
+    "barcode": "890000100615",
+    "name": "Tropicana Water 750L",
+    "expiryDays": 272,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 416.96
+  },
+  {
+    "barcode": "890000100616",
+    "name": "Real Juice 330L",
+    "expiryDays": 447,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 208.58
+  },
+  {
+    "barcode": "890000100617",
+    "name": "Tropicana Energy Drink 750L",
+    "expiryDays": 216,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 106.96
+  },
+  {
+    "barcode": "890000100618",
+    "name": "Coca-Cola Juice 1000L",
+    "expiryDays": 458,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 205.36
+  },
+  {
+    "barcode": "890000100619",
+    "name": "Coca-Cola Juice 750L",
+    "expiryDays": 271,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 170.47
+  },
+  {
+    "barcode": "890000100620",
+    "name": "Real Tetra Pack 500ml",
+    "expiryDays": 418,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 430.68
+  },
+  {
+    "barcode": "890000100621",
+    "name": "Coca-Cola Energy Drink 750ml",
+    "expiryDays": 471,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 330.09
+  },
+  {
+    "barcode": "890000100622",
+    "name": "Real Energy Drink 600L",
+    "expiryDays": 207,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 507.57
+  },
+  {
+    "barcode": "890000100623",
+    "name": "Coca-Cola Energy Drink 200L",
+    "expiryDays": 185,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 449.73
+  },
+  {
+    "barcode": "890000100624",
+    "name": "Coca-Cola Energy Drink 750ml",
+    "expiryDays": 233,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 226.06
+  },
+  {
+    "barcode": "890000100625",
+    "name": "Tropicana Tetra Pack 1000L",
+    "expiryDays": 310,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 171.12
+  },
+  {
+    "barcode": "890000100626",
+    "name": "Tropicana Tetra Pack 1000ml",
+    "expiryDays": 360,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 51.13
+  },
+  {
+    "barcode": "890000100627",
+    "name": "PepsiCo Tetra Pack 250ml",
+    "expiryDays": 468,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 241.37
+  },
+  {
+    "barcode": "890000100628",
+    "name": "Tropicana Tetra Pack 200ml",
+    "expiryDays": 190,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 595.56
+  },
+  {
+    "barcode": "890000100629",
+    "name": "Tropicana Tetra Pack 600L",
+    "expiryDays": 193,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 203.5
+  },
+  {
+    "barcode": "890000100630",
+    "name": "Coca-Cola Juice 500L",
+    "expiryDays": 443,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 592.25
+  },
+  {
+    "barcode": "890000100631",
+    "name": "Tropicana Juice 200L",
+    "expiryDays": 260,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 141.44
+  },
+  {
+    "barcode": "890000100632",
+    "name": "Coca-Cola Water 1000ml",
+    "expiryDays": 370,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 475.42
+  },
+  {
+    "barcode": "890000100633",
+    "name": "PepsiCo Soda 600L",
+    "expiryDays": 444,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 269.06
+  },
+  {
+    "barcode": "890000100634",
+    "name": "Real Tetra Pack 500ml",
+    "expiryDays": 139,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 329.59
+  },
+  {
+    "barcode": "890000100635",
+    "name": "Tropicana Juice 330ml",
+    "expiryDays": 129,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 412.51
+  },
+  {
+    "barcode": "890000100636",
+    "name": "Coca-Cola Soda 750L",
+    "expiryDays": 279,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 94.78
+  },
+  {
+    "barcode": "890000100637",
+    "name": "Real Water 600L",
+    "expiryDays": 205,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 57.87
+  },
+  {
+    "barcode": "890000100638",
+    "name": "PepsiCo Energy Drink 330L",
+    "expiryDays": 492,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 321.77
+  },
+  {
+    "barcode": "890000100639",
+    "name": "Tropicana Tetra Pack 750ml",
+    "expiryDays": 295,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 597.76
+  },
+  {
+    "barcode": "890000100640",
+    "name": "Real Energy Drink 1000ml",
+    "expiryDays": 204,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 569.89
+  },
+  {
+    "barcode": "890000100641",
+    "name": "Real Juice 250ml",
+    "expiryDays": 492,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 591.23
+  },
+  {
+    "barcode": "890000100642",
+    "name": "Coca-Cola Juice 600ml",
+    "expiryDays": 183,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 232.62
+  },
+  {
+    "barcode": "890000100643",
+    "name": "PepsiCo Tetra Pack 750L",
+    "expiryDays": 514,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 330.15
+  },
+  {
+    "barcode": "890000100644",
+    "name": "PepsiCo Water 200ml",
+    "expiryDays": 454,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 504.95
+  },
+  {
+    "barcode": "890000100645",
+    "name": "PepsiCo Juice 500L",
+    "expiryDays": 314,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 91.69
+  },
+  {
+    "barcode": "890000100646",
+    "name": "Tropicana Tetra Pack 750ml",
+    "expiryDays": 225,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 423.21
+  },
+  {
+    "barcode": "890000100647",
+    "name": "PepsiCo Energy Drink 500ml",
+    "expiryDays": 459,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 321.78
+  },
+  {
+    "barcode": "890000100648",
+    "name": "Coca-Cola Tetra Pack 1000ml",
+    "expiryDays": 381,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 436.88
+  },
+  {
+    "barcode": "890000100649",
+    "name": "PepsiCo Energy Drink 200ml",
+    "expiryDays": 374,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 135.22
+  },
+  {
+    "barcode": "890000100650",
+    "name": "Coca-Cola Energy Drink 1000ml",
+    "expiryDays": 303,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 427.99
+  },
+  {
+    "barcode": "890000100651",
+    "name": "Tropicana Soda 200L",
+    "expiryDays": 226,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 419.16
+  },
+  {
+    "barcode": "890000100652",
+    "name": "Real Energy Drink 250ml",
+    "expiryDays": 126,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 409.55
+  },
+  {
+    "barcode": "890000100653",
+    "name": "PepsiCo Water 750L",
+    "expiryDays": 196,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 570.68
+  },
+  {
+    "barcode": "890000100654",
+    "name": "PepsiCo Juice 330ml",
+    "expiryDays": 353,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 593.43
+  },
+  {
+    "barcode": "890000100655",
+    "name": "Tropicana Energy Drink 500ml",
+    "expiryDays": 171,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 491.64
+  },
+  {
+    "barcode": "890000100656",
+    "name": "PepsiCo Energy Drink 330L",
+    "expiryDays": 338,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 448.35
+  },
+  {
+    "barcode": "890000100657",
+    "name": "PepsiCo Juice 200ml",
+    "expiryDays": 459,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 395.38
+  },
+  {
+    "barcode": "890000100658",
+    "name": "Tropicana Energy Drink 500L",
+    "expiryDays": 495,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 73.91
+  },
+  {
+    "barcode": "890000100659",
+    "name": "Tropicana Soda 200L",
+    "expiryDays": 324,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 578.14
+  },
+  {
+    "barcode": "890000100660",
+    "name": "Tropicana Tetra Pack 750L",
+    "expiryDays": 529,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 264.61
+  },
+  {
+    "barcode": "890000100661",
+    "name": "Coca-Cola Juice 250ml",
+    "expiryDays": 201,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 80.15
+  },
+  {
+    "barcode": "890000100662",
+    "name": "Real Water 750L",
+    "expiryDays": 212,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 374.57
+  },
+  {
+    "barcode": "890000100663",
+    "name": "Tropicana Water 200ml",
+    "expiryDays": 367,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 553.83
+  },
+  {
+    "barcode": "890000100664",
+    "name": "PepsiCo Tetra Pack 500ml",
+    "expiryDays": 152,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 171.74
+  },
+  {
+    "barcode": "890000100665",
+    "name": "Tropicana Juice 750ml",
+    "expiryDays": 462,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 526.42
+  },
+  {
+    "barcode": "890000100666",
+    "name": "PepsiCo Tetra Pack 750ml",
+    "expiryDays": 366,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 220.53
+  },
+  {
+    "barcode": "890000100667",
+    "name": "Real Soda 1000ml",
+    "expiryDays": 125,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 393.17
+  },
+  {
+    "barcode": "890000100668",
+    "name": "Coca-Cola Water 1000L",
+    "expiryDays": 373,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 524.26
+  },
+  {
+    "barcode": "890000100669",
+    "name": "PepsiCo Tetra Pack 330ml",
+    "expiryDays": 289,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 582.68
+  },
+  {
+    "barcode": "890000100670",
+    "name": "PepsiCo Water 250L",
+    "expiryDays": 326,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 493.92
+  },
+  {
+    "barcode": "890000100671",
+    "name": "PepsiCo Tetra Pack 500L",
+    "expiryDays": 165,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 516.82
+  },
+  {
+    "barcode": "890000100672",
+    "name": "Real Energy Drink 200L",
+    "expiryDays": 501,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 398.96
+  },
+  {
+    "barcode": "890000100673",
+    "name": "PepsiCo Tetra Pack 500ml",
+    "expiryDays": 405,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 338.48
+  },
+  {
+    "barcode": "890000100674",
+    "name": "PepsiCo Water 600L",
+    "expiryDays": 380,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 346.15
+  },
+  {
+    "barcode": "890000100675",
+    "name": "Real Energy Drink 330ml",
+    "expiryDays": 538,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 149.29
+  },
+  {
+    "barcode": "890000100676",
+    "name": "Real Energy Drink 600L",
+    "expiryDays": 486,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 401.16
+  },
+  {
+    "barcode": "890000100677",
+    "name": "Real Juice 200ml",
+    "expiryDays": 121,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 217.99
+  },
+  {
+    "barcode": "890000100678",
+    "name": "Tropicana Water 600L",
+    "expiryDays": 479,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 81.67
+  },
+  {
+    "barcode": "890000100679",
+    "name": "Coca-Cola Tetra Pack 250L",
+    "expiryDays": 174,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 167.49
+  },
+  {
+    "barcode": "890000100680",
+    "name": "Coca-Cola Soda 200L",
+    "expiryDays": 230,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 285.09
+  },
+  {
+    "barcode": "890000100681",
+    "name": "Coca-Cola Energy Drink 200L",
+    "expiryDays": 143,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 557.44
+  },
+  {
+    "barcode": "890000100682",
+    "name": "PepsiCo Tetra Pack 500ml",
+    "expiryDays": 375,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 22.52
+  },
+  {
+    "barcode": "890000100683",
+    "name": "PepsiCo Water 500L",
+    "expiryDays": 380,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 473.03
+  },
+  {
+    "barcode": "890000100684",
+    "name": "Coca-Cola Water 250ml",
+    "expiryDays": 173,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 244.7
+  },
+  {
+    "barcode": "890000100685",
+    "name": "Tropicana Water 500L",
+    "expiryDays": 431,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 551.23
+  },
+  {
+    "barcode": "890000100686",
+    "name": "Coca-Cola Energy Drink 500L",
+    "expiryDays": 270,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 282.65
+  },
+  {
+    "barcode": "890000100687",
+    "name": "Coca-Cola Soda 500L",
+    "expiryDays": 479,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 337.73
+  },
+  {
+    "barcode": "890000100688",
+    "name": "Tropicana Water 750ml",
+    "expiryDays": 222,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 141.63
+  },
+  {
+    "barcode": "890000100689",
+    "name": "Tropicana Energy Drink 750ml",
+    "expiryDays": 483,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 397.05
+  },
+  {
+    "barcode": "890000100690",
+    "name": "Coca-Cola Water 600L",
+    "expiryDays": 483,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 86.94
+  },
+  {
+    "barcode": "890000100691",
+    "name": "Tropicana Water 500L",
+    "expiryDays": 465,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 453.76
+  },
+  {
+    "barcode": "890000100692",
+    "name": "Tropicana Tetra Pack 1000ml",
+    "expiryDays": 387,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 81.75
+  },
+  {
+    "barcode": "890000100693",
+    "name": "Real Soda 200ml",
+    "expiryDays": 222,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 174.85
+  },
+  {
+    "barcode": "890000100694",
+    "name": "Coca-Cola Energy Drink 750L",
+    "expiryDays": 194,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 506.84
+  },
+  {
+    "barcode": "890000100695",
+    "name": "Tropicana Soda 1000ml",
+    "expiryDays": 303,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 492.14
+  },
+  {
+    "barcode": "890000100696",
+    "name": "PepsiCo Water 1000ml",
+    "expiryDays": 500,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 395.33
+  },
+  {
+    "barcode": "890000100697",
+    "name": "Real Soda 600L",
+    "expiryDays": 474,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 405.41
+  },
+  {
+    "barcode": "890000100698",
+    "name": "Real Tetra Pack 500L",
+    "expiryDays": 402,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 51.21
+  },
+  {
+    "barcode": "890000100699",
+    "name": "Tropicana Soda 600L",
+    "expiryDays": 235,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 548.66
+  },
+  {
+    "barcode": "890000100700",
+    "name": "Tropicana Water 600ml",
+    "expiryDays": 517,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 440.45
+  },
+  {
+    "barcode": "890000100701",
+    "name": "Coca-Cola Energy Drink 500ml",
+    "expiryDays": 469,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 63.19
+  },
+  {
+    "barcode": "890000100702",
+    "name": "Coca-Cola Water 200L",
+    "expiryDays": 140,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 268.53
+  },
+  {
+    "barcode": "890000100703",
+    "name": "Tropicana Soda 250L",
+    "expiryDays": 122,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 211.73
+  },
+  {
+    "barcode": "890000100704",
+    "name": "Coca-Cola Juice 250L",
+    "expiryDays": 425,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 49.5
+  },
+  {
+    "barcode": "890000100705",
+    "name": "Tropicana Tetra Pack 1000L",
+    "expiryDays": 157,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 474.74
+  },
+  {
+    "barcode": "890000100706",
+    "name": "Tropicana Water 250ml",
+    "expiryDays": 386,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 59.54
+  },
+  {
+    "barcode": "890000100707",
+    "name": "Coca-Cola Tetra Pack 600L",
+    "expiryDays": 167,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 222.65
+  },
+  {
+    "barcode": "890000100708",
+    "name": "Coca-Cola Energy Drink 330L",
+    "expiryDays": 270,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 146.7
+  },
+  {
+    "barcode": "890000100709",
+    "name": "Real Water 1000ml",
+    "expiryDays": 178,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 407.98
+  },
+  {
+    "barcode": "890000100710",
+    "name": "Real Soda 750ml",
+    "expiryDays": 140,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 415.88
+  },
+  {
+    "barcode": "890000100711",
+    "name": "Tropicana Tetra Pack 1000ml",
+    "expiryDays": 317,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 168.82
+  },
+  {
+    "barcode": "890000100712",
+    "name": "Tropicana Juice 600L",
+    "expiryDays": 383,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 485.63
+  },
+  {
+    "barcode": "890000100713",
+    "name": "Real Tetra Pack 200L",
+    "expiryDays": 453,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 131.66
+  },
+  {
+    "barcode": "890000100714",
+    "name": "PepsiCo Juice 250ml",
+    "expiryDays": 440,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 57.97
+  },
+  {
+    "barcode": "890000100715",
+    "name": "Coca-Cola Tetra Pack 1000ml",
+    "expiryDays": 225,
+    "category": "Beverage",
+    "brand": "Coca-Cola",
+    "price": 331.9
+  },
+  {
+    "barcode": "890000100716",
+    "name": "Real Juice 750ml",
+    "expiryDays": 132,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 286.35
+  },
+  {
+    "barcode": "890000100717",
+    "name": "Tropicana Juice 200ml",
+    "expiryDays": 147,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 123.24
+  },
+  {
+    "barcode": "890000100718",
+    "name": "Tropicana Water 200ml",
+    "expiryDays": 252,
+    "category": "Beverage",
+    "brand": "Tropicana",
+    "price": 256.43
+  },
+  {
+    "barcode": "890000100719",
+    "name": "Real Tetra Pack 500L",
+    "expiryDays": 128,
+    "category": "Beverage",
+    "brand": "Real",
+    "price": 245.91
+  },
+  {
+    "barcode": "890000100720",
+    "name": "PepsiCo Water 200ml",
+    "expiryDays": 507,
+    "category": "Beverage",
+    "brand": "PepsiCo",
+    "price": 452.65
+  },
+  {
+    "barcode": "890000100721",
+    "name": "McCain French Fries 400g",
+    "expiryDays": 238,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 476.4
+  },
+  {
+    "barcode": "890000100722",
+    "name": "ITC Fish Fingers Pack 200g",
+    "expiryDays": 314,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 241.22
+  },
+  {
+    "barcode": "890000100723",
+    "name": "McCain Chicken Nuggets 300g",
+    "expiryDays": 159,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 453.12
+  },
+  {
+    "barcode": "890000100724",
+    "name": "ITC Veg Nuggets Pack 400g",
+    "expiryDays": 95,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 341.04
+  },
+  {
+    "barcode": "890000100725",
+    "name": "Venky's French Fries 200g",
+    "expiryDays": 291,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 331.55
+  },
+  {
+    "barcode": "890000100726",
+    "name": "McCain Idli Batter Pack 300g",
+    "expiryDays": 198,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 259.34
+  },
+  {
+    "barcode": "890000100727",
+    "name": "Venky's Veg Nuggets 300g",
+    "expiryDays": 219,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 132.71
+  },
+  {
+    "barcode": "890000100728",
+    "name": "Venky's Fish Fingers Pack 200g",
+    "expiryDays": 127,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 188.58
+  },
+  {
+    "barcode": "890000100729",
+    "name": "McCain Idli Batter 200g",
+    "expiryDays": 339,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 571.89
+  },
+  {
+    "barcode": "890000100730",
+    "name": "ITC Veg Nuggets 300g",
+    "expiryDays": 235,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 379.32
+  },
+  {
+    "barcode": "890000100731",
+    "name": "Venky's Idli Batter Pack 500g",
+    "expiryDays": 258,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 377.48
+  },
+  {
+    "barcode": "890000100732",
+    "name": "ITC Fish Fingers Pack 300g",
+    "expiryDays": 251,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 576.02
+  },
+  {
+    "barcode": "890000100733",
+    "name": "Venky's French Fries 400g",
+    "expiryDays": 203,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 433.08
+  },
+  {
+    "barcode": "890000100734",
+    "name": "Godrej Yummiez Idli Batter 400g",
+    "expiryDays": 259,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 529.17
+  },
+  {
+    "barcode": "890000100735",
+    "name": "Godrej Yummiez Chicken Nuggets Pack 400g",
+    "expiryDays": 339,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 339.97
+  },
+  {
+    "barcode": "890000100736",
+    "name": "Venky's Fish Fingers Pack 200g",
+    "expiryDays": 161,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 536.95
+  },
+  {
+    "barcode": "890000100737",
+    "name": "Venky's Idli Batter 200g",
+    "expiryDays": 99,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 512.76
+  },
+  {
+    "barcode": "890000100738",
+    "name": "McCain Fish Fingers 500g",
+    "expiryDays": 108,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 339.92
+  },
+  {
+    "barcode": "890000100739",
+    "name": "Godrej Yummiez Veg Nuggets Pack 400g",
+    "expiryDays": 204,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 537.03
+  },
+  {
+    "barcode": "890000100740",
+    "name": "ITC Veg Nuggets 500g",
+    "expiryDays": 293,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 231.04
+  },
+  {
+    "barcode": "890000100741",
+    "name": "McCain Veg Nuggets 300g",
+    "expiryDays": 318,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 112.35
+  },
+  {
+    "barcode": "890000100742",
+    "name": "Venky's Chicken Nuggets 400g",
+    "expiryDays": 202,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 461.65
+  },
+  {
+    "barcode": "890000100743",
+    "name": "Venky's French Fries Pack 400g",
+    "expiryDays": 209,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 44.83
+  },
+  {
+    "barcode": "890000100744",
+    "name": "Venky's Fish Fingers Pack 400g",
+    "expiryDays": 330,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 552.38
+  },
+  {
+    "barcode": "890000100745",
+    "name": "McCain French Fries 400g",
+    "expiryDays": 356,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 387.47
+  },
+  {
+    "barcode": "890000100746",
+    "name": "ITC Idli Batter Pack 300g",
+    "expiryDays": 283,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 231.87
+  },
+  {
+    "barcode": "890000100747",
+    "name": "McCain Fish Fingers Pack 400g",
+    "expiryDays": 204,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 319.5
+  },
+  {
+    "barcode": "890000100748",
+    "name": "ITC Idli Batter Pack 500g",
+    "expiryDays": 93,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 311.07
+  },
+  {
+    "barcode": "890000100749",
+    "name": "Venky's Chicken Nuggets 300g",
+    "expiryDays": 129,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 318.43
+  },
+  {
+    "barcode": "890000100750",
+    "name": "ITC Veg Nuggets 300g",
+    "expiryDays": 170,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 230.09
+  },
+  {
+    "barcode": "890000100751",
+    "name": "McCain Veg Nuggets Pack 500g",
+    "expiryDays": 148,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 299.28
+  },
+  {
+    "barcode": "890000100752",
+    "name": "Godrej Yummiez Chicken Nuggets 300g",
+    "expiryDays": 300,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 33.02
+  },
+  {
+    "barcode": "890000100753",
+    "name": "McCain Veg Nuggets 300g",
+    "expiryDays": 352,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 42.73
+  },
+  {
+    "barcode": "890000100754",
+    "name": "Venky's French Fries Pack 300g",
+    "expiryDays": 182,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 319.65
+  },
+  {
+    "barcode": "890000100755",
+    "name": "Godrej Yummiez Fish Fingers Pack 200g",
+    "expiryDays": 133,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 145.62
+  },
+  {
+    "barcode": "890000100756",
+    "name": "Godrej Yummiez Chicken Nuggets 300g",
+    "expiryDays": 300,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 368.49
+  },
+  {
+    "barcode": "890000100757",
+    "name": "Venky's Fish Fingers 400g",
+    "expiryDays": 265,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 554.96
+  },
+  {
+    "barcode": "890000100758",
+    "name": "McCain Veg Nuggets Pack 500g",
+    "expiryDays": 157,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 82.97
+  },
+  {
+    "barcode": "890000100759",
+    "name": "Venky's Fish Fingers 500g",
+    "expiryDays": 139,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 122.9
+  },
+  {
+    "barcode": "890000100760",
+    "name": "McCain Fish Fingers 200g",
+    "expiryDays": 336,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 402.45
+  },
+  {
+    "barcode": "890000100761",
+    "name": "McCain Chicken Nuggets Pack 500g",
+    "expiryDays": 112,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 424.63
+  },
+  {
+    "barcode": "890000100762",
+    "name": "Godrej Yummiez Veg Nuggets Pack 500g",
+    "expiryDays": 269,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 361.65
+  },
+  {
+    "barcode": "890000100763",
+    "name": "McCain Chicken Nuggets Pack 300g",
+    "expiryDays": 334,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 464.2
+  },
+  {
+    "barcode": "890000100764",
+    "name": "McCain Idli Batter Pack 500g",
+    "expiryDays": 186,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 23.17
+  },
+  {
+    "barcode": "890000100765",
+    "name": "McCain Fish Fingers 200g",
+    "expiryDays": 282,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 399.64
+  },
+  {
+    "barcode": "890000100766",
+    "name": "ITC Chicken Nuggets 400g",
+    "expiryDays": 169,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 267.12
+  },
+  {
+    "barcode": "890000100767",
+    "name": "ITC Idli Batter Pack 500g",
+    "expiryDays": 231,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 595.24
+  },
+  {
+    "barcode": "890000100768",
+    "name": "Godrej Yummiez Veg Nuggets Pack 500g",
+    "expiryDays": 181,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 234.72
+  },
+  {
+    "barcode": "890000100769",
+    "name": "Godrej Yummiez Idli Batter Pack 400g",
+    "expiryDays": 293,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 446.75
+  },
+  {
+    "barcode": "890000100770",
+    "name": "McCain Veg Nuggets 500g",
+    "expiryDays": 141,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 144.39
+  },
+  {
+    "barcode": "890000100771",
+    "name": "Godrej Yummiez Idli Batter 200g",
+    "expiryDays": 289,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 579.45
+  },
+  {
+    "barcode": "890000100772",
+    "name": "McCain French Fries Pack 300g",
+    "expiryDays": 312,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 71.12
+  },
+  {
+    "barcode": "890000100773",
+    "name": "ITC Veg Nuggets 400g",
+    "expiryDays": 109,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 440.21
+  },
+  {
+    "barcode": "890000100774",
+    "name": "Godrej Yummiez Fish Fingers 400g",
+    "expiryDays": 179,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 391.37
+  },
+  {
+    "barcode": "890000100775",
+    "name": "Godrej Yummiez French Fries Pack 300g",
+    "expiryDays": 189,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 39.49
+  },
+  {
+    "barcode": "890000100776",
+    "name": "Venky's Fish Fingers 300g",
+    "expiryDays": 274,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 158.77
+  },
+  {
+    "barcode": "890000100777",
+    "name": "McCain Veg Nuggets Pack 200g",
+    "expiryDays": 294,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 224.81
+  },
+  {
+    "barcode": "890000100778",
+    "name": "Godrej Yummiez Chicken Nuggets 300g",
+    "expiryDays": 125,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 553.12
+  },
+  {
+    "barcode": "890000100779",
+    "name": "ITC Fish Fingers Pack 400g",
+    "expiryDays": 231,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 151.25
+  },
+  {
+    "barcode": "890000100780",
+    "name": "Venky's Chicken Nuggets 500g",
+    "expiryDays": 223,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 121.52
+  },
+  {
+    "barcode": "890000100781",
+    "name": "McCain Fish Fingers Pack 200g",
+    "expiryDays": 264,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 569.27
+  },
+  {
+    "barcode": "890000100782",
+    "name": "ITC Fish Fingers Pack 400g",
+    "expiryDays": 283,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 346.64
+  },
+  {
+    "barcode": "890000100783",
+    "name": "Venky's Idli Batter Pack 500g",
+    "expiryDays": 104,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 299.54
+  },
+  {
+    "barcode": "890000100784",
+    "name": "ITC French Fries 500g",
+    "expiryDays": 207,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 484.09
+  },
+  {
+    "barcode": "890000100785",
+    "name": "Godrej Yummiez Idli Batter Pack 200g",
+    "expiryDays": 217,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 186.63
+  },
+  {
+    "barcode": "890000100786",
+    "name": "Godrej Yummiez Idli Batter 200g",
+    "expiryDays": 333,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 202.05
+  },
+  {
+    "barcode": "890000100787",
+    "name": "Venky's Fish Fingers 400g",
+    "expiryDays": 187,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 309.42
+  },
+  {
+    "barcode": "890000100788",
+    "name": "Venky's Veg Nuggets Pack 300g",
+    "expiryDays": 195,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 152.94
+  },
+  {
+    "barcode": "890000100789",
+    "name": "Venky's Fish Fingers 400g",
+    "expiryDays": 144,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 89.53
+  },
+  {
+    "barcode": "890000100790",
+    "name": "McCain Chicken Nuggets 200g",
+    "expiryDays": 336,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 235.29
+  },
+  {
+    "barcode": "890000100791",
+    "name": "ITC Chicken Nuggets Pack 400g",
+    "expiryDays": 183,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 590.95
+  },
+  {
+    "barcode": "890000100792",
+    "name": "ITC Chicken Nuggets 300g",
+    "expiryDays": 117,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 324.93
+  },
+  {
+    "barcode": "890000100793",
+    "name": "Godrej Yummiez Chicken Nuggets Pack 200g",
+    "expiryDays": 291,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 519.03
+  },
+  {
+    "barcode": "890000100794",
+    "name": "Venky's Chicken Nuggets Pack 200g",
+    "expiryDays": 251,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 419.74
+  },
+  {
+    "barcode": "890000100795",
+    "name": "McCain Veg Nuggets 500g",
+    "expiryDays": 256,
+    "category": "Frozen",
+    "brand": "McCain",
+    "price": 229.73
+  },
+  {
+    "barcode": "890000100796",
+    "name": "ITC Veg Nuggets 400g",
+    "expiryDays": 227,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 293.38
+  },
+  {
+    "barcode": "890000100797",
+    "name": "ITC Idli Batter Pack 300g",
+    "expiryDays": 307,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 142.11
+  },
+  {
+    "barcode": "890000100798",
+    "name": "ITC Idli Batter Pack 500g",
+    "expiryDays": 320,
+    "category": "Frozen",
+    "brand": "ITC",
+    "price": 124.34
+  },
+  {
+    "barcode": "890000100799",
+    "name": "Venky's Fish Fingers 300g",
+    "expiryDays": 228,
+    "category": "Frozen",
+    "brand": "Venky's",
+    "price": 486.37
+  },
+  {
+    "barcode": "890000100800",
+    "name": "Godrej Yummiez Chicken Nuggets 300g",
+    "expiryDays": 166,
+    "category": "Frozen",
+    "brand": "Godrej Yummiez",
+    "price": 294.33
+  },
+  {
+    "barcode": "890000100801",
+    "name": "Surf Excel Toothpaste 1000ml",
+    "expiryDays": 995,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 597.43
+  },
+  {
+    "barcode": "890000100802",
+    "name": "Colgate Floor Cleaner 500ml",
+    "expiryDays": 817,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 251.07
+  },
+  {
+    "barcode": "890000100803",
+    "name": "Dettol Detergent 200ml",
+    "expiryDays": 1695,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 506.6
+  },
+  {
+    "barcode": "890000100804",
+    "name": "Surf Excel Floor Cleaner 500ml",
+    "expiryDays": 1459,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 228.98
+  },
+  {
+    "barcode": "890000100805",
+    "name": "Colgate Dishwash Liquid 100ml",
+    "expiryDays": 968,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 223.63
+  },
+  {
+    "barcode": "890000100806",
+    "name": "Dettol Handwash 200ml",
+    "expiryDays": 1447,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 208.55
+  },
+  {
+    "barcode": "890000100807",
+    "name": "Harpic Floor Cleaner 100ml",
+    "expiryDays": 1306,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 288.98
+  },
+  {
+    "barcode": "890000100808",
+    "name": "Dettol Toothpaste 500ml",
+    "expiryDays": 1548,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 512.36
+  },
+  {
+    "barcode": "890000100809",
+    "name": "Surf Excel Detergent 200ml",
+    "expiryDays": 1187,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 201.82
+  },
+  {
+    "barcode": "890000100810",
+    "name": "Colgate Dishwash Liquid 1000ml",
+    "expiryDays": 1631,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 472.96
+  },
+  {
+    "barcode": "890000100811",
+    "name": "Colgate Handwash 1000ml",
+    "expiryDays": 1062,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 126.65
+  },
+  {
+    "barcode": "890000100812",
+    "name": "Surf Excel Toothpaste 200ml",
+    "expiryDays": 883,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 142.13
+  },
+  {
+    "barcode": "890000100813",
+    "name": "Harpic Detergent 100g",
+    "expiryDays": 1689,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 338.09
+  },
+  {
+    "barcode": "890000100814",
+    "name": "Surf Excel Floor Cleaner 100g",
+    "expiryDays": 1257,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 378.5
+  },
+  {
+    "barcode": "890000100815",
+    "name": "Surf Excel Floor Cleaner 500g",
+    "expiryDays": 1226,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 447.8
+  },
+  {
+    "barcode": "890000100816",
+    "name": "Harpic Toothpaste 200g",
+    "expiryDays": 778,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 40.39
+  },
+  {
+    "barcode": "890000100817",
+    "name": "Colgate Dishwash Liquid 1000ml",
+    "expiryDays": 1277,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 338.16
+  },
+  {
+    "barcode": "890000100818",
+    "name": "Dettol Handwash 200ml",
+    "expiryDays": 1610,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 323.61
+  },
+  {
+    "barcode": "890000100819",
+    "name": "Colgate Dishwash Liquid 1000g",
+    "expiryDays": 903,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 276.28
+  },
+  {
+    "barcode": "890000100820",
+    "name": "Colgate Floor Cleaner 500g",
+    "expiryDays": 1341,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 26.12
+  },
+  {
+    "barcode": "890000100821",
+    "name": "Dettol Dishwash Liquid 500ml",
+    "expiryDays": 1815,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 24.82
+  },
+  {
+    "barcode": "890000100822",
+    "name": "Harpic Floor Cleaner 500g",
+    "expiryDays": 1601,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 482.82
+  },
+  {
+    "barcode": "890000100823",
+    "name": "Dettol Detergent 500g",
+    "expiryDays": 1563,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 531.65
+  },
+  {
+    "barcode": "890000100824",
+    "name": "Harpic Floor Cleaner 200g",
+    "expiryDays": 1518,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 500.49
+  },
+  {
+    "barcode": "890000100825",
+    "name": "Dettol Dishwash Liquid 100ml",
+    "expiryDays": 1210,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 319.63
+  },
+  {
+    "barcode": "890000100826",
+    "name": "Colgate Dishwash Liquid 500ml",
+    "expiryDays": 1105,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 515.02
+  },
+  {
+    "barcode": "890000100827",
+    "name": "Dettol Toothpaste 500g",
+    "expiryDays": 1652,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 378.28
+  },
+  {
+    "barcode": "890000100828",
+    "name": "Colgate Handwash 1000g",
+    "expiryDays": 1376,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 31.25
+  },
+  {
+    "barcode": "890000100829",
+    "name": "Surf Excel Handwash 100g",
+    "expiryDays": 929,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 183.63
+  },
+  {
+    "barcode": "890000100830",
+    "name": "Dettol Floor Cleaner 100g",
+    "expiryDays": 904,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 107.4
+  },
+  {
+    "barcode": "890000100831",
+    "name": "Harpic Toothpaste 500ml",
+    "expiryDays": 1358,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 475.72
+  },
+  {
+    "barcode": "890000100832",
+    "name": "Harpic Dishwash Liquid 1000g",
+    "expiryDays": 1396,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 66.53
+  },
+  {
+    "barcode": "890000100833",
+    "name": "Dettol Detergent 500ml",
+    "expiryDays": 866,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 335.05
+  },
+  {
+    "barcode": "890000100834",
+    "name": "Dettol Toothpaste 500ml",
+    "expiryDays": 745,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 90.74
+  },
+  {
+    "barcode": "890000100835",
+    "name": "Dettol Floor Cleaner 1000g",
+    "expiryDays": 788,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 135.52
+  },
+  {
+    "barcode": "890000100836",
+    "name": "Surf Excel Handwash 200ml",
+    "expiryDays": 1516,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 415.24
+  },
+  {
+    "barcode": "890000100837",
+    "name": "Colgate Dishwash Liquid 200g",
+    "expiryDays": 1786,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 90.84
+  },
+  {
+    "barcode": "890000100838",
+    "name": "Harpic Dishwash Liquid 200ml",
+    "expiryDays": 826,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 520.92
+  },
+  {
+    "barcode": "890000100839",
+    "name": "Dettol Detergent 200ml",
+    "expiryDays": 1384,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 28.74
+  },
+  {
+    "barcode": "890000100840",
+    "name": "Colgate Handwash 100ml",
+    "expiryDays": 1217,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 25.18
+  },
+  {
+    "barcode": "890000100841",
+    "name": "Surf Excel Handwash 1000g",
+    "expiryDays": 1480,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 467.06
+  },
+  {
+    "barcode": "890000100842",
+    "name": "Dettol Toothpaste 1000g",
+    "expiryDays": 1413,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 559.89
+  },
+  {
+    "barcode": "890000100843",
+    "name": "Surf Excel Detergent 500g",
+    "expiryDays": 1818,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 479.05
+  },
+  {
+    "barcode": "890000100844",
+    "name": "Dettol Floor Cleaner 200ml",
+    "expiryDays": 1431,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 487.2
+  },
+  {
+    "barcode": "890000100845",
+    "name": "Harpic Toothpaste 100ml",
+    "expiryDays": 1453,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 440.15
+  },
+  {
+    "barcode": "890000100846",
+    "name": "Colgate Detergent 1000ml",
+    "expiryDays": 1323,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 334.79
+  },
+  {
+    "barcode": "890000100847",
+    "name": "Harpic Toothpaste 200ml",
+    "expiryDays": 1382,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 444.79
+  },
+  {
+    "barcode": "890000100848",
+    "name": "Colgate Handwash 200g",
+    "expiryDays": 1807,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 109.91
+  },
+  {
+    "barcode": "890000100849",
+    "name": "Colgate Dishwash Liquid 500ml",
+    "expiryDays": 721,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 470.03
+  },
+  {
+    "barcode": "890000100850",
+    "name": "Harpic Toothpaste 100ml",
+    "expiryDays": 1209,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 206.0
+  },
+  {
+    "barcode": "890000100851",
+    "name": "Surf Excel Handwash 1000g",
+    "expiryDays": 1793,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 416.27
+  },
+  {
+    "barcode": "890000100852",
+    "name": "Dettol Handwash 500ml",
+    "expiryDays": 1559,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 391.72
+  },
+  {
+    "barcode": "890000100853",
+    "name": "Surf Excel Detergent 100g",
+    "expiryDays": 985,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 123.61
+  },
+  {
+    "barcode": "890000100854",
+    "name": "Surf Excel Toothpaste 100ml",
+    "expiryDays": 1112,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 77.28
+  },
+  {
+    "barcode": "890000100855",
+    "name": "Harpic Floor Cleaner 500g",
+    "expiryDays": 1470,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 148.02
+  },
+  {
+    "barcode": "890000100856",
+    "name": "Surf Excel Detergent 200ml",
+    "expiryDays": 883,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 291.47
+  },
+  {
+    "barcode": "890000100857",
+    "name": "Surf Excel Dishwash Liquid 1000ml",
+    "expiryDays": 839,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 497.71
+  },
+  {
+    "barcode": "890000100858",
+    "name": "Colgate Handwash 100g",
+    "expiryDays": 1342,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 65.2
+  },
+  {
+    "barcode": "890000100859",
+    "name": "Dettol Handwash 100g",
+    "expiryDays": 1193,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 328.36
+  },
+  {
+    "barcode": "890000100860",
+    "name": "Dettol Toothpaste 200g",
+    "expiryDays": 1570,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 452.74
+  },
+  {
+    "barcode": "890000100861",
+    "name": "Colgate Floor Cleaner 1000g",
+    "expiryDays": 1061,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 479.63
+  },
+  {
+    "barcode": "890000100862",
+    "name": "Harpic Handwash 500g",
+    "expiryDays": 1813,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 599.09
+  },
+  {
+    "barcode": "890000100863",
+    "name": "Harpic Dishwash Liquid 500ml",
+    "expiryDays": 1481,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 259.16
+  },
+  {
+    "barcode": "890000100864",
+    "name": "Harpic Dishwash Liquid 200g",
+    "expiryDays": 1488,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 464.11
+  },
+  {
+    "barcode": "890000100865",
+    "name": "Colgate Dishwash Liquid 1000ml",
+    "expiryDays": 1533,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 20.11
+  },
+  {
+    "barcode": "890000100866",
+    "name": "Surf Excel Dishwash Liquid 100g",
+    "expiryDays": 1338,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 23.81
+  },
+  {
+    "barcode": "890000100867",
+    "name": "Dettol Toothpaste 500g",
+    "expiryDays": 1285,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 553.09
+  },
+  {
+    "barcode": "890000100868",
+    "name": "Dettol Detergent 100ml",
+    "expiryDays": 1448,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 110.54
+  },
+  {
+    "barcode": "890000100869",
+    "name": "Colgate Dishwash Liquid 200g",
+    "expiryDays": 1244,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 490.42
+  },
+  {
+    "barcode": "890000100870",
+    "name": "Surf Excel Handwash 1000g",
+    "expiryDays": 878,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 439.68
+  },
+  {
+    "barcode": "890000100871",
+    "name": "Harpic Toothpaste 1000g",
+    "expiryDays": 1335,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 41.68
+  },
+  {
+    "barcode": "890000100872",
+    "name": "Harpic Detergent 100ml",
+    "expiryDays": 1432,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 530.28
+  },
+  {
+    "barcode": "890000100873",
+    "name": "Harpic Floor Cleaner 100g",
+    "expiryDays": 743,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 387.65
+  },
+  {
+    "barcode": "890000100874",
+    "name": "Harpic Detergent 500g",
+    "expiryDays": 1373,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 333.16
+  },
+  {
+    "barcode": "890000100875",
+    "name": "Dettol Dishwash Liquid 200g",
+    "expiryDays": 823,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 410.71
+  },
+  {
+    "barcode": "890000100876",
+    "name": "Harpic Floor Cleaner 100g",
+    "expiryDays": 1604,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 188.07
+  },
+  {
+    "barcode": "890000100877",
+    "name": "Harpic Toothpaste 200ml",
+    "expiryDays": 889,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 296.0
+  },
+  {
+    "barcode": "890000100878",
+    "name": "Surf Excel Handwash 1000ml",
+    "expiryDays": 894,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 251.15
+  },
+  {
+    "barcode": "890000100879",
+    "name": "Harpic Toothpaste 200ml",
+    "expiryDays": 1125,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 302.96
+  },
+  {
+    "barcode": "890000100880",
+    "name": "Dettol Handwash 200g",
+    "expiryDays": 866,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 174.43
+  },
+  {
+    "barcode": "890000100881",
+    "name": "Harpic Dishwash Liquid 100g",
+    "expiryDays": 1567,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 265.65
+  },
+  {
+    "barcode": "890000100882",
+    "name": "Colgate Toothpaste 500ml",
+    "expiryDays": 769,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 466.42
+  },
+  {
+    "barcode": "890000100883",
+    "name": "Dettol Dishwash Liquid 1000g",
+    "expiryDays": 1622,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 46.03
+  },
+  {
+    "barcode": "890000100884",
+    "name": "Dettol Toothpaste 500g",
+    "expiryDays": 895,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 85.18
+  },
+  {
+    "barcode": "890000100885",
+    "name": "Surf Excel Toothpaste 200ml",
+    "expiryDays": 748,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 219.1
+  },
+  {
+    "barcode": "890000100886",
+    "name": "Surf Excel Dishwash Liquid 1000ml",
+    "expiryDays": 766,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 212.49
+  },
+  {
+    "barcode": "890000100887",
+    "name": "Dettol Toothpaste 500ml",
+    "expiryDays": 1009,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 423.14
+  },
+  {
+    "barcode": "890000100888",
+    "name": "Surf Excel Floor Cleaner 100ml",
+    "expiryDays": 1068,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 54.86
+  },
+  {
+    "barcode": "890000100889",
+    "name": "Dettol Handwash 500g",
+    "expiryDays": 1672,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 399.76
+  },
+  {
+    "barcode": "890000100890",
+    "name": "Surf Excel Detergent 1000ml",
+    "expiryDays": 1457,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 521.28
+  },
+  {
+    "barcode": "890000100891",
+    "name": "Surf Excel Dishwash Liquid 1000g",
+    "expiryDays": 1499,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 314.95
+  },
+  {
+    "barcode": "890000100892",
+    "name": "Surf Excel Dishwash Liquid 1000g",
+    "expiryDays": 1101,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 135.35
+  },
+  {
+    "barcode": "890000100893",
+    "name": "Harpic Handwash 100g",
+    "expiryDays": 1226,
+    "category": "Household",
+    "brand": "Harpic",
+    "price": 554.92
+  },
+  {
+    "barcode": "890000100894",
+    "name": "Colgate Dishwash Liquid 1000ml",
+    "expiryDays": 1041,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 30.66
+  },
+  {
+    "barcode": "890000100895",
+    "name": "Colgate Dishwash Liquid 500g",
+    "expiryDays": 1746,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 180.01
+  },
+  {
+    "barcode": "890000100896",
+    "name": "Surf Excel Dishwash Liquid 1000g",
+    "expiryDays": 1293,
+    "category": "Household",
+    "brand": "Surf Excel",
+    "price": 150.84
+  },
+  {
+    "barcode": "890000100897",
+    "name": "Colgate Floor Cleaner 200g",
+    "expiryDays": 1502,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 322.02
+  },
+  {
+    "barcode": "890000100898",
+    "name": "Dettol Floor Cleaner 200g",
+    "expiryDays": 1593,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 582.91
+  },
+  {
+    "barcode": "890000100899",
+    "name": "Colgate Floor Cleaner 200g",
+    "expiryDays": 1003,
+    "category": "Household",
+    "brand": "Colgate",
+    "price": 357.0
+  },
+  {
+    "barcode": "890000100900",
+    "name": "Dettol Toothpaste 500g",
+    "expiryDays": 1600,
+    "category": "Household",
+    "brand": "Dettol",
+    "price": 597.5
+  },
+  {
+    "barcode": "890000100901",
+    "name": "Pampers Milk Formula 200g",
+    "expiryDays": 650,
+    "category": "Baby",
+    "brand": "Pampers",
+    "price": 329.12
+  },
+  {
+    "barcode": "890000100902",
+    "name": "Johnson Baby Powder Pack 10pcs",
+    "expiryDays": 528,
+    "category": "Baby",
+    "brand": "Johnson",
+    "price": 530.48
+  },
+  {
+    "barcode": "890000100903",
+    "name": "PediaSure Baby Soap 15pcs",
+    "expiryDays": 442,
+    "category": "Baby",
+    "brand": "PediaSure",
+    "price": 471.88
+  },
+  {
+    "barcode": "890000100904",
+    "name": "Johnson Baby Powder 100ml",
+    "expiryDays": 675,
+    "category": "Baby",
+    "brand": "Johnson",
+    "price": 348.88
+  },
+  {
+    "barcode": "890000100905",
+    "name": "Pampers Milk Formula 100g",
+    "expiryDays": 548,
+    "category": "Baby",
+    "brand": "Pampers",
+    "price": 66.1
+  },
+  {
+    "barcode": "890000100906",
+    "name": "PediaSure Baby Powder 20pcs",
+    "expiryDays": 459,
+    "category": "Baby",
+    "brand": "PediaSure",
+    "price": 514.24
+  },
+  {
+    "barcode": "890000100907",
+    "name": "PediaSure Baby Soap 100g",
+    "expiryDays": 480,
+    "category": "Baby",
+    "brand": "PediaSure",
+    "price": 38.69
+  },
+  {
+    "barcode": "890000100908",
+    "name": "Johnson Baby Lotion Pack 10pcs",
+    "expiryDays": 469,
+    "category": "Baby",
+    "brand": "Johnson",
+    "price": 58.36
+  },
+  {
+    "barcode": "890000100909",
+    "name": "PediaSure Milk Formula 20pcs",
+    "expiryDays": 599,
+    "category": "Baby",
+    "brand": "PediaSure",
+    "price": 534.8
+  },
+  {
+    "barcode": "890000100910",
+    "name": "PediaSure Baby Soap 400ml",
+    "expiryDays": 525,
+    "category": "Baby",
+    "brand": "PediaSure",
+    "price": 248.61
+  },
+  {
+    "barcode": "890000100911",
+    "name": "Johnson Milk Formula 200ml",
+    "expiryDays": 386,
+    "category": "Baby",
+    "brand": "Johnson",
+    "price": 529.11
+  },
+  {
+    "barcode": "890000100912",
+    "name": "Pampers Milk Formula Pack 20pcs",
+    "expiryDays": 650,
+    "category": "Baby",
+    "brand": "Pampers",
+    "price": 244.69
+  },
+  {
+    "barcode": "890000100913",
+    "name": "Johnson Baby Powder 15pcs",
+    "expiryDays": 520,
+    "category": "Baby",
+    "brand": "Johnson",
+    "price": 468.73
+  },
+  {
+    "barcode": "890000100914",
+    "name": "Nestle Baby Soap 200ml",
+    "expiryDays": 678,
+    "category": "Baby",
+    "brand": "Nestle",
+    "price": 553.04
+  },
+  {
+    "barcode": "890000100915",
+    "name": "Pampers Baby Soap Pack 10pcs",
+    "expiryDays": 457,
+    "category": "Baby",
+    "brand": "Pampers",
+    "price": 471.66
+  },
+  {
+    "barcode": "890000100916",
+    "name": "Pampers Baby Soap 15pcs",
+    "expiryDays": 377,
+    "category": "Baby",
+    "brand": "Pampers",
+    "price": 123.75
+  },
+  {
+    "barcode": "890000100917",
+    "name": "Pampers Baby Soap 200ml",
+    "expiryDays": 719,
+    "category": "Baby",
+    "brand": "Pampers",
+    "price": 396.17
+  },
+  {
+    "barcode": "890000100918",
+    "name": "Pampers Diapers Pack 20pcs",
+    "expiryDays": 595,
+    "category": "Baby",
+    "brand": "Pampers",
+    "price": 387.76
+  },
+  {
+    "barcode": "890000100919",
+    "name": "Johnson Milk Formula Pack 20pcs",
+    "expiryDays": 558,
+    "category": "Baby",
+    "brand": "Johnson",
+    "price": 339.2
+  },
+  {
+    "barcode": "890000100920",
+    "name": "Johnson Baby Powder Pack 20pcs",
+    "expiryDays": 448,
+    "category": "Baby",
+    "brand": "Johnson",
+    "price": 523.91
+  },
+  {
+    "barcode": "890000100921",
+    "name": "Pampers Diapers 30pcs",
+    "expiryDays": 523,
+    "category": "Baby",
+    "brand": "Pampers",
+    "price": 443.49
+  },
+  {
+    "barcode": "890000100922",
+    "name": "PediaSure Baby Lotion 100g",
+    "expiryDays": 468,
+    "category": "Baby",
+    "brand": "PediaSure",
+    "price": 22.05
+  },
+  {
+    "barcode": "890000100923",
+    "name": "Nestle Diapers 30pcs",
+    "expiryDays": 620,
+    "category": "Baby",
+    "brand": "Nestle",
+    "price": 335.23
+  },
+  {
+    "barcode": "890000100924",
+    "name": "Johnson Milk Formula Pack 10pcs",
+    "expiryDays": 666,
+    "category": "Baby",
+    "brand": "Johnson",
+    "price": 402.49
+  },
+  {
+    "barcode": "890000100925",
+    "name": "PediaSure Baby Soap Pack 10pcs",
+    "expiryDays": 490,
+    "category": "Baby",
+    "brand": "PediaSure",
+    "price": 531.66
+  },
+  {
+    "barcode": "890000100926",
+    "name": "Nestle Milk Formula 100g",
+    "expiryDays": 440,
+    "category": "Baby",
+    "brand": "Nestle",
+    "price": 51.94
+  },
+  {
+    "barcode": "890000100927",
+    "name": "Nestle Diapers Pack 20pcs",
+    "expiryDays": 706,
+    "category": "Baby",
+    "brand": "Nestle",
+    "price": 355.29
+  },
+  {
+    "barcode": "890000100928",
+    "name": "Nestle Baby Lotion 100g",
+    "expiryDays": 578,
+    "category": "Baby",
+    "brand": "Nestle",
+    "price": 596.37
+  },
+  {
+    "barcode": "890000100929",
+    "name": "Pampers Baby Lotion 200ml",
+    "expiryDays": 383,
+    "category": "Baby",
+    "brand": "Pampers",
+    "price": 74.01
+  },
+  {
+    "barcode": "890000100930",
+    "name": "Nestle Baby Lotion Pack 15pcs",
+    "expiryDays": 583,
+    "category": "Baby",
+    "brand": "Nestle",
+    "price": 509.12
+  },
+  {
+    "barcode": "890000100931",
+    "name": "Johnson Baby Lotion Pack 10pcs",
+    "expiryDays": 720,
+    "category": "Baby",
+    "brand": "Johnson",
+    "price": 518.46
+  },
+  {
+    "barcode": "890000100932",
+    "name": "Nestle Milk Formula Pack 20pcs",
+    "expiryDays": 472,
+    "category": "Baby",
+    "brand": "Nestle",
+    "price": 374.99
+  },
+  {
+    "barcode": "890000100933",
+    "name": "Johnson Milk Formula 200ml",
+    "expiryDays": 583,
+    "category": "Baby",
+    "brand": "Johnson",
+    "price": 373.13
+  },
+  {
+    "barcode": "890000100934",
+    "name": "Nestle Baby Lotion 10pcs",
+    "expiryDays": 631,
+    "category": "Baby",
+    "brand": "Nestle",
+    "price": 442.93
+  },
+  {
+    "barcode": "890000100935",
+    "name": "PediaSure Baby Soap 400g",
+    "expiryDays": 513,
+    "category": "Baby",
+    "brand": "PediaSure",
+    "price": 587.97
+  },
+  {
+    "barcode": "890000100936",
+    "name": "Johnson Diapers 20pcs",
+    "expiryDays": 685,
+    "category": "Baby",
+    "brand": "Johnson",
+    "price": 482.1
+  },
+  {
+    "barcode": "890000100937",
+    "name": "Pampers Milk Formula Pack 15pcs",
+    "expiryDays": 535,
+    "category": "Baby",
+    "brand": "Pampers",
+    "price": 222.8
+  },
+  {
+    "barcode": "890000100938",
+    "name": "Pampers Diapers Pack 40pcs",
+    "expiryDays": 718,
+    "category": "Baby",
+    "brand": "Pampers",
+    "price": 183.34
+  },
+  {
+    "barcode": "890000100939",
+    "name": "Johnson Baby Lotion 20pcs",
+    "expiryDays": 368,
+    "category": "Baby",
+    "brand": "Johnson",
+    "price": 86.03
+  },
+  {
+    "barcode": "890000100940",
+    "name": "Nestle Baby Lotion Pack 20pcs",
+    "expiryDays": 454,
+    "category": "Baby",
+    "brand": "Nestle",
+    "price": 132.53
+  },
+  {
+    "barcode": "890000100941",
+    "name": "Nestle Baby Soap Pack 10pcs",
+    "expiryDays": 611,
+    "category": "Baby",
+    "brand": "Nestle",
+    "price": 110.12
+  },
+  {
+    "barcode": "890000100942",
+    "name": "PediaSure Milk Formula 15pcs",
+    "expiryDays": 393,
+    "category": "Baby",
+    "brand": "PediaSure",
+    "price": 504.36
+  },
+  {
+    "barcode": "890000100943",
+    "name": "Nestle Milk Formula Pack 20pcs",
+    "expiryDays": 471,
+    "category": "Baby",
+    "brand": "Nestle",
+    "price": 354.89
+  },
+  {
+    "barcode": "890000100944",
+    "name": "Nestle Baby Lotion 100ml",
+    "expiryDays": 380,
+    "category": "Baby",
+    "brand": "Nestle",
+    "price": 216.71
+  },
+  {
+    "barcode": "890000100945",
+    "name": "PediaSure Milk Formula 400ml",
+    "expiryDays": 460,
+    "category": "Baby",
+    "brand": "PediaSure",
+    "price": 365.21
+  },
+  {
+    "barcode": "890000100946",
+    "name": "Nestle Baby Lotion 200ml",
+    "expiryDays": 409,
+    "category": "Baby",
+    "brand": "Nestle",
+    "price": 308.29
+  },
+  {
+    "barcode": "890000100947",
+    "name": "Pampers Baby Lotion Pack 15pcs",
+    "expiryDays": 633,
+    "category": "Baby",
+    "brand": "Pampers",
+    "price": 195.34
+  },
+  {
+    "barcode": "890000100948",
+    "name": "Johnson Baby Lotion 100g",
+    "expiryDays": 592,
+    "category": "Baby",
+    "brand": "Johnson",
+    "price": 313.48
+  },
+  {
+    "barcode": "890000100949",
+    "name": "PediaSure Milk Formula 100ml",
+    "expiryDays": 612,
+    "category": "Baby",
+    "brand": "PediaSure",
+    "price": 444.82
+  },
+  {
+    "barcode": "890000100950",
+    "name": "Nestle Baby Lotion 100g",
+    "expiryDays": 470,
+    "category": "Baby",
+    "brand": "Nestle",
+    "price": 440.25
+  },
+  {
+    "barcode": "890000100951",
+    "name": "Clinic Plus Face Wash 100ml",
+    "expiryDays": 1356,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 560.76
+  },
+  {
+    "barcode": "890000100952",
+    "name": "Sunsilk Soap 250ml",
+    "expiryDays": 931,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 321.94
+  },
+  {
+    "barcode": "890000100953",
+    "name": "Himalaya Shampoo 200ml",
+    "expiryDays": 1377,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 136.32
+  },
+  {
+    "barcode": "890000100954",
+    "name": "Himalaya Soap 200g",
+    "expiryDays": 960,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 178.14
+  },
+  {
+    "barcode": "890000100955",
+    "name": "Dove Soap 100ml",
+    "expiryDays": 1772,
+    "category": "PersonalCare",
+    "brand": "Dove",
+    "price": 79.38
+  },
+  {
+    "barcode": "890000100956",
+    "name": "Himalaya Talc 200g",
+    "expiryDays": 1009,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 567.1
+  },
+  {
+    "barcode": "890000100957",
+    "name": "Himalaya Talc 180ml",
+    "expiryDays": 865,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 200.6
+  },
+  {
+    "barcode": "890000100958",
+    "name": "Himalaya Talc 250ml",
+    "expiryDays": 986,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 36.82
+  },
+  {
+    "barcode": "890000100959",
+    "name": "Sunsilk Shampoo 250ml",
+    "expiryDays": 896,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 267.35
+  },
+  {
+    "barcode": "890000100960",
+    "name": "Dove Talc 250g",
+    "expiryDays": 1359,
+    "category": "PersonalCare",
+    "brand": "Dove",
+    "price": 212.75
+  },
+  {
+    "barcode": "890000100961",
+    "name": "Dove Talc 100g",
+    "expiryDays": 989,
+    "category": "PersonalCare",
+    "brand": "Dove",
+    "price": 73.89
+  },
+  {
+    "barcode": "890000100962",
+    "name": "Clinic Plus Shampoo 250g",
+    "expiryDays": 1673,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 292.92
+  },
+  {
+    "barcode": "890000100963",
+    "name": "Dove Conditioner 200g",
+    "expiryDays": 1522,
+    "category": "PersonalCare",
+    "brand": "Dove",
+    "price": 126.34
+  },
+  {
+    "barcode": "890000100964",
+    "name": "Himalaya Soap 250g",
+    "expiryDays": 781,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 57.91
+  },
+  {
+    "barcode": "890000100965",
+    "name": "Sunsilk Soap 250g",
+    "expiryDays": 1069,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 183.71
+  },
+  {
+    "barcode": "890000100966",
+    "name": "Himalaya Talc 180ml",
+    "expiryDays": 1550,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 494.18
+  },
+  {
+    "barcode": "890000100967",
+    "name": "Sunsilk Soap 100g",
+    "expiryDays": 1811,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 287.37
+  },
+  {
+    "barcode": "890000100968",
+    "name": "Clinic Plus Conditioner 180ml",
+    "expiryDays": 1707,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 242.61
+  },
+  {
+    "barcode": "890000100969",
+    "name": "Himalaya Conditioner 250g",
+    "expiryDays": 1420,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 335.83
+  },
+  {
+    "barcode": "890000100970",
+    "name": "Dove Conditioner 100g",
+    "expiryDays": 954,
+    "category": "PersonalCare",
+    "brand": "Dove",
+    "price": 363.45
+  },
+  {
+    "barcode": "890000100971",
+    "name": "Clinic Plus Soap 100g",
+    "expiryDays": 1080,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 198.66
+  },
+  {
+    "barcode": "890000100972",
+    "name": "Clinic Plus Shampoo 100g",
+    "expiryDays": 1390,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 306.69
+  },
+  {
+    "barcode": "890000100973",
+    "name": "Sunsilk Shampoo 180ml",
+    "expiryDays": 720,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 459.11
+  },
+  {
+    "barcode": "890000100974",
+    "name": "Dove Face Wash 200g",
+    "expiryDays": 1635,
+    "category": "PersonalCare",
+    "brand": "Dove",
+    "price": 133.49
+  },
+  {
+    "barcode": "890000100975",
+    "name": "Himalaya Soap 200g",
+    "expiryDays": 1425,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 594.37
+  },
+  {
+    "barcode": "890000100976",
+    "name": "Sunsilk Talc 250ml",
+    "expiryDays": 1322,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 56.2
+  },
+  {
+    "barcode": "890000100977",
+    "name": "Sunsilk Shampoo 200ml",
+    "expiryDays": 1297,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 522.09
+  },
+  {
+    "barcode": "890000100978",
+    "name": "Dove Face Wash 250g",
+    "expiryDays": 1503,
+    "category": "PersonalCare",
+    "brand": "Dove",
+    "price": 255.5
+  },
+  {
+    "barcode": "890000100979",
+    "name": "Clinic Plus Talc 180ml",
+    "expiryDays": 1692,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 100.66
+  },
+  {
+    "barcode": "890000100980",
+    "name": "Clinic Plus Soap 250ml",
+    "expiryDays": 1310,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 598.52
+  },
+  {
+    "barcode": "890000100981",
+    "name": "Dove Conditioner 100ml",
+    "expiryDays": 752,
+    "category": "PersonalCare",
+    "brand": "Dove",
+    "price": 103.52
+  },
+  {
+    "barcode": "890000100982",
+    "name": "Clinic Plus Face Wash 180ml",
+    "expiryDays": 1001,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 392.5
+  },
+  {
+    "barcode": "890000100983",
+    "name": "Clinic Plus Face Wash 250ml",
+    "expiryDays": 1650,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 315.46
+  },
+  {
+    "barcode": "890000100984",
+    "name": "Clinic Plus Face Wash 200ml",
+    "expiryDays": 1100,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 266.37
+  },
+  {
+    "barcode": "890000100985",
+    "name": "Sunsilk Talc 250ml",
+    "expiryDays": 1747,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 176.17
+  },
+  {
+    "barcode": "890000100986",
+    "name": "Himalaya Shampoo 100g",
+    "expiryDays": 1474,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 85.64
+  },
+  {
+    "barcode": "890000100987",
+    "name": "Clinic Plus Shampoo 180g",
+    "expiryDays": 1672,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 319.83
+  },
+  {
+    "barcode": "890000100988",
+    "name": "Sunsilk Conditioner 250ml",
+    "expiryDays": 1824,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 482.9
+  },
+  {
+    "barcode": "890000100989",
+    "name": "Himalaya Talc 100g",
+    "expiryDays": 1815,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 471.55
+  },
+  {
+    "barcode": "890000100990",
+    "name": "Clinic Plus Face Wash 250g",
+    "expiryDays": 1582,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 224.69
+  },
+  {
+    "barcode": "890000100991",
+    "name": "Himalaya Soap 180ml",
+    "expiryDays": 1342,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 441.64
+  },
+  {
+    "barcode": "890000100992",
+    "name": "Himalaya Shampoo 250ml",
+    "expiryDays": 825,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 400.67
+  },
+  {
+    "barcode": "890000100993",
+    "name": "Himalaya Talc 100g",
+    "expiryDays": 1712,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 67.86
+  },
+  {
+    "barcode": "890000100994",
+    "name": "Sunsilk Soap 200ml",
+    "expiryDays": 1295,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 179.63
+  },
+  {
+    "barcode": "890000100995",
+    "name": "Himalaya Shampoo 100ml",
+    "expiryDays": 1029,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 402.31
+  },
+  {
+    "barcode": "890000100996",
+    "name": "Himalaya Conditioner 200ml",
+    "expiryDays": 1713,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 124.87
+  },
+  {
+    "barcode": "890000100997",
+    "name": "Sunsilk Soap 100ml",
+    "expiryDays": 1035,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 505.82
+  },
+  {
+    "barcode": "890000100998",
+    "name": "Clinic Plus Face Wash 180g",
+    "expiryDays": 1062,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 142.3
+  },
+  {
+    "barcode": "890000100999",
+    "name": "Himalaya Shampoo 200ml",
+    "expiryDays": 827,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 117.21
+  },
+  {
+    "barcode": "890000101000",
+    "name": "Clinic Plus Face Wash 200g",
+    "expiryDays": 1810,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 155.52
+  },
+  {
+    "barcode": "890000101001",
+    "name": "Clinic Plus Face Wash 200ml",
+    "expiryDays": 1806,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 524.76
+  },
+  {
+    "barcode": "890000101002",
+    "name": "Sunsilk Soap 250g",
+    "expiryDays": 1366,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 577.82
+  },
+  {
+    "barcode": "890000101003",
+    "name": "Sunsilk Shampoo 200g",
+    "expiryDays": 1278,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 214.28
+  },
+  {
+    "barcode": "890000101004",
+    "name": "Himalaya Shampoo 200g",
+    "expiryDays": 1664,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 468.43
+  },
+  {
+    "barcode": "890000101005",
+    "name": "Dove Talc 180g",
+    "expiryDays": 1088,
+    "category": "PersonalCare",
+    "brand": "Dove",
+    "price": 201.7
+  },
+  {
+    "barcode": "890000101006",
+    "name": "Sunsilk Shampoo 100ml",
+    "expiryDays": 1562,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 76.67
+  },
+  {
+    "barcode": "890000101007",
+    "name": "Sunsilk Face Wash 200ml",
+    "expiryDays": 1300,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 166.1
+  },
+  {
+    "barcode": "890000101008",
+    "name": "Sunsilk Shampoo 100ml",
+    "expiryDays": 1164,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 571.28
+  },
+  {
+    "barcode": "890000101009",
+    "name": "Sunsilk Shampoo 100ml",
+    "expiryDays": 1489,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 400.71
+  },
+  {
+    "barcode": "890000101010",
+    "name": "Dove Shampoo 180g",
+    "expiryDays": 1323,
+    "category": "PersonalCare",
+    "brand": "Dove",
+    "price": 290.83
+  },
+  {
+    "barcode": "890000101011",
+    "name": "Sunsilk Face Wash 200g",
+    "expiryDays": 1382,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 169.26
+  },
+  {
+    "barcode": "890000101012",
+    "name": "Sunsilk Soap 100g",
+    "expiryDays": 1515,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 212.94
+  },
+  {
+    "barcode": "890000101013",
+    "name": "Sunsilk Soap 200ml",
+    "expiryDays": 1622,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 60.25
+  },
+  {
+    "barcode": "890000101014",
+    "name": "Dove Talc 250ml",
+    "expiryDays": 1727,
+    "category": "PersonalCare",
+    "brand": "Dove",
+    "price": 82.89
+  },
+  {
+    "barcode": "890000101015",
+    "name": "Clinic Plus Conditioner 100g",
+    "expiryDays": 1250,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 79.91
+  },
+  {
+    "barcode": "890000101016",
+    "name": "Sunsilk Shampoo 200g",
+    "expiryDays": 758,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 539.98
+  },
+  {
+    "barcode": "890000101017",
+    "name": "Dove Shampoo 100g",
+    "expiryDays": 1265,
+    "category": "PersonalCare",
+    "brand": "Dove",
+    "price": 107.93
+  },
+  {
+    "barcode": "890000101018",
+    "name": "Himalaya Face Wash 100g",
+    "expiryDays": 1699,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 272.91
+  },
+  {
+    "barcode": "890000101019",
+    "name": "Sunsilk Talc 180ml",
+    "expiryDays": 1507,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 573.41
+  },
+  {
+    "barcode": "890000101020",
+    "name": "Clinic Plus Shampoo 200g",
+    "expiryDays": 1340,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 252.36
+  },
+  {
+    "barcode": "890000101021",
+    "name": "Sunsilk Soap 200ml",
+    "expiryDays": 1661,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 461.06
+  },
+  {
+    "barcode": "890000101022",
+    "name": "Himalaya Conditioner 180ml",
+    "expiryDays": 1506,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 403.23
+  },
+  {
+    "barcode": "890000101023",
+    "name": "Himalaya Face Wash 100g",
+    "expiryDays": 1716,
+    "category": "PersonalCare",
+    "brand": "Himalaya",
+    "price": 69.22
+  },
+  {
+    "barcode": "890000101024",
+    "name": "Clinic Plus Conditioner 180ml",
+    "expiryDays": 1115,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 34.71
+  },
+  {
+    "barcode": "890000101025",
+    "name": "Dove Face Wash 250ml",
+    "expiryDays": 1350,
+    "category": "PersonalCare",
+    "brand": "Dove",
+    "price": 309.82
+  },
+  {
+    "barcode": "890000101026",
+    "name": "Clinic Plus Shampoo 100g",
+    "expiryDays": 834,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 215.88
+  },
+  {
+    "barcode": "890000101027",
+    "name": "Sunsilk Face Wash 100ml",
+    "expiryDays": 1791,
+    "category": "PersonalCare",
+    "brand": "Sunsilk",
+    "price": 285.85
+  },
+  {
+    "barcode": "890000101028",
+    "name": "Dove Talc 180ml",
+    "expiryDays": 795,
+    "category": "PersonalCare",
+    "brand": "Dove",
+    "price": 446.57
+  },
+  {
+    "barcode": "890000101029",
+    "name": "Clinic Plus Shampoo 250ml",
+    "expiryDays": 1217,
+    "category": "PersonalCare",
+    "brand": "Clinic Plus",
+    "price": 426.75
+  },
+  {
+    "barcode": "890000101030",
+    "name": "Dove Shampoo 180ml",
+    "expiryDays": 1349,
+    "category": "PersonalCare",
+    "brand": "Dove",
+    "price": 496.03
+  },
+  {
+    "barcode": "890000101031",
+    "name": "Coriander Leaves 500g",
+    "expiryDays": 29,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 494.13
+  },
+  {
+    "barcode": "890000101032",
+    "name": "Coriander Leaves 500g",
+    "expiryDays": 28,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 137.53
+  },
+  {
+    "barcode": "890000101033",
+    "name": "Carrot 1pc",
+    "expiryDays": 24,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 354.06
+  },
+  {
+    "barcode": "890000101034",
+    "name": "Potato 500g",
+    "expiryDays": 21,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 120.6
+  },
+  {
+    "barcode": "890000101035",
+    "name": "Mango 1pc",
+    "expiryDays": 27,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 260.79
+  },
+  {
+    "barcode": "890000101036",
+    "name": "Drumstick Fresh 500g",
+    "expiryDays": 10,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 556.89
+  },
+  {
+    "barcode": "890000101037",
+    "name": "Apple Fresh 1kg",
+    "expiryDays": 27,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 111.5
+  },
+  {
+    "barcode": "890000101038",
+    "name": "Mango 1kg",
+    "expiryDays": 8,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 557.16
+  },
+  {
+    "barcode": "890000101039",
+    "name": "Carrot 250g",
+    "expiryDays": 9,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 102.99
+  },
+  {
+    "barcode": "890000101040",
+    "name": "Drumstick Fresh 250g",
+    "expiryDays": 10,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 564.09
+  },
+  {
+    "barcode": "890000101041",
+    "name": "Apple 250g",
+    "expiryDays": 23,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 499.36
+  },
+  {
+    "barcode": "890000101042",
+    "name": "Potato 250g",
+    "expiryDays": 20,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 156.67
+  },
+  {
+    "barcode": "890000101043",
+    "name": "Drumstick Fresh 1kg",
+    "expiryDays": 30,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 461.45
+  },
+  {
+    "barcode": "890000101044",
+    "name": "Coriander Leaves Fresh 500g",
+    "expiryDays": 4,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 132.36
+  },
+  {
+    "barcode": "890000101045",
+    "name": "Coriander Leaves 250g",
+    "expiryDays": 8,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 408.68
+  },
+  {
+    "barcode": "890000101046",
+    "name": "Banana Fresh 1pc",
+    "expiryDays": 9,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 272.11
+  },
+  {
+    "barcode": "890000101047",
+    "name": "Coriander Leaves 1kg",
+    "expiryDays": 26,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 50.42
+  },
+  {
+    "barcode": "890000101048",
+    "name": "Apple Fresh 1kg",
+    "expiryDays": 19,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 87.32
+  },
+  {
+    "barcode": "890000101049",
+    "name": "Coriander Leaves Fresh 1pc",
+    "expiryDays": 9,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 453.31
+  },
+  {
+    "barcode": "890000101050",
+    "name": "Tomato Fresh 1kg",
+    "expiryDays": 10,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 76.88
+  },
+  {
+    "barcode": "890000101051",
+    "name": "Tomato 250g",
+    "expiryDays": 5,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 293.17
+  },
+  {
+    "barcode": "890000101052",
+    "name": "Banana 250g",
+    "expiryDays": 9,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 558.17
+  },
+  {
+    "barcode": "890000101053",
+    "name": "Apple Fresh 250g",
+    "expiryDays": 7,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 285.49
+  },
+  {
+    "barcode": "890000101054",
+    "name": "Potato 1pc",
+    "expiryDays": 13,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 93.78
+  },
+  {
+    "barcode": "890000101055",
+    "name": "Onion 500g",
+    "expiryDays": 30,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 290.01
+  },
+  {
+    "barcode": "890000101056",
+    "name": "Apple 1pc",
+    "expiryDays": 12,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 370.11
+  },
+  {
+    "barcode": "890000101057",
+    "name": "Drumstick 500g",
+    "expiryDays": 16,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 517.04
+  },
+  {
+    "barcode": "890000101058",
+    "name": "Tomato Fresh 250g",
+    "expiryDays": 11,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 28.41
+  },
+  {
+    "barcode": "890000101059",
+    "name": "Tomato Fresh 500g",
+    "expiryDays": 16,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 356.09
+  },
+  {
+    "barcode": "890000101060",
+    "name": "Banana 250g",
+    "expiryDays": 4,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 594.94
+  },
+  {
+    "barcode": "890000101061",
+    "name": "Carrot Fresh 250g",
+    "expiryDays": 28,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 482.85
+  },
+  {
+    "barcode": "890000101062",
+    "name": "Coriander Leaves 250g",
+    "expiryDays": 5,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 343.92
+  },
+  {
+    "barcode": "890000101063",
+    "name": "Carrot 500g",
+    "expiryDays": 14,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 191.56
+  },
+  {
+    "barcode": "890000101064",
+    "name": "Banana Fresh 250g",
+    "expiryDays": 8,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 427.92
+  },
+  {
+    "barcode": "890000101065",
+    "name": "Coriander Leaves 250g",
+    "expiryDays": 30,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 427.82
+  },
+  {
+    "barcode": "890000101066",
+    "name": "Potato 250g",
+    "expiryDays": 30,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 383.84
+  },
+  {
+    "barcode": "890000101067",
+    "name": "Potato Fresh 1kg",
+    "expiryDays": 16,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 456.68
+  },
+  {
+    "barcode": "890000101068",
+    "name": "Mango 1pc",
+    "expiryDays": 19,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 568.29
+  },
+  {
+    "barcode": "890000101069",
+    "name": "Banana Fresh 1kg",
+    "expiryDays": 14,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 289.9
+  },
+  {
+    "barcode": "890000101070",
+    "name": "Potato 1pc",
+    "expiryDays": 23,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 344.1
+  },
+  {
+    "barcode": "890000101071",
+    "name": "Drumstick 500g",
+    "expiryDays": 13,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 158.41
+  },
+  {
+    "barcode": "890000101072",
+    "name": "Coriander Leaves 500g",
+    "expiryDays": 13,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 224.57
+  },
+  {
+    "barcode": "890000101073",
+    "name": "Drumstick Fresh 250g",
+    "expiryDays": 4,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 56.75
+  },
+  {
+    "barcode": "890000101074",
+    "name": "Coriander Leaves 250g",
+    "expiryDays": 18,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 431.7
+  },
+  {
+    "barcode": "890000101075",
+    "name": "Coriander Leaves 1pc",
+    "expiryDays": 9,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 537.3
+  },
+  {
+    "barcode": "890000101076",
+    "name": "Mango Fresh 1kg",
+    "expiryDays": 8,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 187.26
+  },
+  {
+    "barcode": "890000101077",
+    "name": "Mango Fresh 500g",
+    "expiryDays": 6,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 424.31
+  },
+  {
+    "barcode": "890000101078",
+    "name": "Apple 500g",
+    "expiryDays": 12,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 261.59
+  },
+  {
+    "barcode": "890000101079",
+    "name": "Coriander Leaves Fresh 1pc",
+    "expiryDays": 17,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 447.87
+  },
+  {
+    "barcode": "890000101080",
+    "name": "Onion 500g",
+    "expiryDays": 3,
+    "category": "Produce",
+    "brand": "Local",
+    "price": 525.64
+  },
+  {
+    "barcode": "890000101081",
+    "name": "Crocin Vitamin C 100g",
+    "expiryDays": 957,
+    "category": "Medical",
+    "brand": "Crocin",
+    "price": 218.82
+  },
+  {
+    "barcode": "890000101082",
+    "name": "Zandu Cough Syrup 50g",
+    "expiryDays": 833,
+    "category": "Medical",
+    "brand": "Zandu",
+    "price": 196.37
+  },
+  {
+    "barcode": "890000101083",
+    "name": "Crocin Cough Syrup 15Tabs",
+    "expiryDays": 860,
+    "category": "Medical",
+    "brand": "Crocin",
+    "price": 235.7
+  },
+  {
+    "barcode": "890000101084",
+    "name": "Vicks Pain Relief 30g",
+    "expiryDays": 831,
+    "category": "Medical",
+    "brand": "Vicks",
+    "price": 574.6
+  },
+  {
+    "barcode": "890000101085",
+    "name": "Zandu Antiseptic 100g",
+    "expiryDays": 551,
+    "category": "Medical",
+    "brand": "Zandu",
+    "price": 584.46
+  },
+  {
+    "barcode": "890000101086",
+    "name": "Zandu Antiseptic 10Tabs",
+    "expiryDays": 407,
+    "category": "Medical",
+    "brand": "Zandu",
+    "price": 596.39
+  },
+  {
+    "barcode": "890000101087",
+    "name": "Zandu Antiseptic 50g",
+    "expiryDays": 553,
+    "category": "Medical",
+    "brand": "Zandu",
+    "price": 138.99
+  },
+  {
+    "barcode": "890000101088",
+    "name": "Zandu Pain Relief 100g",
+    "expiryDays": 516,
+    "category": "Medical",
+    "brand": "Zandu",
+    "price": 236.29
+  },
+  {
+    "barcode": "890000101089",
+    "name": "Zandu Antiseptic 15Tabs",
+    "expiryDays": 390,
+    "category": "Medical",
+    "brand": "Zandu",
+    "price": 254.65
+  },
+  {
+    "barcode": "890000101090",
+    "name": "Vicks Antiseptic 15Tabs",
+    "expiryDays": 369,
+    "category": "Medical",
+    "brand": "Vicks",
+    "price": 582.69
+  },
+  {
+    "barcode": "890000101091",
+    "name": "Zandu Vitamin C 50g",
+    "expiryDays": 850,
+    "category": "Medical",
+    "brand": "Zandu",
+    "price": 539.67
+  },
+  {
+    "barcode": "890000101092",
+    "name": "Zandu Antiseptic 100g",
+    "expiryDays": 711,
+    "category": "Medical",
+    "brand": "Zandu",
+    "price": 419.71
+  },
+  {
+    "barcode": "890000101093",
+    "name": "Zandu ORS 10Tabs",
+    "expiryDays": 680,
+    "category": "Medical",
+    "brand": "Zandu",
+    "price": 34.38
+  },
+  {
+    "barcode": "890000101094",
+    "name": "Zandu Antiseptic 15Tabs",
+    "expiryDays": 699,
+    "category": "Medical",
+    "brand": "Zandu",
+    "price": 51.92
+  },
+  {
+    "barcode": "890000101095",
+    "name": "Zandu Antiseptic 20Tabs",
+    "expiryDays": 649,
+    "category": "Medical",
+    "brand": "Zandu",
+    "price": 133.52
+  },
+  {
+    "barcode": "890000101096",
+    "name": "Crocin Vitamin C 20Tabs",
+    "expiryDays": 889,
+    "category": "Medical",
+    "brand": "Crocin",
+    "price": 248.77
+  },
+  {
+    "barcode": "890000101097",
+    "name": "Vicks Cough Syrup 20Tabs",
+    "expiryDays": 1047,
+    "category": "Medical",
+    "brand": "Vicks",
+    "price": 229.42
+  },
+  {
+    "barcode": "890000101098",
+    "name": "Crocin ORS 50g",
+    "expiryDays": 377,
+    "category": "Medical",
+    "brand": "Crocin",
+    "price": 185.1
+  },
+  {
+    "barcode": "890000101099",
+    "name": "Vicks Cough Syrup 20Tabs",
+    "expiryDays": 585,
+    "category": "Medical",
+    "brand": "Vicks",
+    "price": 442.15
+  },
+  {
+    "barcode": "890000101100",
+    "name": "Vicks ORS 15Tabs",
+    "expiryDays": 799,
+    "category": "Medical",
+    "brand": "Vicks",
+    "price": 442.59
+  }
+]

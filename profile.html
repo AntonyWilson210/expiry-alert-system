@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Profile | FreshAlert</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#119ad4",
+            "background-light": "#f6f7f8",
+          },
+          fontFamily: {
+            display: ["Manrope"],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="bg-background-light font-display min-h-screen flex items-center justify-center">
+  <div class="bg-white rounded-2xl shadow-lg w-full max-w-md p-8 border border-gray-200">
+    <h1 class="text-3xl font-bold text-center text-primary mb-2">My Profile</h1>
+    <p class="text-center text-gray-500 mb-6">View or update your information</p>
+
+    <form id="profileForm" class="space-y-4">
+      <div>
+        <label class="block text-sm font-semibold text-gray-700 mb-1">Full Name</label>
+        <input type="text" id="name" class="w-full px-3 py-2 border rounded-lg focus:ring-2 focus:ring-primary focus:outline-none">
+      </div>
+
+      <div>
+        <label class="block text-sm font-semibold text-gray-700 mb-1">Phone Number</label>
+        <input type="tel" id="phone" class="w-full px-3 py-2 border rounded-lg focus:ring-2 focus:ring-primary focus:outline-none">
+      </div>
+
+      <div>
+        <label class="block text-sm font-semibold text-gray-700 mb-1">Shop Name</label>
+        <input type="text" id="shopName" class="w-full px-3 py-2 border rounded-lg focus:ring-2 focus:ring-primary focus:outline-none">
+      </div>
+
+      <div>
+        <label class="block text-sm font-semibold text-gray-700 mb-1">Address</label>
+        <textarea id="address" rows="3" class="w-full px-3 py-2 border rounded-lg focus:ring-2 focus:ring-primary focus:outline-none"></textarea>
+      </div>
+
+      <button type="submit" class="w-full bg-primary text-white font-semibold py-2 rounded-lg hover:bg-primary/90 transition">Update Info</button>
+    </form>
+
+    <p id="statusMsg" class="text-center text-sm text-gray-500 mt-3"></p>
+  </div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js";
+    import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-auth.js";
+    import { getFirestore, doc, getDoc, updateDoc } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyAZ4Tfqt7G1wtnG-g2OvIfRvDQS-e8-zB4",
+      authDomain: "fresh-alert-290f4.firebaseapp.com",
+      projectId: "fresh-alert-290f4",
+      storageBucket: "fresh-alert-290f4.appspot.com",
+      messagingSenderId: "363988929303",
+      appId: "1:363988929303:web:637a9889d3383d60854552",
+      measurementId: "G-7QXBRRFNYB"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+
+    const form = document.getElementById("profileForm");
+    const statusMsg = document.getElementById("statusMsg");
+
+    onAuthStateChanged(auth, async (user) => {
+      if (!user) {
+        window.location.href = "login2.html";
+        return;
+      }
+
+      const docRef = doc(db, "profiles", user.uid);
+      const docSnap = await getDoc(docRef);
+
+      if (docSnap.exists()) {
+        const data = docSnap.data();
+        document.getElementById("name").value = data.name || "";
+        document.getElementById("phone").value = data.phone || "";
+        document.getElementById("shopName").value = data.shopName || "";
+        document.getElementById("address").value = data.address || "";
+      } else {
+        statusMsg.textContent = "⚠️ No profile found. Please fill your info first.";
+      }
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const name = document.getElementById("name").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const shopName = document.getElementById("shopName").value.trim();
+        const address = document.getElementById("address").value.trim();
+
+        try {
+          await updateDoc(docRef, { name, phone, shopName, address });
+          statusMsg.textContent = "✅ Profile updated successfully!";
+        } catch (err) {
+          console.error(err);
+          statusMsg.textContent = "❌ Error updating info: " + err.message;
+        }
+      });
+    });
+  </script>
+</body>
+</html>

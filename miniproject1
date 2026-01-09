@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Manrope:wght@400;500;700;800" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>FreshAlert</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#119ad4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101d22",
+          },
+          fontFamily: {
+            "display": ["Manrope"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative w-full overflow-x-hidden">
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">
+              kitchen
+            </span>
+<h2 class="text-xl font-bold text-gray-900 dark:text-white">FreshAlert</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary" href="#">Features</a>
+<a class="text-sm font-medium hover:text-primary" href="#">How It Works</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Pricing</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold tracking-wide hover:opacity-90 transition-opacity">
+<span class="truncate">Get Started</span>
+</button>
+<button class="md:hidden p-2 rounded-md text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="container mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20">
+<section class="min-h-[500px] flex items-center justify-center rounded-xl bg-cover bg-center text-white" style='background-image: linear-gradient(rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.6) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDMwgRSf7CI4uBebI1TrZNQwpSPBKqtSrchq_0JuUkfERxX63tLjs1NfgUDukE6D59KUrDdi2c09ns9kttIcOBjZMvcv_uU03lwYzpGFKyBYsPv6fejdjdwIvt_DOkkLX1g9nur6k4_86aGr572RmEP65VSu6DQzOTPkT7oL_V1FlAxO2ZvbTIu_GeOjMzhX-u32boG2beO5gMDa6YBjtpPyWFrvzLbN5HZgYR4I-ytxggfCK-TU62Pcz-36v4s6IPejVBvZ69DsGQ");'>
+<div class="text-center p-8 max-w-3xl">
+<h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-4">Reduce Food Waste, Enhance Food Safety</h1>
+<p class="text-lg md:text-xl font-light mb-8">FreshAlert is a mobile and cloud-based system that alerts you before your food expires, helping you save money and eat healthier.</p>
+<button class="h-12 px-6 bg-primary text-white text-base font-bold rounded-lg tracking-wide hover:opacity-90 transition-opacity">
+<span class="truncate">Get Started Now</span>
+</button>
+</div>
+</section>
+<section class="py-16 md:py-24">
+<div class="text-center max-w-3xl mx-auto mb-12">
+<h2 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">Key Features</h2>
+<p class="mt-4 text-lg text-gray-600 dark:text-gray-400">FreshAlert offers a range of features designed to minimize food waste and improve food safety.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark p-6 text-center items-center hover:shadow-lg transition-shadow">
+<div class="bg-primary/20 text-primary p-3 rounded-full">
+<span class="material-symbols-outlined text-3xl">calendar_month</span>
+</div>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white">Expiry Date Tracking</h3>
+<p class="text-gray-600 dark:text-gray-400">Easily track expiry dates of all your food items with our intuitive mobile app.</p>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark p-6 text-center items-center hover:shadow-lg transition-shadow">
+<div class="bg-primary/20 text-primary p-3 rounded-full">
+<span class="material-symbols-outlined text-3xl">notifications_active</span>
+</div>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white">Real-Time Alerts</h3>
+<p class="text-gray-600 dark:text-gray-400">Receive timely notifications before your food expires, ensuring you never miss an expiry date.</p>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark p-6 text-center items-center hover:shadow-lg transition-shadow">
+<div class="bg-primary/20 text-primary p-3 rounded-full">
+<span class="material-symbols-outlined text-3xl">insights</span>
+</div>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white">Consumption Insights</h3>
+<p class="text-gray-600 dark:text-gray-400">Gain valuable insights into your food consumption patterns to optimize your shopping and reduce waste.</p>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24">
+<h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 dark:text-white mb-12">How FreshAlert Works</h2>
+<div class="relative">
+<div aria-hidden="true" class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-gray-200 dark:bg-gray-700"></div>
+<div class="relative grid md:grid-cols-3 gap-12">
+<div class="flex flex-col items-center text-center">
+<div class="bg-primary text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl mb-4 z-10">
+<span class="material-symbols-outlined">qr_code_scanner</span>
+</div>
+<h3 class="text-xl font-bold mb-2 text-gray-900 dark:text-white">1. Scan &amp; Add</h3>
+<p class="text-gray-600 dark:text-gray-400">Use your smartphone to scan barcodes or manually add food items with their expiry dates.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="bg-primary text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl mb-4 z-10">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<h3 class="text-xl font-bold mb-2 text-gray-900 dark:text-white">2. Receive Alerts</h3>
+<p class="text-gray-600 dark:text-gray-400">Get notified via push notifications before your food expires, allowing you to consume it in time.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="bg-primary text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl mb-4 z-10">
+<span class="material-symbols-outlined">recycling</span>
+</div>
+<h3 class="text-xl font-bold mb-2 text-gray-900 dark:text-white">3. Reduce Waste</h3>
+<p class="text-gray-600 dark:text-gray-400">By consuming food before it expires, you reduce waste, save money, and contribute to a sustainable lifestyle.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 bg-white dark:bg-background-dark rounded-xl">
+<div class="text-center max-w-3xl mx-auto mb-12">
+<h2 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">Benefits of Using FreshAlert</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 px-8">
+<div class="flex items-center gap-4 rounded-lg p-4 bg-background-light dark:bg-gray-800">
+<span class="material-symbols-outlined text-primary text-2xl">account_balance_wallet</span>
+<h3 class="text-lg font-semibold text-gray-900 dark:text-white">Save Money</h3>
+</div>
+<div class="flex items-center gap-4 rounded-lg p-4 bg-background-light dark:bg-gray-800">
+<span class="material-symbols-outlined text-primary text-2xl">favorite</span>
+<h3 class="text-lg font-semibold text-gray-900 dark:text-white">Eat Healthier</h3>
+</div>
+<div class="flex items-center gap-4 rounded-lg p-4 bg-background-light dark:bg-gray-800">
+<span class="material-symbols-outlined text-primary text-2xl">public</span>
+<h3 class="text-lg font-semibold text-gray-900 dark:text-white">Reduce Environmental Impact</h3>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24">
+<div class="text-center max-w-3xl mx-auto mb-12">
+<h2 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">What Our Users Say</h2>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="p-6 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark flex flex-col gap-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDdQi_uS-ZDZm9Uc1jPxPyJHkgFThEjyLR81JwY72gqy3WDHEY7AZMu4cjjbC2LN2NdapgX4IjhT7hQlhL5axYxzdTLmeUBorkG6UPZmIVBY93VdX--UdcYHkLVPj-Yc4A86i_y-q9tdmEwt3OBU6jC54wyMIqHBZahsSFIN8EsN88bY-ZBCSniZ3YT4r154-3szCUnlrv4GYfyONzCNn_9U4-UtY49jEPdpwFS3KdB9-wyCmggtlNSHkn5ThJ4Cu_k48BEEI9Mio4')"></div>
+<div>
+<p class="font-bold text-gray-900 dark:text-white">Sophia Clark</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">2 months ago</p>
+</div>
+</div>
+<div class="flex text-primary">
+<span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-gray-700 dark:text-gray-300">"FreshAlert has completely changed how I manage my groceries. I'm saving so much money and wasting less food. Highly recommend!"</p>
+</div>
+<div class="p-6 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark flex flex-col gap-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDdQi_uS-ZDZm9Uc1jPxPyJHkgFThEjyLR81JwY72gqy3WDHEY7AZMu4cjjbC2LN2NdapgX4IjhT7hQlhL5axYxzdTLmeUBorkG6UPZmIVBY93VdX--UdcYHkLVPj-Yc4A86i_y-q9tdmEwt3OBU6jC54wyMIqHBZahsSFIN8EsN88bY-ZBCSniZ3YT4r154-3szCUnlrv4GYfyONzCNn_9U4-UtY49jEPdpwFS3KdB9-wyCmggtlNSHkn5ThJ4Cu_k48BEEI9Mio4')"></div>
+<div>
+<p class="font-bold text-gray-900 dark:text-white">Ethan Miller</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">3 months ago</p>
+</div>
+</div>
+<div class="flex text-primary">
+<span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined text-gray-400 dark:text-gray-600">star_half</span>
+</div>
+<p class="text-gray-700 dark:text-gray-300">"The app is easy to use and the alerts are very helpful. I've definitely noticed a reduction in my food waste."</p>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 text-center bg-primary/10 dark:bg-primary/20 rounded-xl">
+<h2 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">Start Saving Today</h2>
+<p class="mt-4 text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">Join thousands of users who are reducing food waste and saving money with FreshAlert.</p>
+<div class="mt-8">
+<button class="h-12 px-6 bg-primary text-white text-base font-bold rounded-lg tracking-wide hover:opacity-90 transition-opacity">
+<span class="truncate">Sign Up for Free</span>
+</button>
+</div>
+</section>
+</main>
+<footer class="border-t border-gray-200 dark:border-gray-800">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="flex flex-col md:flex-row items-center justify-between gap-6">
+<p class="text-sm text-gray-500 dark:text-gray-400">©️ 2024 FreshAlert. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-sm text-gray-500 dark:text-gray-400 hover:text-primary" href="#">Privacy Policy</a>
+<a class="text-sm text-gray-500 dark:text-gray-400 hover:text-primary" href="#">Terms of Service</a>
+<a class="text-sm text-gray-500 dark:text-gray-400 hover:text-primary" href="#">Contact Us</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>

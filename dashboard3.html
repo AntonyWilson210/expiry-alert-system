@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>FreshAlert Dashboard</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#119ad4",
+          "background-light": "#f6f7f8",
+          "background-dark": "#101d22",
+        },
+        fontFamily: {
+          "display": ["Manrope"]
+        },
+      },
+    },
+  }
+</script>
+<style>
+  .bar-chart-item {
+    transition: height 0.8s ease-in-out, background-color 0.3s ease;
+  }
+</style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col min-h-screen">
+
+<header class="bg-background-light dark:bg-background-dark sticky top-0 z-10 border-b border-background-light/50 dark:border-background-dark/50 shadow-sm">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+      <div class="flex items-center gap-3">
+        <h1 class="text-xl font-bold text-gray-800 dark:text-white">FreshAlert</h1>
+      </div>
+      <div class="flex items-center gap-4">
+        <button onclick="window.location.href='profile.html'" class="flex items-center gap-2 bg-primary/10 hover:bg-primary/20 text-primary px-3 py-1 rounded-full transition">
+          👤 <span class="text-sm font-semibold">Profile</span>
+        </button>
+        <button id="logoutTop" class="ml-2 bg-red-500 hover:bg-red-600 text-white px-3 py-1 rounded-full text-sm font-medium transition">Logout</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="flex-1">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <div class="flex flex-col gap-8">
+      <h2 class="text-3xl font-bold text-gray-900 dark:text-white">Dashboard</h2>
+
+      <!-- Stats -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white dark:bg-background-dark/50 rounded-lg p-6 shadow-sm border border-gray-200 dark:border-gray-700">
+          <p class="text-base font-medium text-gray-500 dark:text-gray-400">Items Expiring Soon</p>
+          <p id="expiringCount" class="text-3xl font-bold text-gray-900 dark:text-white mt-2">0</p>
+        </div>
+        <div class="bg-white dark:bg-background-dark/50 rounded-lg p-6 shadow-sm border border-gray-200 dark:border-gray-700">
+          <p class="text-base font-medium text-gray-500 dark:text-gray-400">Total Items Tracked</p>
+          <p id="totalCount" class="text-3xl font-bold text-gray-900 dark:text-white mt-2">0</p>
+        </div>
+        <div class="bg-white dark:bg-background-dark/50 rounded-lg p-6 shadow-sm border border-gray-200 dark:border-gray-700">
+          <p class="text-base font-medium text-gray-500 dark:text-gray-400">Items Expired</p>
+          <p id="expiredCount" class="text-3xl font-bold text-red-500 dark:text-red-400 mt-2">0</p>
+        </div>
+      </div>
+
+      <!-- Expiry Chart -->
+      <div class="bg-white dark:bg-background-dark/50 rounded-lg p-6 shadow-sm border border-gray-200 dark:border-gray-700">
+        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Expiry Urgency</h3>
+        <div id="urgencyBars" class="grid grid-cols-4 gap-4 items-end h-48"></div>
+      </div>
+
+      <!-- Recent Alerts -->
+      <div class="bg-white dark:bg-background-dark/50 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700">
+        <h3 class="text-xl font-bold text-gray-900 dark:text-white p-6">Recent Alerts</h3>
+        <ul id="itemsList" class="divide-y divide-gray-200 dark:divide-gray-700"></ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="fixed bottom-6 right-6">
+    <button onclick="window.location.href='scanner_ai.html'" class="bg-primary hover:bg-primary/90 text-white font-bold py-3 px-5 rounded-full shadow-lg flex items-center gap-2 transition-transform transform hover:scale-105">
+      ➕ Add Item
+    </button>
+  </div>
+</main>
+
+</div>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js";
+  import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-auth.js";
+  import { getFirestore, collection, query, where, onSnapshot } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyAZ4Tfqt7G1wtnG-g2OvIfRvDQS-e8-zB4",
+    authDomain: "fresh-alert-290f4.firebaseapp.com",
+    projectId: "fresh-alert-290f4",
+    storageBucket: "fresh-alert-290f4.appspot.com",
+    messagingSenderId: "363988929303",
+    appId: "1:363988929303:web:637a9889d3383d60854552",
+    measurementId: "G-7QXBRRFNYB"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+  const db = getFirestore(app);
+
+  // Logout handlers
+  document.getElementById('logoutTop').addEventListener('click', async () => { await signOut(auth); window.location.href = 'login2.html'; });
+
+  function getExpiryValue(item) {
+    return item.expiryDate ?? item.expiry ?? item.expiry_date ?? item.expirytime ?? item.added ?? null;
+  }
+
+  function parseFlexibleDate(value) {
+    if (!value) return null;
+    if (value instanceof Date) return isNaN(value.getTime()) ? null : value;
+    if (/^\d+$/.test(String(value))) {
+      const n = Number(value);
+      return new Date(n > 1e10 ? n : n * 1000);
+    }
+    const isoMatch = value.match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (isoMatch) {
+      const [y, m, d] = [Number(isoMatch[1]), Number(isoMatch[2]), Number(isoMatch[3])];
+      return new Date(y, m - 1, d);
+    }
+    const dmy = value.match(/^(\d{2})[-\/](\d{2})[-\/](\d{4})$/);
+    if (dmy) {
+      const [d, m, y] = [Number(dmy[1]), Number(dmy[2]), Number(dmy[3])];
+      return new Date(y, m - 1, d);
+    }
+    const fallback = new Date(value);
+    return isNaN(fallback.getTime()) ? null : new Date(fallback.getFullYear(), fallback.getMonth(), fallback.getDate());
+  }
+
+  function normalizeToMidnightLocal(dt) {
+    if (!dt) return null;
+    const d = new Date(dt.getFullYear(), dt.getMonth(), dt.getDate());
+    d.setHours(0, 0, 0, 0);
+    return d;
+  }
+
+  onAuthStateChanged(auth, (user) => {
+    if (!user) {
+      alert('Please login first!');
+      window.location.href = 'login2.html';
+      return;
+    }
+
+    // ✅ Load only this user's items from Firestore
+    const userItemsRef = collection(db, 'items', user.uid, 'items');
+    const unsubscribe = onSnapshot(userItemsRef, (snapshot) => {
+      const userItems = [];
+      snapshot.forEach(doc => userItems.push({ id: doc.id, ...doc.data() }));
+      console.log("User:", user.uid, "Items loaded:", userItems.length);
+      renderDashboard(userItems);
+    }, (err) => {
+      console.error('Firestore onSnapshot error', err);
+      document.getElementById('itemsList').innerHTML =
+        `<p class='text-center text-red-500 py-6'>Error loading items: ${err.message}</p>`;
+    });
+
+    window.addEventListener('beforeunload', () => unsubscribe());
+  });
+
+  function renderDashboard(items) {
+    const todayMid = normalizeToMidnightLocal(new Date());
+
+    const parsedItems = items.map(i => {
+      const rawExpiry = getExpiryValue(i);
+      const parsed = parseFlexibleDate(rawExpiry);
+      const localExpiry = parsed ? normalizeToMidnightLocal(parsed) : null;
+      const diffDays = localExpiry ? Math.floor((localExpiry - todayMid) / 86400000) : null;
+      return { ...i, localExpiry, diffDays };
+    });
+
+    const expiringSoon = parsedItems.filter(i => i.diffDays !== null && i.diffDays >= 0 && i.diffDays <= 3);
+    const expiredItems = parsedItems.filter(i => i.diffDays !== null && i.diffDays < 0);
+
+    document.getElementById('totalCount').textContent = parsedItems.length;
+    document.getElementById('expiringCount').textContent = expiringSoon.length;
+    document.getElementById('expiredCount').textContent = expiredItems.length;
+
+    parsedItems.sort((a, b) => {
+      const da = a.localExpiry || new Date(8640000000000000);
+      const db = b.localExpiry || new Date(8640000000000000);
+      return da - db;
+    });
+
+    const urgencyBars = document.getElementById('urgencyBars');
+    const timeRanges = [0, 1, 3, 7];
+    const labels = ['Today', 'Tomorrow', 'In 3 Days', 'In 7 Days'];
+    const colors = ['#ef4444', '#f97316', '#facc15', '#22c55e'];
+
+    const urgencyData = timeRanges.map(days =>
+      parsedItems.filter(i => i.diffDays !== null && i.diffDays <= days && i.diffDays >= 0).length
+    );
+
+    urgencyBars.innerHTML = urgencyData.map((val, i) => `
+      <div class="flex flex-col items-center gap-2 h-full">
+        <div class="w-full bg-primary/20 rounded-lg h-40 flex items-end justify-center">
+          <div class="bar-chart-item rounded-t-lg w-3/4" style="background-color:${colors[i]};height:${Math.max(val * 20,8)}px" title="${val} items"></div>
+        </div>
+        <p class="text-sm font-medium text-gray-500 mt-2">${labels[i]}</p>
+        <p class="text-xs text-gray-400">${val} items</p>
+      </div>
+    `).join('');
+
+    const itemsList = document.getElementById('itemsList');
+    if (parsedItems.length === 0) {
+      itemsList.innerHTML = `<p class="text-center text-gray-500 py-6">No items added yet</p>`;
+      return;
+    }
+
+    itemsList.innerHTML = parsedItems.map(i => {
+      const formattedExpiry = i.localExpiry ? i.localExpiry.toISOString().split('T')[0] : '-';
+      const statusText = i.diffDays === null
+        ? 'Unknown'
+        : (i.diffDays < 0
+            ? `Expired on ${formattedExpiry}`
+            : i.diffDays === 0
+              ? `Expires Today (${formattedExpiry})`
+              : `Expires in ${i.diffDays} day(s) (${formattedExpiry})`);
+      const statusClass = i.diffDays === null ? 'text-gray-500' : (i.diffDays < 0 ? 'text-red-500' : (i.diffDays <= 3 ? 'text-yellow-500' : 'text-green-600'));
+
+      return `
+        <li class="flex items-center gap-4 p-4 hover:bg-primary/10 dark:hover:bg-primary/20 cursor-pointer border-b border-gray-200">
+          <div class="flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 h-12 w-12">🥫</div>
+          <div class="flex-1">
+            <p class="font-medium text-gray-800 dark:text-white">${i.name}</p>
+            <p class="text-sm ${statusClass}">${statusText}</p>
+          </div>
+          <div class="text-sm text-gray-400">${formattedExpiry}</div>
+        </li>`;
+    }).join('');
+  }
+</script>
+</body>
+</html>

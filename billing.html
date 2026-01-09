@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Billing Counter | FreshAlert</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script async src="https://docs.opencv.org/4.7.0/opencv.js"></script>
+  <script src="https://unpkg.com/@zxing/library@0.19.1/umd/index.min.js"></script>
+  <style>
+    body { background:#f9fafb; font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif; }
+    .video-box { position:relative; max-width:900px; margin:20px auto; background:white; border-radius:12px; box-shadow:0 8px 25px rgba(0,0,0,0.1); overflow:hidden; }
+    video { width:100%; height:480px; object-fit:cover; background:#000; border-radius:10px; }
+    #overlay { position:absolute; top:0; left:0; right:0; bottom:0; pointer-events:none; }
+    .box { border:3px dashed #10b981; width:60%; height:40%; margin:auto; margin-top:8%; border-radius:10px; transition:0.2s; }
+    .box.flash-success { border:3px solid #22c55e; box-shadow:0 0 0 4px #bbf7d0; }
+    table { width:100%; margin-top:20px; border-collapse:collapse; }
+    th,td { border-bottom:1px solid #e5e7eb; padding:8px 10px; text-align:center; }
+    .expired { background:#fee2e2; color:#b91c1c; font-weight:bold; }
+  </style>
+</head>
+<body class="p-6">
+  <h1 class="text-3xl font-bold text-center text-sky-600 mb-4">🧾 Billing Counter</h1>
+
+  <div class="max-w-3xl mx-auto mb-6 p-4 bg-white rounded-lg shadow">
+    <h2 class="text-xl font-semibold mb-2">📧 Customer Email (optional)</h2>
+    <input id="customerEmail" type="email" placeholder="Enter customer email" class="border p-2 rounded w-full" />
+  </div>
+
+  <div class="max-w-3xl mx-auto mb-6 p-4 bg-white rounded-lg shadow">
+    <h2 class="text-xl font-semibold mb-3">➕ Manual Product Entry</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <input id="m_name" type="text" placeholder="Product Name (required)" class="border p-2 rounded w-full" />
+      <input id="m_price" type="number" placeholder="Price (required)" class="border p-2 rounded w-full" />
+      <input id="m_qty" type="number" placeholder="Quantity (optional)" class="border p-2 rounded w-full" />
+      <input id="m_barcode" type="text" placeholder="Barcode (optional)" class="border p-2 rounded w-full" />
+      <input id="m_expiry" type="date" placeholder="Expiry (optional)" class="border p-2 rounded w-full" />
+    </div>
+
+    <button id="addManual" class="mt-4 px-4 py-2 bg-green-600 text-white rounded">
+      Add Item
+    </button>
+  </div>
+
+  <div class="video-box">
+    <video id="preview" autoplay muted playsinline></video>
+    <div id="overlay"><div class="box"></div></div>
+  </div>
+
+  <div class="flex justify-center mt-4 gap-4">
+    <button id="restart" class="px-4 py-2 bg-sky-600 text-white rounded">🔄 Restart</button>
+    <button id="clear" class="px-4 py-2 bg-gray-300 rounded">🗑 Clear Bill</button>
+    <label><input type="checkbox" id="beepToggle" checked /> Beep</label>
+  </div>
+
+  <div class="text-center text-sm mt-2 text-gray-500" id="status">Camera ready — start scanning!</div>
+
+  <div class="mt-6 bg-white p-4 rounded-lg shadow max-w-5xl mx-auto">
+    <table id="billTable">
+      <thead>
+        <tr class="bg-gray-100 font-semibold">
+          <th>Product Name</th><th>Barcode</th><th>Expiry</th><th>Days Left</th><th>Price</th><th>Qty</th><th>Subtotal</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="flex justify-between mt-4 font-semibold text-lg">
+      <span id="totalItems">Total Items: 0</span>
+      <span id="totalAmount">Total Amount: ₹0.00</span>
+    </div>
+
+    <div class="flex justify-end mt-4">
+      <button id="generate" class="px-5 py-2 bg-green-600 text-white rounded">🧾 Generate &amp; Save</button>
+    </div>
+  </div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-app.js";
+    import { getFirestore, collection, getDocs, addDoc, doc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyAZ4Tfqt7G1wtnG-g2OvIfRvDQS-e8-zB4",
+      authDomain: "fresh-alert-290f4.firebaseapp.com",
+      projectId: "fresh-alert-290f4",
+      storageBucket: "fresh-alert-290f4.appspot.com",
+      messagingSenderId: "363988929303",
+      appId: "1:363988929303:web:637a9889d3383d60854552",
+      measurementId: "G-7QXBRRFNYB"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-auth.js";
+    const auth = getAuth(app);
+    let currentUID = null;
+
+    onAuthStateChanged(auth, (user) => {
+      if (user) {
+        currentUID = user.uid;
+        console.log("Logged in as:", currentUID);
+      } else {
+        alert("Not logged in! Redirecting...");
+        window.location.href = "login2.html";
+      }
+    });
+
+    const video = document.getElementById('preview');
+    const box = document.querySelector('.box');
+    const statusEl = document.getElementById('status');
+    const tbody = document.querySelector('#billTable tbody');
+    const totalItemsEl = document.getElementById('totalItems');
+    const totalAmountEl = document.getElementById('totalAmount');
+    const beepToggle = document.getElementById('beepToggle');
+
+    let beepSound = new Audio('https://actions.google.com/sounds/v1/alarms/beep_short.ogg');
+    let expiredSound = new Audio('https://actions.google.com/sounds/v1/alarms/beep_short.ogg');
+    expiredSound.volume = 0.6;
+    let currentStream = null, scanning = false, barcodeDetector, codeReader, lastCode = null;
+    let cvCanvas, cvCtx, opencvReady = false, bill = [];
+
+    function flashSuccess() {
+      box.classList.add('flash-success');
+      setTimeout(()=> box.classList.remove('flash-success'), 700);
+    }
+
+    function calcDaysLeft(expiry) {
+      if (!expiry) return 'N/A';
+      const exp = new Date(expiry);
+      if (isNaN(exp.getTime())) return 'N/A';
+      const diff = (exp - new Date())/(1000*60*60*24);
+      return diff < 0 ? 'Expired' : Math.ceil(diff);
+    }
+
+    async function loadLocalProducts() {
+      const res = await fetch("products.json");
+      if (!res.ok) throw new Error("Local file missing");
+      return await res.json();
+    }
+
+    async function fetchProduct(code) {
+      if (!currentUID) {
+        console.warn("User ID not ready yet.");
+        return null;
+      }
+
+      try {
+        const userItemsPath = collection(db, "items", currentUID, "items");
+        const snapshot = await getDocs(userItemsPath);
+
+        let product = null;
+        snapshot.forEach(doc => {
+          const data = doc.data();
+          if (String(data.barcode) === String(code)) product = data;
+        });
+
+        return product;
+      } catch (e) {
+        console.error("Firestore fetch failed:", e);
+        alert("Error fetching product data.");
+        return null;
+      }
+    }
+
+    async function handleScanResult(code) {
+      if (code === lastCode) return;
+      lastCode = code;
+      if (beepToggle.checked) beepSound.play();
+      flashSuccess();
+      statusEl.textContent = `Scanned: ${code}`;
+      const product = await fetchProduct(code);
+      if (!product) {
+        alert("❌ Product not found! Enter details manually.");
+
+        const name = prompt("Enter Product Name:");
+        if (!name) return;
+
+        const price = parseFloat(prompt("Enter Price:"));
+        if (isNaN(price)) return;
+
+        const qtyInput = prompt("Enter Quantity (optional):", "1");
+        const qty = qtyInput && !isNaN(qtyInput) ? Number(qtyInput) : 1;
+
+        const manualBarcode = prompt("Enter Barcode (optional):") || "N/A";
+        const manualExpiry = prompt("Enter Expiry Date (optional YYYY-MM-DD):") || null;
+
+        const manualDaysLeft = manualExpiry ? calcDaysLeft(manualExpiry) : "N/A";
+
+        const subtotal = price * qty;
+
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td>${name}</td>
+          <td>${manualBarcode}</td>
+          <td>${manualExpiry || 'N/A'}</td>
+          <td>${manualDaysLeft}</td>
+          <td>₹${price}</td>
+          <td>${qty}</td>
+          <td>₹${subtotal.toFixed(2)}</td>
+        `;
+        tbody.appendChild(tr);
+
+        bill.push({
+          name,
+          barcode: manualBarcode,
+          expiry: manualExpiry,
+          daysLeft: manualDaysLeft,
+          price,
+          qty,
+          subtotal
+        });
+
+        updateTotals();
+        return;
+      }
+
+      let expiry = null;
+
+      // If Firestore provides expiry directly:
+      if (product.expiry) {
+        expiry = product.expiry;
+      }
+
+      // If expiry is missing, try to compute using MFG + shelfLifeDays:
+      else if (product.mfg && product.shelfLifeDays) {
+        try {
+          const mfgDate = new Date(product.mfg);
+          if (!isNaN(mfgDate.getTime())) {
+            const expDate = new Date(mfgDate.getTime() + product.shelfLifeDays * 24 * 60 * 60 * 1000);
+            expiry = expDate.toISOString().split("T")[0];
+          }
+        } catch (e) {
+          console.warn("Failed to compute expiry from MFG + shelfLifeDays", e);
+        }
+      }
+      const daysLeft = calcDaysLeft(expiry);
+      const expired = (daysLeft === 'Expired' || Number(daysLeft) <= 0);
+      if (expired) {
+        expiredSound.play();
+        alert("⚠️ This product is expired! It will NOT be added.");
+        return;  // skip adding completely
+      }
+
+      const subtotal = product.price * 1;
+      bill.push({ ...product, qty: 1, subtotal, daysLeft });
+
+      const tr = document.createElement('tr');
+      if (expired) tr.classList.add('expired');
+      tr.innerHTML = `
+        <td>${product.name}</td>
+        <td>${code}</td>
+        <td>${expiry || 'N/A'}</td>
+        <td>${daysLeft}</td>
+        <td>₹${product.price}</td>
+        <td>1</td>
+        <td>₹${subtotal.toFixed(2)}</td>
+      `;
+      tbody.appendChild(tr);
+
+      if (expired && beepToggle.checked) beepSound.play();
+
+      updateTotals();
+    }
+
+    function updateTotals() {
+      const totalItems = bill.length;
+      const totalAmount = bill.reduce((sum, p)=> sum + p.subtotal, 0);
+      totalItemsEl.textContent = `Total Items: ${totalItems}`;
+      totalAmountEl.textContent = `Total Amount: ₹${totalAmount.toFixed(2)}`;
+    }
+
+    async function preprocessFrame(frame) {
+      if (!opencvReady) return frame;
+      try {
+        let src = cv.imread(frame);
+        let gray = new cv.Mat();
+        cv.cvtColor(src, gray, cv.COLOR_RGBA2GRAY);
+        let edges = new cv.Mat();
+        cv.Canny(gray, edges, 50, 150);
+        let result = new cv.Mat();
+        cv.cvtColor(edges, result, cv.COLOR_GRAY2RGBA);
+        src.delete(); gray.delete(); edges.delete();
+        return result;
+      } catch {
+        return frame;
+      }
+    }
+
+    async function scanFrame() {
+      if (!scanning) return;
+      cvCanvas.width = video.videoWidth;
+      cvCanvas.height = video.videoHeight;
+      cvCtx.drawImage(video, 0, 0, cvCanvas.width, cvCanvas.height);
+      const processedMat = await preprocessFrame(cvCanvas);
+      try {
+        const luminanceSource = new ZXing.HTMLCanvasElementLuminanceSource(cvCanvas);
+        const binaryBitmap = new ZXing.BinaryBitmap(new ZXing.HybridBinarizer(luminanceSource));
+        const result = codeReader.decode(binaryBitmap);
+        if (result && result.text) handleScanResult(result.text);
+      } catch {}
+      if (barcodeDetector) {
+        try {
+          const barcodes = await barcodeDetector.detect(video);
+          if (barcodes.length) handleScanResult(barcodes[0].rawValue);
+        } catch {}
+      }
+      requestAnimationFrame(scanFrame);
+    }
+
+    async function startCamera() {
+      const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment" }});
+      video.srcObject = stream;
+      currentStream = stream;
+      currentStream.getTracks()[0].applyConstraints({ focusMode: "continuous" });
+      await video.play();
+      codeReader = new ZXing.BrowserMultiFormatReader();
+      if ("BarcodeDetector" in window) barcodeDetector = new BarcodeDetector({ formats: ["ean_13", "code_128", "qr_code"] });
+      statusEl.textContent = "Camera ready — start scanning!";
+      scanning = true;
+      requestAnimationFrame(scanFrame);
+    }
+
+    function onOpenCvReady() {
+      opencvReady = true;
+      cvCanvas = document.createElement("canvas");
+      cvCtx = cvCanvas.getContext("2d");
+    }
+
+    document.getElementById('restart').onclick = ()=> { scanning = false; startCamera(); };
+    document.getElementById('clear').onclick = ()=> { bill = []; tbody.innerHTML=''; updateTotals(); };
+
+    window.addEventListener("load", ()=> {
+      if (typeof cv === "undefined") {
+        document.addEventListener("opencvready", onOpenCvReady);
+      } else onOpenCvReady();
+      startCamera();
+    });
+    // Manual Product Entry
+    document.getElementById("addManual").onclick = () => {
+      const name = document.getElementById("m_name").value.trim();
+      const price = parseFloat(document.getElementById("m_price").value);
+      const qty = Number(document.getElementById("m_qty").value) || 1;
+      const barcode = document.getElementById("m_barcode").value || "N/A";
+      const expiry = document.getElementById("m_expiry").value || null;
+
+      if (!name || isNaN(price)) {
+        alert("Name and Price are required!");
+        return;
+      }
+
+      const daysLeft = expiry ? calcDaysLeft(expiry) : "N/A";
+      const subtotal = price * qty;
+
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td>${name}</td>
+        <td>${barcode}</td>
+        <td>${expiry || 'N/A'}</td>
+        <td>${daysLeft}</td>
+        <td>₹${price}</td>
+        <td>${qty}</td>
+        <td>₹${subtotal.toFixed(2)}</td>
+      `;
+      tbody.appendChild(tr);
+
+      bill.push({
+        name,
+        barcode,
+        expiry,
+        daysLeft,
+        price,
+        qty,
+        subtotal
+      });
+
+      updateTotals();
+
+      document.getElementById("m_name").value = "";
+      document.getElementById("m_price").value = "";
+      document.getElementById("m_qty").value = "";
+      document.getElementById("m_barcode").value = "";
+      document.getElementById("m_expiry").value = "";
+    };
+
+    document.getElementById("generate").onclick = async () => {
+        // This now acts as Generate & Save (send email notification)
+        const email = document.getElementById("customerEmail").value.trim();
+
+        // First, save all bill items to Firestore under users/{currentUID}/customers/{email}/purchasedItems
+        if (!currentUID) {
+          alert('Not logged in. Please login and try again.');
+          return;
+        }
+
+        if (!email) {
+          alert('Bill generated (No customer email provided). Items saved locally only.');
+          return;
+        }
+
+        const customerPath = collection(db, 'users');
+        try {
+          // ensure customer doc exists (use email as id-safe key)
+          const customerDocRef = doc(db, 'users', currentUID, 'customers', email);
+          await setDoc(customerDocRef, { lastPurchaseAt: serverTimestamp() }, { merge: true });
+
+          // add purchased items
+          const purchasedCol = collection(db, 'users', currentUID, 'customers', email, 'purchasedItems');
+          for (const item of bill) {
+            await addDoc(purchasedCol, {
+              name: item.name || 'Unknown',
+              barcode: item.barcode || null,
+              expiry: item.expiry || null,
+              daysLeft: item.daysLeft || 'N/A',
+              price: item.price || 0,
+              qty: item.qty || 1,
+              subtotal: item.subtotal || 0,
+              sellerUid: currentUID,
+              soldAt: serverTimestamp()
+            });
+          }
+        } catch (e) {
+          console.error('Error saving purchase to Firestore:', e);
+          alert('Bill saved locally but failed to save purchase to Firestore.');
+          return;
+        }
+
+        // Prepare list of items expiring soon (<=3 days)
+        const expiringSoon = bill.filter(p => p.daysLeft !== 'N/A' && Number(p.daysLeft) <= 3);
+
+        // Call Cloud Function (SendGrid) after 2.5 seconds to send immediate notification
+        setTimeout(async () => {
+          try {
+            if (expiringSoon.length === 0) {
+              alert('Bill generated — no expiring items to notify.');
+              return;
+            }
+
+            const resp = await fetch('https://us-central1-fresh-alert-290f4.cloudfunctions.net/sendExpiryAlert', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ email, items: expiringSoon })
+            });
+
+            if (!resp.ok) throw new Error('Cloud function failed');
+
+            alert('Bill generated — customer notified about expiring items.');
+          } catch (err) {
+            console.error('Notification failed:', err);
+            alert('Bill generated, but notification failed.');
+          }
+        }, 2500);
+    };
+  </script>
+</body>
+</html>

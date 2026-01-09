@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshAlert - Sign Up</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 flex items-center justify-center min-h-screen font-sans">
+
+  <div class="bg-white p-8 rounded-2xl shadow-md w-full max-w-md">
+    <h2 class="text-2xl font-bold mb-6 text-center text-gray-800">Create Your Account</h2>
+
+    <form id="signupForm">
+      <label class="block mb-2 text-gray-700">Email</label>
+      <input type="email" id="email" class="w-full border rounded-lg p-2 mb-4" placeholder="you@example.com" required />
+
+      <label class="block mb-2 text-gray-700">Password</label>
+      <input type="password" id="password" class="w-full border rounded-lg p-2 mb-4" placeholder="Enter your password" required />
+
+      <label class="block mb-2 text-gray-700">Confirm Password</label>
+      <input type="password" id="confirmPassword" class="w-full border rounded-lg p-2 mb-6" placeholder="Re-enter your password" required />
+
+      <button id="signupButton" 
+        type="submit" 
+        class="w-full bg-blue-500 text-white py-2 rounded-lg hover:bg-blue-600 transition">
+        Sign Up
+      </button>
+    </form>
+
+    <p class="text-center mt-4 text-gray-600">
+      Already have an account?
+      <a href="login2.html" class="text-blue-500 font-semibold hover:underline">Login</a>
+    </p>
+  </div>
+
+  <!-- ✅ Firebase Setup for SDK v12.5.0 -->
+  <script type="module">
+    // Import the Firebase SDK modules
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js";
+    import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-analytics.js";
+    import { getAuth, createUserWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-auth.js";
+
+    // Your Firebase configuration (make sure everything matches Firebase Console)
+    const firebaseConfig = {
+      apiKey: "AIzaSyAZ4Tfqt7G1wtnG-g2OvIfRvDQS-e8-zB4",
+      authDomain: "fresh-alert-290f4.firebaseapp.com",
+      projectId: "fresh-alert-290f4",
+      storageBucket: "fresh-alert-290f4.appspot.com",
+      messagingSenderId: "363988929303",
+      appId: "1:363988929303:web:637a9889d3383d60854552",
+      measurementId: "G-7QXBRRFNYB"
+    };
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const analytics = getAnalytics(app);
+    const auth = getAuth(app);
+
+    // ✅ Handle Sign Up
+    document.getElementById("signupForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const email = document.getElementById("email").value.trim();
+      const password = document.getElementById("password").value.trim();
+      const confirmPassword = document.getElementById("confirmPassword").value.trim();
+
+      if (password !== confirmPassword) {
+        alert("Passwords do not match!");
+        return;
+      }
+
+      try {
+        await createUserWithEmailAndPassword(auth, email, password);
+        alert("Signup successful! Please log in.");
+        window.location.href = "login2.html";
+      } catch (error) {
+        alert("Signup failed: " + error.message);
+      }
+    });
+  </script>
+
+</body>

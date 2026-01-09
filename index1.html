@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshAlert | Smart Inventory System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+      min-height: 100vh;
+    }
+    .card {
+      background: white;
+      border-radius: 14px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center justify-center text-center p-8">
+
+  <!-- Header -->
+  <h1 class="text-4xl font-bold text-sky-600 mb-4">🌿 FreshAlert</h1>
+  <p class="text-gray-600 max-w-xl mb-10">
+    Smart system to manage your store — track expiry dates, scan new products, and handle billing automatically.
+  </p>
+
+  <!-- Buttons Section -->
+  <div class="grid md:grid-cols-3 gap-6 max-w-4xl w-full">
+    
+    <!-- Billing Counter -->
+    <div class="card p-6 flex flex-col items-center">
+      <img src="https://cdn-icons-png.flaticon.com/512/711/711284.png" alt="Billing" class="w-20 mb-4">
+      <h2 class="text-xl font-semibold mb-2">Billing Counter</h2>
+      <p class="text-gray-500 mb-4 text-sm">Scan items and generate bills with expiry validation.</p>
+      <a href="billing.html" class="bg-sky-600 text-white px-5 py-2 rounded-lg hover:bg-sky-700 transition">
+        Go to Billing
+      </a>
+    </div>
+
+    <!-- Track Products -->
+    <div class="card p-6 flex flex-col items-center">
+      <img src="https://cdn-icons-png.flaticon.com/512/4086/4086679.png" alt="Dashboard" class="w-20 mb-4">
+      <h2 class="text-xl font-semibold mb-2">Track Products</h2>
+      <p class="text-gray-500 mb-4 text-sm">View expiry, stock quantity, and product history in one place.</p>
+      <a href="dashboard3.html" class="bg-green-600 text-white px-5 py-2 rounded-lg hover:bg-green-700 transition">
+        View Dashboard
+      </a>
+    </div>
+
+    <!-- Add Product (Scanner AI) -->
+    <div class="card p-6 flex flex-col items-center">
+      <img src="https://cdn-icons-png.flaticon.com/512/3522/3522082.png" alt="Scanner" class="w-20 mb-4">
+      <h2 class="text-xl font-semibold mb-2">Add Product (AI Scanner)</h2>
+      <p class="text-gray-500 mb-4 text-sm">Scan or manually add products to update inventory.</p>
+      <a href="scanner_ai.html" class="bg-indigo-600 text-white px-5 py-2 rounded-lg hover:bg-indigo-700 transition">
+        Open Scanner
+      </a>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="mt-12 text-gray-400 text-sm">
+    © 2025 FreshAlert | Made with 💙 to reduce food waste
+  </footer>
+
+</body>
+</html>

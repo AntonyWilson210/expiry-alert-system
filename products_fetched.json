@@ -1,0 +1,1802 @@
+[
+  {
+    "barcode": "8902080000227",
+    "name": "Sting Energy",
+    "brand": "Sting",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901058000290",
+    "name": "maggi",
+    "brand": "Nestle",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491100519",
+    "name": "Kurkure",
+    "brand": "Kurkure",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491361026",
+    "name": "Masala Munch",
+    "brand": "Kurkure",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901030921667",
+    "name": "kissan",
+    "brand": "Kissan",
+    "category": "condiments",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "7622201756697",
+    "name": "Oreo",
+    "brand": "Cadbury",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901030902932",
+    "name": "tomato ketchup",
+    "brand": "kissan",
+    "category": "condiments",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764092305",
+    "name": "Maaza Original 1.2ltr",
+    "brand": "HINDUSTAN COCA-COLA BEVERAGES PVT LTD.",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063139374",
+    "name": "BOURBON",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901030897542",
+    "name": "kissan fresh tomato",
+    "brand": "Kissan",
+    "category": "condiments",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901030921797",
+    "name": "kissan fresh tomato",
+    "brand": "Kissan",
+    "category": "condiments",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764012273",
+    "name": "Coca Cola Coke Brand 750ml",
+    "brand": "Coca-Cola",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901719125478",
+    "name": "Parle-G gold 75g",
+    "brand": "Parle",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901262200196",
+    "name": "Amul Masti Spiced Buttermilk 200ml",
+    "brand": "Amul",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901719128462",
+    "name": "Parle-G",
+    "brand": "Parle",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764032271",
+    "name": "Sprite 750ml",
+    "brand": "coca cola",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764032912",
+    "name": "Sprite",
+    "brand": "sprite",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901262010016",
+    "name": "Amul Pasteurized Butter",
+    "brand": "Amul",
+    "category": "dairies",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8904043901015",
+    "name": "Tata Salt",
+    "brand": "Tata",
+    "category": "condiments",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901453000024",
+    "name": "Rooh Afza",
+    "brand": "hamdard",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "3948764012273",
+    "name": "Coca cola Soft Drink 750ml",
+    "brand": "Coca cola",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "7622202398698",
+    "name": "Cadbury Dairy Milk",
+    "brand": "Cadbury",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764042270",
+    "name": "Thumbs Up 750ml",
+    "brand": "Coca Cola Company",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764092206",
+    "name": "Maaza Original 600ml",
+    "brand": "Maaza",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764082405",
+    "name": "Kinley Mineral Water 1ltr",
+    "brand": "Kinley",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491101813",
+    "name": "Lays 20rs",
+    "brand": "PepsiCo",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901595862962",
+    "name": "Ching's Schezwan Chutney",
+    "brand": "Ching's",
+    "category": "schezean-chutney",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764042911",
+    "name": "Thums up",
+    "brand": "Thums up",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901058000269",
+    "name": "Maggi",
+    "brand": "Maggi",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8906017290040",
+    "name": "Bisleri 1ltr MADE IN INDIA",
+    "brand": "Bisleri",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491101837",
+    "name": "Lays Classics Salted 20rs",
+    "brand": "Lay's",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764042300",
+    "name": "Thums Up  (Coca-Cola)",
+    "brand": "Coca-Cola",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063162426",
+    "name": "Marie gold",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "3948764042270",
+    "name": "Thumbs Up 750ml pet",
+    "brand": "Thumps up",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764012914",
+    "name": "Coca-Cola",
+    "brand": "The Coca-Cola Company",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901233030548",
+    "name": "Cadbury Dairy Milk",
+    "brand": "Mondelez",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764032707",
+    "name": "Sprite",
+    "brand": "Coca Cola",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063029255",
+    "name": "Jimjam 57g (57)",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8904272600291",
+    "name": "Storia 100% Tender Coconut Water 1L",
+    "brand": "Storia Foods & Beverages",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491502030",
+    "name": "Lay's American Style Cream & Onion Flavour",
+    "brand": "Lay's",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764032905",
+    "name": "Sprite",
+    "brand": "Sprite",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491103800",
+    "name": "Oats",
+    "brand": "Quaker",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901262010320",
+    "name": "Amul Butter",
+    "brand": "AMUL",
+    "category": "dairies",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764175091",
+    "name": "Fruit drink",
+    "brand": "Maaza",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8902080364589",
+    "name": "Mountain Dew",
+    "brand": "PepsiCo",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491101844",
+    "name": "Lay's Potato Chips",
+    "brand": "Lay's",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063142015",
+    "name": "Nutri Choice",
+    "brand": "Britannia Digestive",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764061257",
+    "name": "Diet Coke Can 250ml",
+    "brand": "Coke",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "3948764042911",
+    "name": "thums up",
+    "brand": "thumsup",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "3948764032912",
+    "name": "Sprite",
+    "brand": "Sprite",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491367219",
+    "name": "kurkure",
+    "brand": "kurkure",
+    "category": "kurkure",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "3948764032271",
+    "name": "Sprite",
+    "brand": "Coca Cola",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491366052",
+    "name": "Puffcorn",
+    "brand": "Unknown",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901030831690",
+    "name": "kissan mixed fruit jam",
+    "brand": "kissan",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8906069403412",
+    "name": "Chef's Special Tomato Ketchup",
+    "brand": "VEEBA",
+    "category": "condiments",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063017627",
+    "name": "Brit 50-50 maska chaska 40g (20)",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901030824227",
+    "name": "Boost",
+    "brand": "Unilever",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491503051",
+    "name": "West Indies' Hot 'n' Sweet Chilli",
+    "brand": "Frito-lay",
+    "category": "chips-and-fries",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764362804",
+    "name": "Pulpy Orange",
+    "brand": "Minute Maid",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901058005608",
+    "name": "Maggi",
+    "brand": "Maggi",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491503037",
+    "name": "American Style Cream & Onion 10rs",
+    "brand": "Lay's",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "7622201756741",
+    "name": "Sandwich Biscuit",
+    "brand": "Oreo",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901207040337",
+    "name": "Chyawanprash Awaleha",
+    "brand": "Dabur",
+    "category": "immunity",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "3948764012914",
+    "name": "Cocacola zero",
+    "brand": "Cocacola",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901058000306",
+    "name": "Maggi noodles masala",
+    "brand": "Nestle",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764042904",
+    "name": "Thumsup",
+    "brand": "Coca-Cola",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491103794",
+    "name": "Quaker oats",
+    "brand": "Quaker",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901030831706",
+    "name": "Mixed fruit Jam",
+    "brand": "Kissan",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491503020",
+    "name": "masala",
+    "brand": "Lay's",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491365703",
+    "name": "Puffcorn",
+    "brand": "Kurkure",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901262200189",
+    "name": "Amul Lassi 200ml",
+    "brand": "Amul",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8908013982646",
+    "name": "Lahori Zeera",
+    "brand": "Lahori Zeera",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8904258701707",
+    "name": "Coconut Water",
+    "brand": "RAW Pressery",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8902080104581",
+    "name": "Pepsi",
+    "brand": "Pepsi Cola",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901719105913",
+    "name": "parle hide & seek 120g",
+    "brand": "PARLE",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901719117183",
+    "name": "Hide & Seek",
+    "brand": "Parle",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901030922787",
+    "name": "Mixed Fruit Jam",
+    "brand": "Kissan",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901262150088",
+    "name": "Amul Taaza 200ml",
+    "brand": "Amul",
+    "category": "dairies",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764032301",
+    "name": "Sprite",
+    "brand": "Unknown",
+    "category": "misc",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901058903164",
+    "name": "KitKat",
+    "brand": "nestle",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "3948764061257",
+    "name": "Diet coke",
+    "brand": "Coca-Cola",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764052910",
+    "name": "Limca",
+    "brand": "Pepsi",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901725015275",
+    "name": "Dark Fantasy",
+    "brand": "ITC sanfeast",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8902080504060",
+    "name": "Packaged Drinking Water",
+    "brand": "Aquafina",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764052279",
+    "name": "Limca lime lemon drink 750ml",
+    "brand": "Coca-Cola",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901512144805",
+    "name": "Peanut butter",
+    "brand": "Sundrop",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901262070546",
+    "name": "Chocominis",
+    "brand": "Amul",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063019027",
+    "name": "Little Hearts Classic",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063092617",
+    "name": "Good Day Butter Cookies",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901207005527",
+    "name": "Honey Squeezy",
+    "brand": "Dabur",
+    "category": "breakfasts",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491000789",
+    "name": "Lays India's magic masala",
+    "brand": "Lays",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901719120800",
+    "name": "Parle-G 250",
+    "brand": "Parle",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "7622201710606",
+    "name": "5 star chocolate",
+    "brand": "5star",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8908010900056",
+    "name": "Peanut butter",
+    "brand": "Pistols",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901808000785",
+    "name": "WeikField Coco powder",
+    "brand": "WeikField",
+    "category": "cocoa-and-its-products",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901058007169",
+    "name": "Nescafe Classic Instant coffee",
+    "brand": "Nescafé",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901725015879",
+    "name": "Dark Fantasy Choco Fills",
+    "brand": "Sunfeast",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901123001214",
+    "name": "Lotte Choco Pie",
+    "brand": "Lotte",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901262260121",
+    "name": "Amul Toned Milk",
+    "brand": "Amul taaza",
+    "category": "dairies",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901725118938",
+    "name": "Tedhe Medhe - Bingo",
+    "brand": "Unknown",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901262010023",
+    "name": "Amul pasteurised butter",
+    "brand": "Amul",
+    "category": "dairies",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8902579001360",
+    "name": "Frooti mango drink",
+    "brand": "frooti mango drink",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8902346012353",
+    "name": "Electral",
+    "brand": "FDC LIMITED",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901725118914",
+    "name": "Tedhe Medhe",
+    "brand": "Bingo",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063162549",
+    "name": "Marie gold",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063155459",
+    "name": "Tiger Krunch ChocoChips",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063092747",
+    "name": "Good day Rs, 5/-",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901207019234",
+    "name": "Hajmola",
+    "brand": "Dabur",
+    "category": "ayurvedic",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "89009758",
+    "name": "NESCAFE classic",
+    "brand": "Nescafe",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8902080364053",
+    "name": "Mountain Dew",
+    "brand": "Pepsico",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901262260107",
+    "name": "Amul Gold Milky Milk",
+    "brand": "Amul",
+    "category": "dairies",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764072277",
+    "name": "Kinley Soda 750ml",
+    "brand": "kinley",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8906007280969",
+    "name": "Premium kachi ghani pure mustard oil",
+    "brand": "Fortune",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8906017290033",
+    "name": "Bisleri",
+    "brand": "BISLERI",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901207036989",
+    "name": "Chyawanprash",
+    "brand": "Dabur",
+    "category": "sweeteners",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764012303",
+    "name": "Coca-Cola",
+    "brand": "Coke",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8902579203016",
+    "name": "Ssaf Ssat",
+    "brand": "Bailey",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8902579103057",
+    "name": "Frooti",
+    "brand": "Parle",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901512881205",
+    "name": "Sundrop Peanut Butter Regular",
+    "brand": "Sundrop",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063162327",
+    "name": "Br Marie gold 10",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8904004403725",
+    "name": "Moong Dal",
+    "brand": "Haldiram's",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491100533",
+    "name": "Chilli Chatka 20rs",
+    "brand": "Kurkure",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063142305",
+    "name": "Nutri Choice",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8902080404094",
+    "name": "Mango Slice",
+    "brand": "PepsiCo",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063012530",
+    "name": "Milk Bikis",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901725013684",
+    "name": "Madangle Achari Masti",
+    "brand": "ITC",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901058000252",
+    "name": "8901058000252",
+    "brand": "Maggi",
+    "category": "food",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901030902352",
+    "name": "knorr Tomato chatpata",
+    "brand": "Knorr",
+    "category": "non-veg",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901725007102",
+    "name": "Bingo",
+    "brand": "Itc",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901058000276",
+    "name": "Maggi 2 Mins Noodles 30 MRP",
+    "brand": "Maggi",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901058005233",
+    "name": "Kitkat mini chocolate coated wafer",
+    "brand": "KitKat",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "7622202237942",
+    "name": "Cadbury dairy milk",
+    "brand": "Cadbury",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "0941458000290",
+    "name": "2-minute Noodles",
+    "brand": "Maggi",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "9300633929169",
+    "name": "Chunk Light Tuna",
+    "brand": "Woolworths",
+    "category": "seafood",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8902080104055",
+    "name": "Pepsi Drink 750ml",
+    "brand": "The Coca-Cola Company",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901071211307",
+    "name": "Hershey's syrup",
+    "brand": "Hershey's",
+    "category": "syrups",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8886467122392",
+    "name": "PRINGLES ( ORIGINAL )",
+    "brand": "Kellogg India Pvt. Ltd",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8904004403732",
+    "name": "Haldiram moong dal",
+    "brand": "Haldiram",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063093522",
+    "name": "Good Day - Cashew Cookies",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8906004561818",
+    "name": "RINGS",
+    "brand": "Unknown",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764022913",
+    "name": "Fanta",
+    "brand": "St-Hubert",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "3948764012303",
+    "name": "Coca cola 1ltr",
+    "brand": "Unknown",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "89006610",
+    "name": "Orbit Chewing Gum",
+    "brand": "Wrigley's",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901491435109",
+    "name": "Potato chips (Spicy Treat flavour)20rs",
+    "brand": "Uncle Chipps",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901207025372",
+    "name": "Dabur Honey",
+    "brand": "Dabur",
+    "category": "breakfasts",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8904004400250",
+    "name": "Haldiram's Soya Sticks",
+    "brand": "Haldiram's",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063029279",
+    "name": "Jimjam",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8886467122415",
+    "name": "Pringles",
+    "brand": "Pringles",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901207006241",
+    "name": "Dabur Chyawanprash",
+    "brand": "Dabur",
+    "category": "sweeteners",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8902579002039",
+    "name": "appy fizz",
+    "brand": "parle agro appy fizz",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901262151696",
+    "name": "Amul Lassi 250 ml",
+    "brand": "Amul",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8904083300021",
+    "name": "Paneer",
+    "brand": "Milky Mist",
+    "category": "dairies",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "3948764052910",
+    "name": "Limca",
+    "brand": "Unknown",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901725118921",
+    "name": "tedha medha",
+    "brand": "bingo",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "19010588",
+    "name": "Chicken noodles",
+    "brand": "Maggi",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "90162602",
+    "name": "Redbull",
+    "brand": "Red Bull",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063139213",
+    "name": "Brit bourbon 150g (sys)",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901088000345",
+    "name": "Coconut oil",
+    "brand": "Parachute",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901207025365",
+    "name": "Honey",
+    "brand": "Dabur",
+    "category": "breakfasts",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764092152",
+    "name": "Maaza Original 1.75ltr",
+    "brand": "HINDUSTAN COCO-COLA BEVERAGES PVT.LTD",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901262151863",
+    "name": "Amul Fresh Cream",
+    "brand": "Amul",
+    "category": "dairies",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901512144706",
+    "name": "Peanut Butter Regular Creamy",
+    "brand": "Sundrop",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901030779282",
+    "name": "Green tea honey lemon 25 Tea Bags",
+    "brand": "Lipton",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063019188",
+    "name": "Little Hearts",
+    "brand": "Brotannica",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901207062865",
+    "name": "Hajmola",
+    "brand": "Dabur",
+    "category": "laxative",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901030818660",
+    "name": "Boost",
+    "brand": "Hindustan Unilever Limited",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901058001846",
+    "name": "Kitkat",
+    "brand": "Nestlé",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8908005144366",
+    "name": "Breakfast Protein Bar Apricot Fig",
+    "brand": "Yoga Bar",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8906007280242",
+    "name": "refined sunflower oil",
+    "brand": "fortune",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "3948764175091",
+    "name": "maaza",
+    "brand": "Tetra Pak",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901058895780",
+    "name": "Hot & sweet tomato chili sauce",
+    "brand": "Maggi",
+    "category": "condiments",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901030898457",
+    "name": "jasmine",
+    "brand": "Jasmine",
+    "category": "misc",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901030898105",
+    "name": "Hellman's Real Mayonnaise",
+    "brand": "Hellman's",
+    "category": "condiments",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901058851298",
+    "name": "Maggi 2-minutes Noodles",
+    "brand": "Nestlé",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8902080364343",
+    "name": "Mountain dew 2ltr",
+    "brand": "mountaindew",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "0020357122682",
+    "name": "Milk",
+    "brand": "Mestla",
+    "category": "dairies",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "89002940",
+    "name": "Coconut oil",
+    "brand": "Parachute",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901088055772",
+    "name": "Saftoa 0ats",
+    "brand": "Saffola",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8902080001286",
+    "name": "Pepsi black",
+    "brand": "Pepsi",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8996001312506",
+    "name": "Malkist Cheese Flavoured Crunchy Layered Cracker Biscuits",
+    "brand": "Mayora",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901030807176",
+    "name": "Classic Malt",
+    "brand": "Horlicks",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8904004400779",
+    "name": "Haldiram's Aloo Bhujia",
+    "brand": "Haldiram's",
+    "category": "sev",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8906010500016",
+    "name": "Simply Salted Potato Wafers",
+    "brand": "Balaji",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901192205100",
+    "name": "catch chat masala",
+    "brand": "Catch",
+    "category": "condiments",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764011252",
+    "name": "Coca cola Original Taste 300ml can",
+    "brand": "Coca-Cola",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901595862818",
+    "name": "Dark Soy sauce",
+    "brand": "Ching secret",
+    "category": "condiments",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8908005144649",
+    "name": "Muesli+ (Fruits + Nuts & Seeds)",
+    "brand": "Yoga Bar",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901764111259",
+    "name": "Coca cola zero sugar 300ml",
+    "brand": "Coca-Cola",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8886467122446",
+    "name": "Pringles - South African Style Periperi Flavour",
+    "brand": "Pringles",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901595873258",
+    "name": "Ginger Garlic Paste",
+    "brand": "Smith and Jones",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "3948764092206",
+    "name": "Maaza",
+    "brand": "Unknown",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8908005144632",
+    "name": "Muesli dark chocolate cranberry",
+    "brand": "Yoga bar",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8903754000062",
+    "name": "copper plus",
+    "brand": "Tata",
+    "category": "beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901499010452",
+    "name": "Kellogg's muesli crunchy fruit",
+    "brand": "Kellogg's",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063028227",
+    "name": "Britannia nice time (8)",
+    "brand": "Britannia",
+    "category": "buscuit",
+    "price": 45,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063017634",
+    "name": "Britannia 5050",
+    "brand": "Unknown",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901512540805",
+    "name": "Popcorn",
+    "brand": "Unknown",
+    "category": "plant-based-foods-and-beverages",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901063026162",
+    "name": "BRITANNIA nutri SUGAR, FREE",
+    "brand": "Britannia",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901719121432",
+    "name": "Monaco Classic Biscuits",
+    "brand": "Parle",
+    "category": "snacks",
+    "price": 25,
+    "expiryDays": 90,
+    "mfg_date": ""
+  },
+  {
+    "barcode": "8901207037795",
+    "name": "activ 100% Coconut water",
+    "brand": "Real",
+    "category": "beverages-and-beverages-preparations",
+    "price": 40,
+    "expiryDays": 180,
+    "mfg_date": ""
+  }
+]

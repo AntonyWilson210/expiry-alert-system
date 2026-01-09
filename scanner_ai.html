@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Scanner AI — Option B (Enhanced)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background:#f8fafc; font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif; }
+    .card { max-width:1100px; margin:28px auto; background:white; border-radius:14px; box-shadow:0 10px 30px rgba(0,0,0,0.08); padding:22px; }
+    video { width:100%; height:520px; object-fit:cover; border-radius:10px; background:#000; transform: rotate(0deg); }
+    #overlay { position:absolute; top:0; left:0; right:0; bottom:0; pointer-events:none; }
+    .box { border:3px dashed #f59e0b; width:62%; height:36%; margin: auto; margin-top:6.5%; border-radius:10px; transition: border-color 0.2s, box-shadow 0.2s; }
+    .box.flash-success {
+      border:3px solid #22c55e !important;
+      box-shadow: 0 0 0 4px #bbf7d0;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    #debug { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace; font-size:12px; }
+    .small { font-size:12px; color:#374151; }
+    .muted { color:#6b7280; }
+    .btn { padding:8px 12px; border-radius:8px; }
+    #recent-items { max-height:260px; overflow:auto; }
+    .floating-controls { display:flex; gap:12px; align-items:center; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1 class="text-2xl font-bold text-sky-600 mb-4 text-center">📦 Scanner / Add Item</h1>
+    <div class="relative">
+      <video id="preview" autoplay muted playsinline></video>
+      <div id="overlay"><div class="box"></div></div>
+    </div>
+
+    <div class="mt-4 flex justify-between items-center">
+      <div class="floating-controls">
+        <button id="restart" class="btn bg-sky-600 text-white">🔄 Restart</button>
+        <button id="manual" class="btn bg-gray-100">✏️ Manual</button>
+        <label class="inline-flex items-center gap-2"><input id="beepToggle" type="checkbox" checked /> Beep</label>
+        <button id="torch" class="btn bg-gray-100">🔦 Toggle Torch</button>
+        <button id="calibrate" class="btn bg-gray-100">🛠 Calibrate (auto)</button>
+      </div>
+      <div class="small muted" id="status">Initializing...</div>
+    </div>
+
+    <div class="mt-6 grid grid-cols-2 gap-6">
+      <div>
+        <h3 class="font-semibold">Recent items</h3>
+        <ul id="recent-items" class="mt-3 border rounded p-3 bg-gray-50"></ul>
+      </div>
+      <div>
+        <h3 class="font-semibold">Debug / Console</h3>
+        <pre id="debug" class="mt-3 bg-black text-white p-3 rounded" style="max-height:300px; overflow:auto;">console ready...</pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- Manual Modal -->
+  <div id="manualModal" style="display:none;position:fixed;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,0.45);z-index:60;">
+    <div style="width:420px;margin:8% auto;background:white;padding:18px;border-radius:10px;">
+      <h3 style="font-weight:700;margin-bottom:8px;">Manual product add (optional)</h3>
+      <form id="manualForm">
+        <label class="small">Product name*</label><br/>
+        <input id="m_name" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-bottom:8px;" />
+        <label class="small">Barcode (optional)</label><br/>
+        <input id="m_barcode" style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-bottom:8px;" />
+        <label class="small">Expiry date (optional)</label><br/>
+        <input id="m_expiry" type="date" style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-bottom:8px;" />
+        <label class="small">Price (₹)</label><br/>
+        <input id="m_price" type="number" min="0" step="0.01" value="0" style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-bottom:8px;" />
+        <label class="small">Quantity</label><br/>
+        <input id="m_qty" type="number" value="1" min="1" style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-bottom:8px;" />
+        <div style="display:flex; justify-content:end; gap:8px;">
+  <button id="cancelManual" type="button" class="btn bg-gray-200">Cancel</button>
+  <button type="submit" class="btn bg-sky-600 text-white">Save</button>
+</div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Libraries: OpenCV, ZXing -->
+  <!-- OpenCV.js (asm/wasm build) -->
+  <script async src="https://docs.opencv.org/4.7.0/opencv.js"></script>
+  <!-- ZXing browser (multi-format) -->
+  <script src="https://unpkg.com/@zxing/library@0.19.1/umd/index.min.js"></script>
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-app.js";
+    import { getFirestore, collection, addDoc, query, orderBy, limit, onSnapshot, doc, updateDoc, deleteDoc, getDocs, serverTimestamp } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore.js";
+    import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-auth.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyAZ4Tfqt7G1wtnG-g2OvIfRvDQS-e8-zB4",
+      authDomain: "fresh-alert-290f4.firebaseapp.com",
+      projectId: "fresh-alert-290f4",
+      storageBucket: "fresh-alert-290f4.appspot.com",
+      messagingSenderId: "363988929303",
+      appId: "1:363988929303:web:637a9889d3383d60854552",
+      measurementId: "G-7QXBRRFNYB"
+    };
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+    const auth = getAuth(app);
+    let currentUser = null;
+
+    const debug = document.getElementById('debug');
+    const statusEl = document.getElementById('status');
+    const video = document.getElementById('preview');
+    const overlayBox = document.querySelector('.box');
+    const beepToggle = document.getElementById('beepToggle');
+    const torchBtn = document.getElementById('torch');
+    const calibrateBtn = document.getElementById('calibrate');
+    const restartBtn = document.getElementById('restart');
+    const manualBtn = document.getElementById('manual');
+    const manualModal = document.getElementById('manualModal');
+    const manualForm = document.getElementById('manualForm');
+    const cancelManualBtn = document.getElementById('cancelManual');
+    const recentItemsList = document.getElementById('recent-items');
+
+    let beepSound, confirmSound;
+    let beepEnabled = true;
+    let currentStream = null;
+    let currentTrack = null;
+    let torchOn = false;
+    let barcodeDetector = null;
+    let codeReader = null;
+    let scanning = false;
+    let lastScannedCode = null;
+    let flashTimeout = null;
+    let opencvReady = false;
+    let cvCanvas, cvCtx;
+    let fusionAlpha = 0.5; // fusion weight for AI edge and contrast
+
+    // Initialize sounds
+    function initSounds() {
+      beepSound = new Audio('https://actions.google.com/sounds/v1/alarms/beep_short.ogg');
+      confirmSound = new Audio('https://actions.google.com/sounds/v1/cartoon/clang_and_wobble.ogg');
+    }
+
+    function log(...args){
+      debug.textContent += '[' + (new Date()).toLocaleTimeString() + '] ' + args.join(' ') + '\n';
+      debug.scrollTop = debug.scrollHeight;
+      console.log(...args);
+    }
+
+    function flashSuccess() {
+      overlayBox.classList.add('flash-success');
+      if (flashTimeout) clearTimeout(flashTimeout);
+      flashTimeout = setTimeout(() => {
+        overlayBox.classList.remove('flash-success');
+      }, 700);
+    }
+
+    // Preprocessing: multi-pass OpenCV with AI edge + contrast fusion
+    async function preprocessFrame(frame) {
+      if (!opencvReady) return frame;
+      try {
+        let src = cv.imread(frame);
+        let gray = new cv.Mat();
+        cv.cvtColor(src, gray, cv.COLOR_RGBA2GRAY);
+
+        // Edge detection (Canny)
+        let edges = new cv.Mat();
+        cv.Canny(gray, edges, 50, 150);
+
+        // Contrast enhancement (CLAHE)
+        let clahe = new cv.CLAHE(2.0, new cv.Size(8,8));
+        let contrast = new cv.Mat();
+        clahe.apply(gray, contrast);
+
+        // AI Edge fusion simulation: blend edges and contrast
+        let fused = new cv.Mat();
+        cv.addWeighted(edges, fusionAlpha, contrast, 1 - fusionAlpha, 0, fused);
+
+        // Convert back to RGBA for ZXing
+        let rgba = new cv.Mat();
+        cv.cvtColor(fused, rgba, cv.COLOR_GRAY2RGBA);
+
+        src.delete(); gray.delete(); edges.delete(); contrast.delete(); fused.delete();
+
+        return rgba;
+      } catch (e) {
+        log("OpenCV preprocessing error:", e);
+        return frame;
+      }
+    }
+
+    // Scan frame with ZXing and native BarcodeDetector
+    async function scanFrame() {
+      if (!scanning) return;
+      if (!video.videoWidth || !video.videoHeight) {
+        requestAnimationFrame(scanFrame);
+        return;
+      }
+
+      // Draw video frame to canvas for processing
+      cvCanvas.width = video.videoWidth;
+      cvCanvas.height = video.videoHeight;
+      cvCtx.drawImage(video, 0, 0, cvCanvas.width, cvCanvas.height);
+
+      // Preprocess frame with OpenCV
+      let src = cv.imread(cvCanvas);
+      let processedMat = await preprocessFrame(cvCanvas);
+      if (!processedMat) {
+        processedMat = src;
+      }
+
+      // Convert processedMat to ImageData for ZXing
+      let imgData = new ImageData(new Uint8ClampedArray(processedMat.data), processedMat.cols, processedMat.rows);
+
+      // ZXing decoding
+      try {
+        const luminanceSource = new ZXing.HTMLCanvasElementLuminanceSource(cvCanvas);
+        const binaryBitmap = new ZXing.BinaryBitmap(new ZXing.HybridBinarizer(luminanceSource));
+        const result = codeReader.decode(binaryBitmap);
+        if (result && result.text && result.text !== lastScannedCode) {
+          handleScanResult(result.text);
+        }
+      } catch (e) {
+        // ZXing no result
+      }
+
+      // Native BarcodeDetector fallback
+      if (barcodeDetector) {
+        try {
+          const barcodes = await barcodeDetector.detect(video);
+          if (barcodes.length) {
+            for (const barcode of barcodes) {
+              if (barcode.rawValue && barcode.rawValue !== lastScannedCode) {
+                handleScanResult(barcode.rawValue);
+                break;
+              }
+            }
+          }
+        } catch (e) {
+          // ignore detection errors
+        }
+      }
+
+      processedMat.delete();
+      src.delete();
+
+      requestAnimationFrame(scanFrame);
+    }
+
+    // Handle a successful scan
+    async function handleScanResult(code) {
+      lastScannedCode = code;
+      log("Scanned code:", code);
+      flashSuccess();
+      if (beepEnabled) {
+        beepSound.play();
+      }
+      statusEl.textContent = `Scanned: ${code}`;
+
+      // Check Firestore "products" collection for this barcode
+      try {
+        const productsCol = collection(db, "products");
+        const q = query(productsCol);
+        const productsSnap = await getDocs(q);
+        let foundProduct = null, foundId = null;
+        productsSnap.forEach(docSnap => {
+          const prod = docSnap.data();
+          // Match barcode string or number
+          if (prod.barcode && String(prod.barcode) === String(code)) {
+            foundProduct = prod;
+            foundId = docSnap.id;
+          }
+        });
+        if (foundProduct) {
+          // Show modal with product info, expiryDays, quantity
+          await showProductEntryModal({
+            mode: "existing",
+            barcode: code,
+            product: foundProduct,
+            productId: foundId
+          });
+        } else {
+          // Show modal to enter product info
+          await showProductEntryModal({
+            mode: "new",
+            barcode: code
+          });
+        }
+      } catch (e) {
+        log("Error looking up product:", e);
+        alert("Error looking up product: " + e.message);
+      }
+      loadRecentItems();
+    }
+
+    // Save scanned item to Firestore
+    async function saveScannedItem(code) {
+      try {
+        if (!currentUser) throw new Error("User not authenticated");
+        const now = new Date();
+        const data = {
+          barcode: code,
+          name: "Unknown product",
+          added: now.toISOString(),
+          expiry: null,
+          qty: 1,
+          scannedAt: now.getTime()
+        };
+        await addDoc(collection(db, "items", currentUser.uid, "items"), data);
+        if (beepEnabled) {
+          confirmSound.play();
+        }
+        log("Item saved to Firestore:", code);
+      } catch (e) {
+        log("Error saving item:", e);
+      }
+    }
+
+    // Save manual item from form
+    async function saveManualItem(e) {
+      e.preventDefault();
+      const name = document.getElementById('m_name').value.trim();
+      const barcode = document.getElementById('m_barcode').value.trim() || null;
+      const expiry = document.getElementById('m_expiry').value || null;
+      const price = parseFloat(document.getElementById('m_price').value) || 0;
+      const qty = parseInt(document.getElementById('m_qty').value) || 1;
+      if (!name) {
+        alert("Product name is required");
+        return;
+      }
+      try {
+        if (!currentUser) throw new Error("User not authenticated");
+        const now = new Date();
+        const data = {
+          barcode: barcode,
+          name: name,
+          added: now.toISOString(),
+          expiry: expiry,
+          price: price,
+          qty: qty,
+          scannedAt: now.getTime()
+        };
+        await addDoc(collection(db, "items", currentUser.uid, "items"), data);
+        if (beepEnabled) {
+          confirmSound.play();
+        }
+        log("Manual item saved:", name);
+        manualModal.style.display = 'none';
+        manualForm.reset();
+        loadRecentItems();
+      } catch (e) {
+        log("Error saving manual item:", e);
+      }
+    }
+
+    // Load recent items from Firestore and display
+    function loadRecentItems() {
+      if (!currentUser) return;
+      const q = query(collection(db, "items", currentUser.uid, "items"), orderBy("createdAt", "asc"), limit(20));
+      onSnapshot(q, (snapshot) => {
+        recentItemsList.innerHTML = '';
+        const now = new Date();
+        snapshot.forEach(docSnap => {
+          const item = docSnap.data();
+          const li = document.createElement('li');
+          li.className = 'py-1 border-b border-gray-200';
+          let expiryColor = '';
+          if (item.expiry) {
+            const expDate = new Date(item.expiry);
+            if (expDate < now) expiryColor = 'text-red-600 font-bold';
+            else if ((expDate - now) / (1000 * 60 * 60 * 24) < 7) expiryColor = 'text-yellow-600 font-semibold';
+          }
+
+          const savedTime = item.scannedAt ? new Date(item.scannedAt).toLocaleString() : 'Unknown time';
+          li.innerHTML = `
+            <span class="font-semibold">${item.name}</span> - Qty: ${item.qty}
+            ${item.barcode ? `<br/><small class="text-gray-500">${item.barcode}</small>` : ''}
+            <br/><small class="text-gray-400">Saved: ${savedTime}</small>
+            <br/><small class="${expiryColor}">Expiry: ${item.expiry || 'N/A'}</small>
+          `;
+          recentItemsList.appendChild(li);
+        });
+      });
+    }
+
+    // Auto clean expired items older than 30 days
+    async function autoCleanExpired() {
+      if (!currentUser) return;
+      const now = new Date();
+      const cutoff = new Date(now.getTime() - 30*24*60*60*1000);
+      const q = query(collection(db, "items", currentUser.uid, "items"));
+      const snapshot = await getDocs(q);
+      snapshot.forEach(async docSnap => {
+        const item = docSnap.data();
+        if (item.expiry) {
+          const expDate = new Date(item.expiry);
+          if (expDate < cutoff) {
+            await deleteDoc(doc(db, "items", currentUser.uid, "items", docSnap.id));
+            log("Deleted expired item:", item.name);
+          }
+        }
+      });
+    }
+
+    // Torch toggle
+    async function toggleTorch() {
+      if (!currentTrack) {
+        log("No video track for torch");
+        return;
+      }
+      const capabilities = currentTrack.getCapabilities();
+      if (!capabilities.torch) {
+        log("Torch not supported on this device");
+        alert("Torch not supported on this device");
+        return;
+      }
+      torchOn = !torchOn;
+      try {
+        await currentTrack.applyConstraints({ advanced: [{ torch: torchOn }] });
+        torchBtn.textContent = torchOn ? "🔦 Torch On" : "🔦 Toggle Torch";
+        log("Torch toggled:", torchOn);
+      } catch (e) {
+        log("Torch toggle error:", e);
+      }
+    }
+
+    // Calibrate camera: auto exposure and focus
+    async function calibrateCamera() {
+      if (!currentTrack) {
+        log("No video track for calibration");
+        return;
+      }
+      try {
+        await currentTrack.applyConstraints({
+          advanced: [
+            { focusMode: "continuous" },
+            { exposureMode: "continuous" }
+          ]
+        });
+        log("Camera calibrated (auto exposure and focus)");
+        statusEl.textContent = "Camera calibrated";
+      } catch (e) {
+        log("Calibration error:", e);
+        statusEl.textContent = "Calibration failed";
+      }
+    }
+
+    // Restart camera stream
+    async function restartCamera() {
+      scanning = false;
+      if (currentStream) {
+        currentStream.getTracks().forEach(t => t.stop());
+      }
+      lastScannedCode = null;
+      statusEl.textContent = "Restarting camera...";
+      await startCamera();
+    }
+
+    // Start camera and initialize barcode detectors
+    async function startCamera() {
+      try {
+        const constraints = {
+          video: {
+            facingMode: "environment",
+            width: { ideal: 1280 },
+            height: { ideal: 720 },
+            focusMode: "continuous"
+          }
+        };
+        currentStream = await navigator.mediaDevices.getUserMedia(constraints);
+        video.srcObject = currentStream;
+        currentTrack = currentStream.getVideoTracks()[0];
+        await video.play();
+
+        // Initialize ZXing reader
+        codeReader = new ZXing.BrowserMultiFormatReader();
+
+        // Initialize native BarcodeDetector if available
+        if ('BarcodeDetector' in window) {
+          const formats = await BarcodeDetector.getSupportedFormats();
+          barcodeDetector = new BarcodeDetector({formats});
+          log("Native BarcodeDetector initialized with formats:", formats.join(', '));
+        } else {
+          barcodeDetector = null;
+          log("Native BarcodeDetector not supported");
+        }
+
+        statusEl.textContent = "Camera started";
+        scanning = true;
+        requestAnimationFrame(scanFrame);
+      } catch (e) {
+        log("Camera start error:", e);
+        statusEl.textContent = "Camera error: " + e.message;
+      }
+    }
+
+    // Initialize OpenCV
+    function onOpenCvReady() {
+      opencvReady = true;
+      log("OpenCV.js is ready");
+      cvCanvas = document.createElement('canvas');
+      cvCtx = cvCanvas.getContext('2d');
+    }
+
+    // Setup event listeners
+    function setupEventListeners() {
+      beepToggle.addEventListener('change', () => {
+        beepEnabled = beepToggle.checked;
+      });
+      torchBtn.addEventListener('click', toggleTorch);
+      calibrateBtn.addEventListener('click', calibrateCamera);
+      restartBtn.addEventListener('click', restartCamera);
+      manualBtn.addEventListener('click', () => {
+        manualModal.style.display = 'block';
+      });
+      cancelManualBtn.addEventListener('click', () => {
+        manualModal.style.display = 'none';
+      });
+      manualForm.addEventListener('submit', saveManualItem);
+
+      // Close manual modal on outside click
+      window.addEventListener('click', (e) => {
+        if (e.target === manualModal) {
+          manualModal.style.display = 'none';
+        }
+      });
+    }
+
+    // Initialize scanner system
+    async function initScannerSystem() {
+      log("🚀 Ultra Scan mode active: multi-pass edge + fusion enabled");
+      initSounds();
+      setupEventListeners();
+
+      if (typeof cv === 'undefined') {
+        log("Waiting for OpenCV.js to load...");
+        document.addEventListener('opencvready', onOpenCvReady);
+      } else {
+        onOpenCvReady();
+      }
+
+      await startCamera();
+      // loadRecentItems and autoCleanExpired now called after auth state
+    }
+
+    // Start system on load, and handle auth state
+    window.addEventListener('load', () => {
+      onAuthStateChanged(auth, (user) => {
+        if (user) {
+          currentUser = user;
+          log("User logged in:", user.uid);
+          initScannerSystem();
+          loadRecentItems();
+          autoCleanExpired();
+          setInterval(autoCleanExpired, 12*60*60*1000);
+        } else {
+          currentUser = null;
+          log("No user logged in.");
+          // Optionally, you could show a login UI here
+          alert("Please log in to use the scanner.");
+        }
+      });
+    });
+ 
+    // Helper: show product entry/confirmation modal
+    async function showProductEntryModal({mode, barcode, product, productId}) {
+      // Remove any existing modal
+      let existing = document.getElementById('productEntryModal');
+      if (existing) existing.remove();
+
+      return new Promise((resolve) => {
+        const modal = document.createElement('div');
+        modal.id = 'productEntryModal';
+        modal.style = 'display:block;position:fixed;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,0.45);z-index:70;';
+
+        const inner = document.createElement('div');
+        inner.style = 'width:420px;margin:8% auto;background:white;padding:18px;border-radius:10px;';
+
+        let html = '';
+        if (mode === 'existing') {
+          // Calculate expiry date if expiryDays is present
+          let expiryValue = '';
+          if (product && product.expiryDays && !isNaN(product.expiryDays)) {
+            const now = new Date();
+            const exp = new Date(now.getTime() + Number(product.expiryDays) * 24 * 60 * 60 * 1000);
+            expiryValue = exp.toISOString().slice(0, 10);
+          }
+
+          html += `
+            <h3 style="font-weight:700;margin-bottom:8px;">Add item: <span class="text-sky-700">${(product && product.name) ? product.name : ''}</span></h3>
+            <form id="productEntryForm">
+              <label class="small">Product name</label><br/>
+              <input id="pe_name" value="${(product && product.name) ? product.name.replace(/"/g,'&quot;') : ''}" style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-bottom:8px;" /><br/>
+              <label class="small">Barcode</label><br/>
+              <input id="pe_barcode" value="${barcode}" style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-bottom:8px;" /><br/>
+              <label class="small">Expiry date</label><br/>
+              <input id="pe_expiry" type="date" value="${expiryValue}" style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-bottom:8px;" />
+              <label class="small">Price</label><br/>
+              <input id="pe_price" type="number" value="${product && product.price ? product.price : 0}" style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-bottom:8px;" /><br/>
+              <label class="small">Quantity</label><br/>
+              <input id="pe_qty" type="number" value="1" min="1" style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-bottom:8px;" /><br/>
+              <div style="display:flex; justify-content:end; gap:8px;">
+                <button id="cancelPE" type="button" class="btn bg-gray-200">Cancel</button>
+                <button id="savePE" type="submit" class="btn bg-sky-600 text-white">Save</button>
+              </div>
+            </form>
+          `;
+        } else {
+          html += `
+            <h3 style="font-weight:700;margin-bottom:8px;">New product: ${barcode}</h3>
+            <form id="productEntryForm">
+              <label class="small">Product name*</label><br/>
+              <input id="pe_name" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-bottom:8px;" /><br/>
+              <label class="small">Barcode</label><br/>
+              <input id="pe_barcode" value="${barcode}" readonly style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-bottom:8px;background:#f9fafb;" /><br/>
+              <label class="small">Expiry date (optional)</label><br/>
+              <input id="pe_expiry" type="date" style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-bottom:8px;" /><br/>
+              <label class="small">Price*</label><br/>
+              <input id="pe_price" type="number" min="0" step="0.01" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-bottom:8px;" /><br/>
+              <label class="small">Quantity</label><br/>
+              <input id="pe_qty" type="number" value="1" min="1" style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-bottom:8px;" /><br/>
+              <div style="display:flex; justify-content:end; gap:8px;">
+                <button id="cancelPE" type="button" class="btn bg-gray-200">Cancel</button>
+                <button id="savePE" type="submit" class="btn bg-sky-600 text-white">Save</button>
+              </div>
+            </form>
+          `;
+        }
+
+        inner.innerHTML = html;
+        modal.appendChild(inner);
+        document.body.appendChild(modal);
+
+        // Handlers
+        const form = inner.querySelector('#productEntryForm');
+        const cancelBtn = inner.querySelector('#cancelPE');
+
+        cancelBtn.addEventListener('click', () => {
+          modal.remove();
+          resolve(null);
+        });
+
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+
+          const saveBtn = inner.querySelector('#savePE');
+          const cancelBtn = inner.querySelector('#cancelPE');
+          saveBtn.disabled = true;
+          cancelBtn.disabled = true;
+          saveBtn.textContent = 'Saving...';
+
+          const name = (inner.querySelector('#pe_name')?.value || '').trim();
+          const expiry = inner.querySelector('#pe_expiry')?.value || null;
+          const qty = parseInt(inner.querySelector('#pe_qty')?.value, 10) || 1;
+          // For existing, price is readonly, for new, it's required
+          let price = 0;
+          if (mode === 'existing') {
+            price = product && product.price ? product.price : 0;
+          } else {
+            price = parseFloat(inner.querySelector('#pe_price')?.value || 0);
+          }
+
+          if (!name) {
+            alert('❌ Product name is required');
+            saveBtn.disabled = false;
+            cancelBtn.disabled = false;
+            saveBtn.textContent = 'Save';
+            return;
+          }
+
+          try {
+            if (!db) throw new Error("Firestore is not initialized.");
+            if (!currentUser) throw new Error("User not authenticated.");
+
+            const now = new Date();
+            const prodCollection = collection(db, 'products');
+            const itemCollection = collection(db, 'items', currentUser.uid, 'items');
+
+            if (mode === 'existing') {
+              const itemData = {
+                barcode,
+                name,
+                added: now.toISOString(),
+                expiry: expiry || null,
+                qty,
+                price,
+                scannedAt: now.getTime(),
+                createdAt: serverTimestamp()
+              };
+              await addDoc(itemCollection, itemData);
+              console.log('✅ Saved existing item:', itemData);
+            } else {
+              const prodData = {
+                barcode,
+                name,
+                expiryDays: null,
+                price,
+                createdAt: serverTimestamp()
+              };
+              const prodRef = await addDoc(prodCollection, prodData);
+
+              const itemData = {
+                barcode,
+                name,
+                added: now.toISOString(),
+                expiry: expiry || null,
+                qty,
+                price,
+                scannedAt: now.getTime(),
+                productRef: prodRef.id,
+                createdAt: serverTimestamp()
+              };
+              await addDoc(itemCollection, itemData);
+              console.log('✅ Saved new product and item:', prodData, itemData);
+            }
+
+            if (beepEnabled && confirmSound) confirmSound.play();
+            alert('✅ Saved successfully!');
+            modal.remove();
+            loadRecentItems();
+            resolve(true);
+          } catch (err) {
+            console.error('❌ Save failed:', err);
+            alert('Error saving item: ' + (err.message || err));
+            saveBtn.disabled = false;
+            cancelBtn.disabled = false;
+            saveBtn.textContent = 'Save';
+            resolve(false);
+          }
+        });
+
+        // outside click closes modal
+        modal.addEventListener('click', (ev) => { if (ev.target === modal) { modal.remove(); resolve(null); } });
+      });
+    }
+
+</script>
+</body>
+</html>
